@@ -1,0 +1,38 @@
+import { Link } from 'react-router-dom'
+import { Paper, Typography, Box, Button } from '@mui/material'
+import ArrowBackIcon from '@mui/icons-material/ArrowBack'
+
+import PrimarySwitch from './common/PrimarySwitch'
+
+import styles from '../styles/common.module.scss'
+
+const TwoFA = () => {
+  return <Paper variant='basePaper'>
+    <Paper variant='inputPanel'>
+      <Box className={`${styles.containerBetween} ${styles.mb10}`}>
+        <Link className={styles.noDecoration} to='/verification'>
+          <Box className={styles.backContainer}>
+            <ArrowBackIcon className={`${styles.mr2} ${styles.fs20}`} />
+            <Typography variant='backText'>Back</Typography>
+          </Box>
+        </Link>
+        <Typography variant='backText'>Skip</Typography>
+      </Box>
+      <Typography variant='pageHeader' className={styles.mb12}>Set up 2 Factor Authentication</Typography>
+      <Typography variant='authNote' className={styles.mb8}>Choose how you want the security codes sent to you.</Typography>
+      <Typography variant='tfaLabel' className={styles.mb4}>Phone Number Authentication</Typography>
+      <Box className={`${styles.tfaContainerBetween} ${styles.mb10}`}>
+        <Typography variant='tfaDescription'>We will send the log in codes to the number you already provided.</Typography>
+        <PrimarySwitch />
+      </Box>
+      <Typography variant='tfaLabel' className={styles.mb4}>Email Authentication</Typography>
+      <Box className={`${styles.tfaContainerBetween} ${styles.mb10}`}>
+        <Typography variant='tfaDescription'>We wil lsend the log in codes to the email you already provided.</Typography>
+        <PrimarySwitch />
+      </Box>
+      <Link to='/biosetup'><Button variant='btnPrimary' className={styles.mb6}>Set Up</Button></Link>
+    </Paper>
+  </Paper>
+}
+
+export default TwoFA

@@ -18,12 +18,20 @@
   margin-bottom: 28px !important;
 }
 
+.mb8 {
+  margin-bottom: 32px !important;
+}
+
 .mb10 {
   margin-bottom: 40px !important;
 }
 
 .mb12 {
   margin-bottom: 48px !important;
+}
+
+.mb15 {
+  margin-bottom: 60px !important;
 }
 
 .mt12 {
@@ -36,6 +44,10 @@
 
 .fs20 {
   font-size: 20px !important;
+}
+
+.fs14 {
+  font-size: 14px !important;
 }
 
 .inputField {
@@ -71,6 +83,19 @@
   align-items: center;
 }
 
+.containerBetween {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.tfaContainerBetween {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 120px;
+}
+
 .textPrimary {
   color: #2c73ff !important;
 }
@@ -83,4 +108,14 @@
 
 .noDecoration {
   text-decoration: none !important;
+}
+
+.tfaButtonContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.w60 {
+  width: 240px !important;
 }

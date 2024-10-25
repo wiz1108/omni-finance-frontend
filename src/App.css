@@ -1,8 +1,9 @@
 #root {
-  background-color: #F6F7FB;
+  background-color: #f6f7fb;
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
+  min-height: 100vh;
 }
 
 * {

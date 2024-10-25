@@ -10,6 +10,8 @@ declare module "@mui/material/Paper" {
   interface PaperPropsVariantOverrides {
     basePaper: true;
     inputPanel: true;
+    accountCompletePaper: true;
+    accountCompletePanel: true;
   }
 }
 
@@ -19,6 +21,11 @@ declare module "@mui/material/Typography" {
     inputLabel: true;
     passiveText: true;
     backText: true;
+    authNote: true;
+    tfaLabel: true;
+    tfaDescription: true;
+    sendCodeDescription: true;
+    accountCompleteDescription: true;
   }
 }
 
@@ -31,11 +38,14 @@ declare module "@mui/material/TextField" {
 declare module "@mui/material/Button" {
   interface ButtonPropsVariantOverrides {
     btnPrimary: true;
+    btnLight: true;
   }
 }
 
 declare module "@mui/material/Chip" {
   interface ChipPropsVariantOverrides {
     successMsg: true;
+    biometricWarning: true;
+    biometricSuccess: true;
   }
 }

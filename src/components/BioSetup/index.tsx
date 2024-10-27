@@ -22,7 +22,7 @@ const BioSetup = () => {
             <Typography variant='backText'>Back</Typography>
           </Box>
         </Link>
-        <Typography variant='backText'>Skip</Typography>
+        <Typography variant='skipText'>Skip</Typography>
       </Box>
       <Typography variant='pageHeader' className={styles.mb12}>Biometric/Face Recognition Setup</Typography>
       <Typography variant='authNote' className={styles.mb8}>Choose option for biometric authentication.</Typography>

@@ -21,6 +21,7 @@ declare module "@mui/material/Typography" {
     inputLabel: true;
     passiveText: true;
     backText: true;
+    skipText: true;
     authNote: true;
     tfaLabel: true;
     tfaDescription: true;

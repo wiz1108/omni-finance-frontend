@@ -16,7 +16,7 @@ const TwoFA = () => {
             <Typography variant='backText'>Back</Typography>
           </Box>
         </Link>
-        <Typography variant='backText'>Skip</Typography>
+        <Typography variant='skipText'>Skip</Typography>
       </Box>
       <Typography variant='pageHeader' className={styles.mb12}>Set up 2 Factor Authentication</Typography>
       <Typography variant='authNote' className={styles.mb8}>Choose how you want the security codes sent to you.</Typography>

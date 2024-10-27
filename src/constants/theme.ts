@@ -94,6 +94,15 @@ const theme = createTheme({
           }),
         },
         {
+          props: { variant: "skipText" },
+          style: () => ({
+            fontWeight: 400,
+            fontSize: "16px",
+            color: "#48484D",
+            textDecoration: "none",
+          }),
+        },
+        {
           props: { variant: "authNote" },
           style: () => ({
             fontWeight: 400,

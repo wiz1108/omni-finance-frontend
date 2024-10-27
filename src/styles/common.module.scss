@@ -64,8 +64,8 @@
 
 .authLink {
   text-decoration: none !important;
-  font-size: 16px;
-  font-weight: 600;
+  font-size: 16px !important;
+  font-weight: 500 !important;
   color: #090914 !important;
 
   &:hover {
@@ -118,4 +118,15 @@
 
 .w60 {
   width: 240px !important;
+}
+
+.checkBoxLayout {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #48484D;
+  align-items: center;
+  cursor: pointer;
 }

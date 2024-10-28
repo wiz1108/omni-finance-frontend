@@ -36,7 +36,7 @@ const SignUp = () => {
           ),
         },
       }} variant='outlined' />
-      <Link to='/verification'><Button variant='btnPrimary' className={styles.mb6}>Continue</Button></Link>
+      <Link to='/signup/verification'><Button variant='btnPrimary' className={styles.mb6}>Continue</Button></Link>
       <Typography className={styles.textCenter} variant='passiveText'>Already have an account? <MuiLink href='/signin' className={styles.authLink}>Login</MuiLink></Typography>
     </Paper>
   </Paper>

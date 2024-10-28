@@ -14,7 +14,7 @@ const CheckBox = ({ checked, label, className, ...otherProps }: CheckBoxProps) =
   }
   console.log('on:', on)
   return <div className={`${styles.checkBoxLayout} ${className}`} onClick={() => onClick()} {...otherProps}>
-    <img src={on ? '/assets/icons/checked.png' : 'assets/icons/unchecked.png'} alt="Not Found" />
+    <img src={on ? '/assets/icons/checked.png' : '/assets/icons/unchecked.png'} alt="Not Found" />
     {label}
   </div>
 }

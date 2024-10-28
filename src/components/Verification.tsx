@@ -16,7 +16,7 @@ const Verification = () => {
       <Typography variant='inputLabel' className={styles.mb3}>Verification Code</Typography>
       <TextField placeholder='Enter verification code' className={`${styles.inputField} ${styles.mb3}`} variant='outlined' />
       <Box className={`${styles.changeEmailContainer} ${styles.mb12}`}><MuiLink href='/signin' className={`${styles.authLink} ${styles.textPrimary}`}>Change Email</MuiLink></Box>
-      <Link to='/2fa'><Button variant='btnPrimary' className={styles.mb6}>Submit</Button></Link>
+      <Link to='/signup/2fa'><Button variant='btnPrimary' className={styles.mb6}>Submit</Button></Link>
     </Paper>
   </Paper>
 }

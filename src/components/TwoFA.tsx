@@ -10,7 +10,7 @@ const TwoFA = () => {
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
       <Box className={`${styles.containerBetween} ${styles.mb10}`}>
-        <Link className={styles.noDecoration} to='/verification'>
+        <Link className={styles.noDecoration} to='/signup/verification'>
           <Box className={styles.backContainer}>
             <ArrowBackIcon className={`${styles.mr2} ${styles.fs20}`} />
             <Typography variant='backText'>Back</Typography>
@@ -30,7 +30,7 @@ const TwoFA = () => {
         <Typography variant='tfaDescription'>We wil lsend the log in codes to the email you already provided.</Typography>
         <PrimarySwitch />
       </Box>
-      <Link to='/biosetup'><Button variant='btnPrimary' className={styles.mb6}>Set Up</Button></Link>
+      <Link to='/signup/bio-setup'><Button variant='btnPrimary' className={styles.mb6}>Set Up</Button></Link>
     </Paper>
   </Paper>
 }

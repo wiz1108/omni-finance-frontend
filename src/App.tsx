@@ -21,11 +21,11 @@ function App() {
     <ThemeProvider theme={theme}>
       <CssBaseline />
       <Routes>
+        <Route path="/signup/verification" element={<Verification />} />
+        <Route path="/signup/2fa" element={<TwoFA />} />
+        <Route path="/signup/bio-setup" element={<BioSetup />} />
+        <Route path="/signup/account-complete" element={<AccountComplete />} />
         <Route path="/signup" element={<SignUp />} />
-        <Route path="/verification" element={<Verification />} />
-        <Route path="/2fa" element={<TwoFA />} />
-        <Route path="/biosetup" element={<BioSetup />} />
-        <Route path="/account-complete" element={<AccountComplete />} />
         <Route path="*" element={<Navigate to='/signup' />} />
       </Routes>
     </ThemeProvider>

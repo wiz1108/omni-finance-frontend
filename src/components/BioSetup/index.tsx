@@ -16,7 +16,7 @@ const BioSetup = () => {
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
       <Box className={`${styles.containerBetween} ${styles.mb10}`}>
-        <Link className={styles.noDecoration} to='/2fa'>
+        <Link className={styles.noDecoration} to='/signup/2fa'>
           <Box className={styles.backContainer}>
             <ArrowBackIcon className={`${styles.mr2} ${styles.fs20}`} />
             <Typography variant='backText'>Back</Typography>
@@ -36,7 +36,7 @@ const BioSetup = () => {
         <Typography variant='tfaDescription'>Allow your camera to login with Biometric authentication.</Typography>
         <PrimarySwitch checked={openFingerprintModal} onChange={() => setOpenFingerprintModal(true)} />
       </Box>
-      <Link to='/account-complete'><Button variant='btnPrimary' className={styles.mb6}>Set Up</Button></Link>
+      <Link to='/signup/account-complete'><Button variant='btnPrimary' className={styles.mb6}>Set Up</Button></Link>
       <FaceRecognitionModal open={openFaceModal} handleClose={() => setOpenFaceModal(false)} />
       <FingerprintModal open={openFingerprintModal} handleClose={() => setOpenFingerprintModal(false)} />
     </Paper>

@@ -1,4 +1,4 @@
-import SignUpComponent from '../components/SignUp'
+import SignUpComponent from '../../components/SignUp/SignUp'
 
 const SignUp = () => {
   return <SignUpComponent />

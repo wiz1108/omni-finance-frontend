@@ -1,4 +1,4 @@
-import TwoFAContainer from '../containers/TwoFA'
+import TwoFAContainer from '../../containers/SignUp/TwoFA'
 
 const TwoFA = () => {
   return <TwoFAContainer />

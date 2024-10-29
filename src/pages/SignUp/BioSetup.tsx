@@ -1,4 +1,4 @@
-import BioSetupContainer from '../containers/BioSetup'
+import BioSetupContainer from '../../containers/SignUp/BioSetup'
 
 const BioSetup = () => {
   return <BioSetupContainer />

@@ -16,14 +16,14 @@ const Login = () => {
     <Paper variant='inputPanel'>
       <Typography variant='pageHeader' className={styles.mb12}>Login</Typography>
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
-      {tab === 'Password' ? <>
-        <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>
-        <TextField placeholder='Write email here' className={`${styles.inputField} ${styles.mb6}`} variant='outlined' />
-        <Typography variant='inputLabel' className={styles.mb3}>Password</Typography>
-        <TextField placeholder='Write password' type='password' className={`${styles.inputField} ${styles.mb2}`} variant='outlined' />
-        <Box className={`${styles.changeEmailContainer} ${styles.mb12}`}><MuiLink href='/login/forgot-password' className={`${styles.authLink} ${styles.textPrimary}`}>Forgot Password ?</MuiLink></Box>
-      </> : <>
-        <Box className={`${styles.containerBetween} ${styles.g6} ${styles.mb12}`}>
+      {
+        tab === 'Password' ? <>
+          <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>
+          <TextField placeholder='Write email here' className={`${styles.inputField} ${styles.mb6}`} variant='outlined' />
+          <Typography variant='inputLabel' className={styles.mb3}>Password</Typography>
+          <TextField placeholder='Write password' type='password' className={`${styles.inputField} ${styles.mb2}`} variant='outlined' />
+          <Box className={`${styles.changeEmailContainer} ${styles.mb12}`}><MuiLink href='/login/forgot-password' className={`${styles.authLink} ${styles.textPrimary}`}>Forgot Password ?</MuiLink></Box>
+        </> : <Box className={`${styles.containerBetween} ${styles.g6} ${styles.mb12}`}>
           <Box className={`${styles.biometricContainer}`}>
             <img src='/assets/images/barcode-scanner.png' alt='Not Found' width={68} height={68} />
             Fingerprint
@@ -33,7 +33,7 @@ const Login = () => {
             Face Recognition
           </Box>
         </Box>
-      </>}
+      }
       <Link to='/login/verification'><Button variant='btnPrimary' className={styles.mb6}>Login</Button></Link>
       <Typography className={styles.textCenter} variant='passiveText'>Don't have an account? <MuiLink href='/signup' className={styles.authLink}>Sign Up</MuiLink></Typography>
     </Paper>

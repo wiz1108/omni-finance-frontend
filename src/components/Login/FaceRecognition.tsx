@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Paper, Typography, Button, Link as MuiLink, Box } from '@mui/material'
 
 import Tabs from '../common/Tabs'
+
 import styles from '../../styles/common.module.scss'
 
 const FaceRecognition = () => {

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+
 import styles from '../../styles/common.module.scss'
 
 interface CheckBoxProps extends React.HTMLAttributes<HTMLInputElement> {

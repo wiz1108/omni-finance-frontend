@@ -18,6 +18,8 @@ import Verification from './pages/Login/Verification'
 import Fingerprint from './pages/Login/Fingerprint'
 import FaceRecognition from './pages/Login/FaceRecognition'
 
+import NavBar from './components/NavBar'
+
 import theme from './constants/theme'
 
 import './App.css'
@@ -26,6 +28,7 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
+      <NavBar />
       <Routes>
         <Route path="/signup/verification" element={<SignUpVerification />} />
         <Route path="/signup/2fa" element={<TwoFA />} />
@@ -38,6 +41,7 @@ function App() {
         <Route path="/login/fingerprint" element={<Fingerprint />} />
         <Route path="/login/face-recognition" element={<FaceRecognition />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/dashboard" element={<div>Dashboard Content</div>} />
         <Route path="*" element={<Navigate to='/signup' />} />
       </Routes>
     </ThemeProvider>

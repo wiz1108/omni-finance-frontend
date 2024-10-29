@@ -10,6 +10,7 @@ const theme = createTheme({
             backgroundColor: "#FFFFFF",
             width: "1080px",
             marginRight: "0px",
+            marginLeft: "auto",
             padding: "160px",
             minHeight: "100vh",
             [theme.breakpoints.up("sm")]: {

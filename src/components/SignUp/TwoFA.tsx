@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom'
 import { Paper, Typography, Box, Button } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import PrimarySwitch from './common/PrimarySwitch'
+import PrimarySwitch from '../common/PrimarySwitch'
 
-import styles from '../styles/common.module.scss'
+import styles from '../../styles/common.module.scss'
 
 const TwoFA = () => {
   return <Paper variant='basePaper'>

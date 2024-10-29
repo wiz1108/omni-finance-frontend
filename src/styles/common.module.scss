@@ -50,6 +50,14 @@
   font-size: 14px !important;
 }
 
+.p4 {
+  padding: 16px !important;
+}
+
+.g6 {
+  gap: 24px !important;
+}
+
 .inputField {
   height: 48px;
   border-radius: 24px !important;
@@ -129,4 +137,26 @@
   color: #48484D;
   align-items: center;
   cursor: pointer;
+}
+
+.biometricContainer {
+  width: 0px;
+  flex-grow: 1;
+  background-color: #EAF2FF;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  height: 180px;
+  justify-content: center;
+  border-radius: 20px;
+}
+
+.biometricAuthResult {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  color: #FA5014;
+  font-size: 16px;
+  font-weight: 400;
 }

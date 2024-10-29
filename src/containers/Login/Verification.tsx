@@ -1,4 +1,4 @@
-import VerificationComponent from '../components/Verification'
+import VerificationComponent from '../../components/Login/Verification'
 
 const Verification = () => {
   return <VerificationComponent />

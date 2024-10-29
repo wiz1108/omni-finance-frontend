@@ -4,7 +4,9 @@ import {
   TextFieldPropsVariantOverrides,
   ButtonPropsVariantOverrides,
   ChipPropsVariantOverrides,
+  TabsPropsVariantOverrides,
 } from "@mui/material/Paper";
+import "@mui/material/styles";
 
 declare module "@mui/material/Paper" {
   interface PaperPropsVariantOverrides {
@@ -46,7 +48,7 @@ declare module "@mui/material/Button" {
 declare module "@mui/material/Chip" {
   interface ChipPropsVariantOverrides {
     successMsg: true;
-    biometricWarning: true;
+    warningMsg: true;
     biometricSuccess: true;
   }
 }

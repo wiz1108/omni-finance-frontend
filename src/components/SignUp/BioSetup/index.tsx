@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom'
 import { Paper, Typography, Box, Button } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import PrimarySwitch from '../common/PrimarySwitch'
+import PrimarySwitch from '../../common/PrimarySwitch'
 import FaceRecognitionModal from './FaceRecognitionModal'
 import FingerprintModal from './FingerprintModal'
 
-import styles from '../../styles/common.module.scss'
+import styles from '../../../styles/common.module.scss'
 
 const BioSetup = () => {
   const [openFaceModal, setOpenFaceModal] = useState(false)

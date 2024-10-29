@@ -1,6 +1,6 @@
 import { Paper, Typography, Button } from '@mui/material'
 
-import styles from '../styles/common.module.scss'
+import styles from '../../styles/common.module.scss'
 
 const AccountComplete = () => {
   return <Paper variant='accountCompletePaper'>

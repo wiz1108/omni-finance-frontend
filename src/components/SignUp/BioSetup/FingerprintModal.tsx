@@ -1,6 +1,6 @@
 import { Modal, Typography, Box, Chip, Button } from '@mui/material'
 import biometricStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '../../../styles/common.module.scss'
 
 interface FingerprintModalProps {
   open: boolean,

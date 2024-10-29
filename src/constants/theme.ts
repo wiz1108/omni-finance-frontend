@@ -94,6 +94,15 @@ const theme = createTheme({
           }),
         },
         {
+          props: { variant: "skipText" },
+          style: () => ({
+            fontWeight: 400,
+            fontSize: "16px",
+            color: "#48484D",
+            textDecoration: "none",
+          }),
+        },
+        {
           props: { variant: "authNote" },
           style: () => ({
             fontWeight: 400,
@@ -199,7 +208,7 @@ const theme = createTheme({
             fontWeight: 400,
             fontSize: "16px",
             lineHeight: "22px",
-            padding: "16px !important",
+            padding: "2px 10px",
             borderRadius: "10px",
             height: "auto",
             "& .MuiChip-label": {
@@ -210,9 +219,8 @@ const theme = createTheme({
           }),
         },
         {
-          props: { variant: "biometricWarning" },
+          props: { variant: "warningMsg" },
           style: () => ({
-            height: "24px",
             backgroundColor: "#FFD80D1A",
             color: "#FFBA00",
             fontWeight: 400,
@@ -220,6 +228,7 @@ const theme = createTheme({
             lineHeight: "21px",
             borderRadius: "10px",
             padding: "2px 10px",
+            height: "auto",
             "& .MuiChip-label": {
               display: "block",
               whiteSpace: "normal",

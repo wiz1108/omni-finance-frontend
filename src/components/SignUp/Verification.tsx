@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { Paper, Typography, Box, Chip, Button, Link as MuiLink, TextField } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import styles from '../styles/common.module.scss'
+import styles from '../../styles/common.module.scss'
 
 const Verification = () => {
   return <Paper variant='basePaper'>
@@ -12,11 +12,11 @@ const Verification = () => {
         <Typography variant='backText'>Back</Typography>
       </Box></Link>
       <Typography variant='pageHeader' className={styles.mb7}>Verification</Typography>
-      <Chip variant='successMsg' label='We have sent a verification code to your email-hermes8527@gmmail.com' className={styles.mb6}></Chip>
+      <Chip variant='successMsg' label='We have sent a verification code to your email-hermes8527@gmmail.com' className={`${styles.mb6} ${styles.p4}`}></Chip>
       <Typography variant='inputLabel' className={styles.mb3}>Verification Code</Typography>
       <TextField placeholder='Enter verification code' className={`${styles.inputField} ${styles.mb3}`} variant='outlined' />
       <Box className={`${styles.changeEmailContainer} ${styles.mb12}`}><MuiLink href='/signin' className={`${styles.authLink} ${styles.textPrimary}`}>Change Email</MuiLink></Box>
-      <Link to='/2fa'><Button variant='btnPrimary' className={styles.mb6}>Submit</Button></Link>
+      <Link to='/signup/2fa'><Button variant='btnPrimary' className={styles.mb6}>Submit</Button></Link>
     </Paper>
   </Paper>
 }

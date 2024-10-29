@@ -1,4 +1,4 @@
-import TwoFAComponent from '../components/TwoFA'
+import TwoFAComponent from '../../components/SignUp/TwoFA'
 
 const TwoFA = () => {
   return <TwoFAComponent />

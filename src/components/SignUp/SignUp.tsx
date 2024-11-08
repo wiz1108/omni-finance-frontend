@@ -8,7 +8,7 @@ import styles from '../../styles/common.module.scss'
 const SignUp = () => {
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
-      <Typography variant='pageHeader' className={styles.mb12}>Sign Up</Typography>
+      <Typography variant='authPageHeader' className={styles.mb12}>Sign Up</Typography>
       <Typography variant='inputLabel' className={styles.mb3}>Full Name</Typography>
       <TextField placeholder='Write name here' className={`${styles.inputField} ${styles.mb6}`} variant='outlined' />
       <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>

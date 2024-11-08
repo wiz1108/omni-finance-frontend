@@ -24,7 +24,7 @@ const BioSetup = () => {
         </Link>
         <Typography variant='skipText'>Skip</Typography>
       </Box>
-      <Typography variant='pageHeader' className={styles.mb12}>Biometric/Face Recognition Setup</Typography>
+      <Typography variant='authPageHeader' className={styles.mb12}>Biometric/Face Recognition Setup</Typography>
       <Typography variant='authNote' className={styles.mb8}>Choose option for biometric authentication.</Typography>
       <Typography variant='tfaLabel' className={styles.mb4}>Fingerprint Setup</Typography>
       <Box className={`${styles.tfaContainerBetween} ${styles.mb10}`}>

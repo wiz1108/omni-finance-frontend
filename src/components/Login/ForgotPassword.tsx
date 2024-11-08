@@ -12,7 +12,7 @@ const ForgotPassword = () => {
         <ArrowBackIcon className={cx(styles.mr2, styles.fs20)} />
         <Typography variant='backText'>Back</Typography>
       </Box></Link>
-      <Typography variant='pageHeader' className={styles.mb7}>Forgot Password</Typography>
+      <Typography variant='authPageHeader' className={styles.mb7}>Forgot Password</Typography>
       <Chip variant='warningMsg' label='Write your email to get the OTP for changing the password' className={cx(styles.mb6, styles.p4)} sx={{ padding: '8px 16px !important' }}></Chip>
       <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>
       <TextField placeholder='Write your email' className={cx(styles.inputField, styles.mb6)} variant='outlined' />

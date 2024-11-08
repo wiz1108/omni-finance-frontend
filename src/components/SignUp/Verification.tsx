@@ -11,7 +11,7 @@ const Verification = () => {
         <ArrowBackIcon className={`${styles.mr2} ${styles.fs20}`} />
         <Typography variant='backText'>Back</Typography>
       </Box></Link>
-      <Typography variant='pageHeader' className={styles.mb7}>Verification</Typography>
+      <Typography variant='authPageHeader' className={styles.mb7}>Verification</Typography>
       <Chip variant='successMsg' label='We have sent a verification code to your email-hermes8527@gmmail.com' className={`${styles.mb6} ${styles.p4}`}></Chip>
       <Typography variant='inputLabel' className={styles.mb3}>Verification Code</Typography>
       <TextField placeholder='Enter verification code' className={`${styles.inputField} ${styles.mb3}`} variant='outlined' />

@@ -41,7 +41,7 @@ const SideBarAccordionItem = ({ active, icon, label, labels, open, onExpand }: S
     </CustomAccordionSummary>
     <AccordionDetails className={styles.sideBarDetailsContainer}>
       {
-        labels.map(label => <Box className={styles.sideBarAccordionChild}>
+        labels.map(label => <Box className={styles.sideBarAccordionChild} key={label}>
           {label}
         </Box>)
       }

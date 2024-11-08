@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Paper, Typography, Button, Link as MuiLink, TextField, Box } from '@mui/material'
+import cx from 'classnames'
 
 import Tabs from '../common/Tabs'
 import styles from '../../styles/common.module.scss'
@@ -14,15 +15,15 @@ const Login = () => {
 
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
-      <Typography variant='pageHeader' className={styles.mb12}>Login</Typography>
+      <Typography variant='authPageHeader' className={styles.mb12}>Login</Typography>
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       {
         tab === 'Password' ? <>
           <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>
-          <TextField placeholder='Write email here' className={`${styles.inputField} ${styles.mb6}`} variant='outlined' />
+          <TextField placeholder='Write email here' className={cx(styles.inputField, styles.mb6)} variant='outlined' />
           <Typography variant='inputLabel' className={styles.mb3}>Password</Typography>
-          <TextField placeholder='Write password' type='password' className={`${styles.inputField} ${styles.mb2}`} variant='outlined' />
-          <Box className={`${styles.changeEmailContainer} ${styles.mb12}`}><MuiLink href='/login/forgot-password' className={`${styles.authLink} ${styles.textPrimary}`}>Forgot Password ?</MuiLink></Box>
+          <TextField placeholder='Write password' type='password' className={cx(styles.inputField, styles.mb2)} variant='outlined' />
+          <Box className={cx(styles.changeEmailContainer, styles.mb12)}><MuiLink href='/login/forgot-password' className={`${styles.authLink} ${styles.textPrimary}`}>Forgot Password ?</MuiLink></Box>
         </> : <Box className={`${styles.containerBetween} ${styles.g6} ${styles.mb12}`}>
           <Box className={`${styles.biometricContainer}`}>
             <img src='/assets/images/barcode-scanner.png' alt='Not Found' width={68} height={68} />

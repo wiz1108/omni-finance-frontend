@@ -22,12 +22,20 @@
   margin-bottom: 32px !important;
 }
 
+.mb9 {
+  margin-bottom: 36px !important;
+}
+
 .mb10 {
   margin-bottom: 40px !important;
 }
 
 .mb12 {
   margin-bottom: 48px !important;
+}
+
+.mb13 {
+  margin-bottom: 52px !important;
 }
 
 .mb15 {
@@ -58,6 +66,10 @@
   margin-right: 30px !important;
 }
 
+.mlm3 {
+  margin-left: -12px !important;
+}
+
 .fs20 {
   font-size: 20px !important;
 }
@@ -72,6 +84,14 @@
 
 .g6 {
   gap: 24px !important;
+}
+
+.g7 {
+  gap: 28px !important;
+}
+
+.bgWhite {
+  background-color: white;
 }
 
 .colorWhite {
@@ -248,7 +268,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
-  height: calc(100vh - 84px);
+  min-height: calc(100vh - 84px);
 }
 
 .sideBarItem {
@@ -327,4 +347,76 @@
   font-size: 18px;
   line-height: 25px;
   color: white;
+}
+
+.dashboardContainer {
+  box-sizing: border-box;
+  flex-grow: 1;
+  width: 0px;
+  padding: 24px 40px;
+}
+
+.assetInfo {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+}
+
+.totalCryptoValue {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 196px;
+  justify-content: space-between;
+  width: 0px;
+}
+
+.flexGrow1 {
+  flex-grow: 1;
+}
+
+.flexGrow2 {
+  flex-grow: 2;
+}
+
+.justifyContentBetween {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.alignItemsCenter {
+  align-items: center;
+}
+
+.coinList {
+  display: flex;
+  flex-direction: row;
+  gap: -12px !important;
+}
+
+.keySectionsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+}
+
+.keySection {
+  width: 0px !important;
+  align-self: stretch;
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  width: fit-content;
+  flex-grow: 1;
+}
+
+.innerSection {
+  display: flex;
+  flex-direction: column;
 }

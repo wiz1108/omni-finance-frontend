@@ -16,7 +16,7 @@ const FaceRecognition = () => {
 
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
-      <Typography variant='pageHeader' className={styles.mb12}>Login</Typography>
+      <Typography variant='authPageHeader' className={styles.mb12}>Login</Typography>
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       <Box className={styles.containerBetween}>
         <Typography variant='inputLabel' className={styles.mb6}>Face Recognition</Typography>

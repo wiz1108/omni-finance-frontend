@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import cx from 'classnames'
 import { Paper, Typography, Button, Link as MuiLink, Box } from '@mui/material'
 
 import Tabs from '../common/Tabs'
@@ -24,7 +25,7 @@ const FaceRecognition = () => {
           Face doesn't match
         </Box>
       </Box>
-      <Box className={`${styles.biometricContainer} ${styles.mb10}`} sx={{ width: '480px', height: '280px !important' }}>
+      <Box className={cx(styles.biometricContainer, styles.mb10)} sx={{ width: '480px', height: '280px !important' }}>
         <img src='/assets/images/photo-camera.png' alt='Not Found' width={68} height={68} />
         Face Recognition
       </Box>

@@ -38,7 +38,7 @@ const PrimarySwitch = styled(Switch)(({ theme }) => ({
     }),
   },
   '& .MuiSwitch-track': {
-    borderRadius: 24 / 2,
+    borderRadius: 12,
     opacity: 1,
     backgroundColor: 'rgba(0,0,0,.25)',
     boxSizing: 'border-box',

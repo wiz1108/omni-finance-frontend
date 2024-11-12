@@ -17,6 +17,10 @@ import SubmitOTP from './pages/Login/SubmitOTP'
 import Verification from './pages/Login/Verification'
 import Fingerprint from './pages/Login/Fingerprint'
 import FaceRecognition from './pages/Login/FaceRecognition'
+import Dashboard from './pages/Dashboard'
+
+import NavBar from './components/NavBar'
+import SideBarWrapper from './components/SideBar/SideBarWrapper'
 
 import theme from './constants/theme'
 
@@ -26,20 +30,24 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <Routes>
-        <Route path="/signup/verification" element={<SignUpVerification />} />
-        <Route path="/signup/2fa" element={<TwoFA />} />
-        <Route path="/signup/bio-setup" element={<BioSetup />} />
-        <Route path="/signup/account-complete" element={<AccountComplete />} />
-        <Route path="/signup" element={<SignUp />} />
-        <Route path="/login/forgot-password" element={<ForgotPassword />} />
-        <Route path="/login/submit-otp" element={<SubmitOTP />} />
-        <Route path="/login/verification" element={<Verification />} />
-        <Route path="/login/fingerprint" element={<Fingerprint />} />
-        <Route path="/login/face-recognition" element={<FaceRecognition />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="*" element={<Navigate to='/signup' />} />
-      </Routes>
+      <NavBar />
+      <SideBarWrapper>
+        <Routes>
+          <Route path="/signup/verification" element={<SignUpVerification />} />
+          <Route path="/signup/2fa" element={<TwoFA />} />
+          <Route path="/signup/bio-setup" element={<BioSetup />} />
+          <Route path="/signup/account-complete" element={<AccountComplete />} />
+          <Route path="/signup" element={<SignUp />} />
+          <Route path="/login/forgot-password" element={<ForgotPassword />} />
+          <Route path="/login/submit-otp" element={<SubmitOTP />} />
+          <Route path="/login/verification" element={<Verification />} />
+          <Route path="/login/fingerprint" element={<Fingerprint />} />
+          <Route path="/login/face-recognition" element={<FaceRecognition />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="*" element={<Navigate to='/signup' />} />
+        </Routes>
+      </SideBarWrapper>
     </ThemeProvider>
   );
 }

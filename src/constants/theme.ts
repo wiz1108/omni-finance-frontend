@@ -10,6 +10,7 @@ const theme = createTheme({
             backgroundColor: "#FFFFFF",
             width: "1080px",
             marginRight: "0px",
+            marginLeft: "auto",
             padding: "160px",
             minHeight: "100vh",
             [theme.breakpoints.up("sm")]: {
@@ -60,7 +61,7 @@ const theme = createTheme({
     MuiTypography: {
       variants: [
         {
-          props: { variant: "pageHeader" },
+          props: { variant: "authPageHeader" },
           style: () => ({
             fontWeight: 500,
             fontSize: "32px",
@@ -143,6 +144,62 @@ const theme = createTheme({
             textAlign: "center",
           }),
         },
+        {
+          props: { variant: "pageHeader" },
+          style: () => ({
+            fontWeight: 500,
+            fontSize: "28px",
+            color: "#090914",
+          }),
+        },
+        {
+          props: { variant: "totalCryptoValue" },
+          style: () => ({
+            fontWeight: 500,
+            fontSize: "24px",
+            color: "#48484d",
+          }),
+        },
+        {
+          props: { variant: "totalValueNumber" },
+          style: () => ({
+            fontWeight: 600,
+            fontSize: "40px",
+            color: "#090914",
+          }),
+        },
+        {
+          props: { variant: "weekCoinName" },
+          style: () => ({
+            fontWeight: 500,
+            fontSize: "20px",
+            color: "#48484D",
+          }),
+        },
+        {
+          props: { variant: "coinPrice" },
+          style: () => ({
+            fontWeight: 600,
+            fontSize: "22px",
+            color: "#090914",
+          }),
+        },
+        {
+          props: { variant: "keySectionTitle" },
+          style: () => ({
+            fontWeight: 500,
+            fontSize: "20px",
+            color: "#090914",
+          }),
+        },
+        {
+          props: { variant: "keySectionDescription" },
+          style: () => ({
+            fontWeight: 400,
+            fontSize: "18px",
+            color: "#48484d",
+          }),
+        },
       ],
     },
     MuiButton: {
@@ -175,6 +232,20 @@ const theme = createTheme({
             fontSize: "16px",
             color: "#2C73FF",
             textTransform: "none",
+          }),
+        },
+        {
+          props: { variant: "keySectionAction" },
+          style: () => ({
+            color: "#2c7eff",
+            backgroundColor: "#2c7eff20",
+            borderRadius: "8px",
+            padding: "12px 16px",
+            fontWeight: 500,
+            fontSize: "16px",
+            lineHeight: "16px",
+            width: "fit-content",
+            textDecoration: "none !important",
           }),
         },
       ],
@@ -250,6 +321,22 @@ const theme = createTheme({
             "& .MuiChip-label": {
               display: "block",
               whiteSpace: "normal",
+              padding: "0px",
+            },
+          }),
+        },
+        {
+          props: { variant: "apr" },
+          style: () => ({
+            borderRadius: "4px !important",
+            padding: "4px 4px 4px 4px",
+            backgroundColor: "#34B86D",
+            color: "#FFFFFF",
+            fontSize: "12px",
+            fontWeight: 500,
+            lineHeight: "16px",
+            height: "24px",
+            "& .MuiChip-label": {
               padding: "0px",
             },
           }),

@@ -19,7 +19,7 @@ declare module "@mui/material/Paper" {
 
 declare module "@mui/material/Typography" {
   interface TypographyPropsVariantOverrides {
-    pageHeader: true;
+    authPageHeader: true;
     inputLabel: true;
     passiveText: true;
     backText: true;
@@ -29,6 +29,13 @@ declare module "@mui/material/Typography" {
     tfaDescription: true;
     sendCodeDescription: true;
     accountCompleteDescription: true;
+    pageHeader: true;
+    totalCryptoValue: true;
+    totalValueNumber: true;
+    coinPrice: true;
+    weekCoinName: true;
+    keySectionTitle: true;
+    keySectionDescription: true;
   }
 }
 
@@ -42,6 +49,7 @@ declare module "@mui/material/Button" {
   interface ButtonPropsVariantOverrides {
     btnPrimary: true;
     btnLight: true;
+    keySectionAction: true;
   }
 }
 
@@ -50,5 +58,6 @@ declare module "@mui/material/Chip" {
     successMsg: true;
     warningMsg: true;
     biometricSuccess: true;
+    apr: true;
   }
 }

@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import cx from 'classnames'
+
 import styles from '../../styles/common.module.scss'
 
 interface CheckBoxProps extends React.HTMLAttributes<HTMLInputElement> {
@@ -12,8 +14,7 @@ const CheckBox = ({ checked, label, className, ...otherProps }: CheckBoxProps) =
   const onClick = () => {
     setOn(!on)
   }
-  console.log('on:', on)
-  return <div className={`${styles.checkBoxLayout} ${className}`} onClick={() => onClick()} {...otherProps}>
+  return <div className={cx(styles.checkBoxLayout, className)} onClick={() => onClick()} {...otherProps}>
     <img src={on ? '/assets/icons/checked.png' : '/assets/icons/unchecked.png'} alt="Not Found" />
     {label}
   </div>

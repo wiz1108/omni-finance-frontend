@@ -20,7 +20,7 @@ import FaceRecognition from './pages/Login/FaceRecognition'
 import Dashboard from './pages/Dashboard'
 
 import NavBar from './components/NavBar'
-import SideBarWrapper from './components/SideBarWrapper'
+import SideBarWrapper from './components/SideBar/SideBarWrapper'
 
 import theme from './constants/theme'
 

@@ -3,11 +3,12 @@ import { Paper, Typography, Box, Chip, Button, TextField } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
 import styles from '../../styles/common.module.scss'
+import authStyles from '../SignUp/index.module.scss'
 
 const SubmitOTP = () => {
   return <Paper variant='basePaper'>
     <Paper variant='inputPanel'>
-      <Link className={styles.noDecoration} to='/login'><Box className={`${styles.backContainer} ${styles.mb10}`}>
+      <Link className={styles.noDecoration} to='/login'><Box className={`${authStyles.backContainer} ${styles.mb10}`}>
         <ArrowBackIcon className={`${styles.mr2} ${styles.fs20}`} />
         <Typography variant='backText'>Back</Typography>
       </Box></Link>

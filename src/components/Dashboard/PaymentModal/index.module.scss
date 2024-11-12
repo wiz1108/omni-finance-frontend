@@ -1,0 +1,184 @@
+.labelContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.paymentName {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #090914;
+}
+
+.expireDate {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #48484d;
+}
+
+.defaultPayment {
+  border-radius: 6px;
+  background-color: #53535B !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #FFFFFF !important;
+  padding: 4px 16px !important;
+  text-transform: none !important;
+  height: 28px !important;
+}
+
+.addNewCardButton {
+  padding: 10px 16px !important;
+  height: 40px !important;
+  // background-color: #F2F2F2 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  border-radius: 20px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+}
+
+.requestPaymentButton {
+  padding: 16px 36px !important;
+  height: 48px !important;
+  // background-color: #F2F2F2 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+}
+
+.paymentCheckBoxContainer {
+  width: 100% !important;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+  border: 1px solid #E1E2E3;
+  font-weight: 500;
+  font-size: 20px;
+  color: #090914;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.backButton {
+  padding: 16px 36px !important;
+  height: 48px !important;
+  background-color: transparent !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+  border: 1px solid #A9ABB1 !important;
+}
+
+.confirmationLabel {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  color: #090914 !important;
+}
+
+.checkPaymentLabel {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+}
+
+.paymentFieldLabel {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+}
+
+.paymentFieldName {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  color: #090914 !important;
+}
+
+.paymentFieldValue {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+}
+
+.paymentFieldValueWeak {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #8E8F96 !important;
+}
+
+.paymentConfirmationButtonContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.confirmButton {
+  background-color: #2C73FF !important;
+  color: white;
+  height: 48px !important;
+  padding: 16px !important;
+  font-size: 16px !important;
+  flex-grow: 1 !important;
+  border-radius: 24px !important;
+  text-transform: none !important;
+}
+
+.cancelButton {
+  background-color: #FA5014 !important;
+  color: white;
+  height: 48px !important;
+  padding: 16px !important;
+  font-size: 16px !important;
+  flex-grow: 1 !important;
+  border-radius: 24px !important;
+  text-transform: none !important;
+}
+
+.paymentCompleteModalContainer {
+  padding: 60px 24px 24px 24px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.paymentCompleteModalBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.paymentCompletedLabel {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+}
+
+.transactionDetailLabel {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+}
+
+.paymentCompleteFieldLabel {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  color: #090914 !important;
+}
+
+.viewInvoiceButton {
+  width: 580px !important;
+  height: 48px !important;
+  border-radius: 56px !important;
+  padding: 16px !important;
+  color: white !important;
+  font-size: 16px !important;
+  text-transform: none !important;
+}

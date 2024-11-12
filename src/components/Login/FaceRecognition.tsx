@@ -5,6 +5,7 @@ import { Paper, Typography, Button, Link as MuiLink, Box } from '@mui/material'
 
 import Tabs from '../common/Tabs'
 
+import faceRecognitionStyles from '../SignUp/index.module.scss'
 import styles from '../../styles/common.module.scss'
 
 const FaceRecognition = () => {
@@ -20,12 +21,12 @@ const FaceRecognition = () => {
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       <Box className={styles.containerBetween}>
         <Typography variant='inputLabel' className={styles.mb6}>Face Recognition</Typography>
-        <Box className={styles.biometricAuthResult}>
+        <Box className={faceRecognitionStyles.biometricAuthResult}>
           <img src='/assets/icons/error.png' alt='Not Found' width={24} height={24} />
           Face doesn't match
         </Box>
       </Box>
-      <Box className={cx(styles.biometricContainer, styles.mb10)} sx={{ width: '480px', height: '280px !important' }}>
+      <Box className={cx(faceRecognitionStyles.biometricContainer, styles.mb10)} sx={{ width: '480px', height: '280px !important' }}>
         <img src='/assets/images/photo-camera.png' alt='Not Found' width={68} height={68} />
         Face Recognition
       </Box>

@@ -6,6 +6,7 @@ import { Paper, Typography, Button, Link as MuiLink, Box } from '@mui/material'
 import Tabs from '../common/Tabs'
 
 import styles from '../../styles/common.module.scss'
+import authStyles from '../SignUp/index.module.scss'
 
 const Fingerprint = () => {
   const [tab, setTab] = useState('Biometric')
@@ -20,17 +21,17 @@ const Fingerprint = () => {
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       <Box className={styles.containerBetween}>
         <Typography variant='inputLabel' className={styles.mb6}>Fingerprint</Typography>
-        <Box className={styles.biometricAuthResult}>
+        <Box className={authStyles.biometricAuthResult}>
           <img src='/assets/icons/error.png' alt='Not Found' width={24} height={24} />
           Fingerprint doesn't match
         </Box>
       </Box>
-      <Box className={cx(styles.biometricContainer, styles.mb10)} sx={{ width: '480px', height: '280px !important' }}>
+      <Box className={cx(authStyles.biometricContainer, styles.mb10)} sx={{ width: '480px', height: '280px !important' }}>
         <img src='/assets/images/barcode-scanner.png' alt='Not Found' width={68} height={68} />
         Fingerprint
       </Box>
       <Link to='/login/verification'><Button variant='btnPrimary' className={styles.mb6}>Login</Button></Link>
-      <Typography className={styles.textCenter} variant='passiveText'>Don't have an account? <MuiLink href='/signup' className={styles.authLink}>Sign Up</MuiLink></Typography>
+      <Typography className={styles.textCenter} variant='passiveText'>Don't have an account? <MuiLink href='/signup' className={authStyles.authLink}>Sign Up</MuiLink></Typography>
     </Paper>
   </Paper>
 }

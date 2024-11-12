@@ -2,17 +2,18 @@ import { useLocation } from "react-router-dom"
 import { Badge, Box, Divider, FormControl, IconButton, InputAdornment, MenuItem, Select, TextField } from "@mui/material"
 import { Language, KeyboardArrowDown, NotificationsOutlined } from "@mui/icons-material"
 
-import styles from '../styles/common.module.scss'
+import styles from '../../styles/common.module.scss'
+import navBarStyles from './index.module.scss'
 
 const NavBar = () => {
   const { pathname } = useLocation()
-  return (pathname.startsWith('/login') || pathname.startsWith('/signup')) ? <></> : <Box className={styles.navBar}>
-    <Box className={styles.logoPanel}>
+  return (pathname.startsWith('/login') || pathname.startsWith('/signup')) ? <></> : <Box className={navBarStyles.navBar}>
+    <Box className={navBarStyles.logoPanel}>
       <img src='/assets/images/logo.png' alt='Not Found' />
       Omni Finance
     </Box>
-    <Box className={styles.rightNavPanel}>
-      <TextField placeholder='Search here' className={`${styles.searchBox} ${styles.mr12}`} variant='outlined' slotProps={{
+    <Box className={navBarStyles.rightNavPanel}>
+      <TextField placeholder='Search here' className={`${navBarStyles.searchBox} ${styles.mr12}`} variant='outlined' slotProps={{
         input: {
           startAdornment: (
             <InputAdornment position="start">
@@ -41,16 +42,16 @@ const NavBar = () => {
           className={styles.languageSelect}
           renderValue={(selected) => {
             return (
-              <Box className={styles.languageItem}>
-                <Language className={styles.languageIcon} />
+              <Box className={navBarStyles.languageItem}>
+                <Language className={navBarStyles.languageIcon} />
                 {selected === 'en' ? 'English' : selected === 'es' ? 'Spanish' : selected === 'pr' ? 'Portugal' : ''}
               </Box>
             );
           }}
         >
-          <MenuItem value='en' className={styles.languageItem}><Language className={styles.languageIcon} />English</MenuItem>
-          <MenuItem value='es' className={styles.languageItem}><Language className={styles.languageIcon} />Spanish</MenuItem>
-          <MenuItem value='pr' className={styles.languageItem}><Language className={styles.languageIcon} />Portuguese</MenuItem>
+          <MenuItem value='en' className={navBarStyles.languageItem}><Language className={navBarStyles.languageIcon} />English</MenuItem>
+          <MenuItem value='es' className={navBarStyles.languageItem}><Language className={navBarStyles.languageIcon} />Spanish</MenuItem>
+          <MenuItem value='pr' className={navBarStyles.languageItem}><Language className={navBarStyles.languageIcon} />Portuguese</MenuItem>
         </Select>
       </FormControl>
       <IconButton
@@ -70,7 +71,7 @@ const NavBar = () => {
           <NotificationsOutlined />
         </Badge>
       </IconButton>
-      <Divider orientation="vertical" flexItem className={`${styles.mr5} ${styles.divider}`} />
+      <Divider orientation="vertical" flexItem className={`${styles.mr5} ${navBarStyles.divider}`} />
       <img src='/assets/images/profile.png' alt='Not Found' width={44} height={44} />
     </Box>
   </Box >

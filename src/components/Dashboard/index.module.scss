@@ -1,0 +1,122 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 822px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background-color: #F6F8FA;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.modalCaption {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914;
+}
+
+.coinCheckBoxContainer {
+  width: 100% !important;
+  padding: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border-radius: 8px;
+  border: 1px solid #E1E2E3;
+  font-weight: 500;
+  font-size: 20px;
+  color: #090914;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.coinCheckBoxName {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-weight: 400;
+  font-size: 18px;
+  color: #48484D;
+}
+
+.modalButton {
+  background-color: #2C73FF;
+  width: 140px;
+  height: 48px;
+  border-radius: 24px !important;
+  color: #FFFFFF;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  text-transform: none !important;
+}
+
+.dashboardContainer {
+  box-sizing: border-box;
+  flex-grow: 1;
+  width: 0px;
+  padding: 24px 40px;
+}
+
+.assetInfo {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+}
+
+.totalCryptoValue {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 196px;
+  justify-content: space-between;
+  width: 0px;
+}
+
+.keySectionsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+}
+
+.keySection {
+  width: 0px !important;
+  align-self: stretch;
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  width: fit-content;
+  flex-grow: 1;
+}
+
+.coinList {
+  display: flex;
+  flex-direction: row;
+  gap: -12px !important;
+}
+
+.cryptoChartTitle {
+  font-weight: 600;
+  font-size: 28px;
+  color: #090914;
+}

@@ -4,8 +4,7 @@ import { Box } from "@mui/material"
 import SideBarItem from "./SideBarItem"
 import SideBarAccordionItem from "./SideBarAccorditionItem"
 
-import styles from '../../styles/common.module.scss'
-
+import sideBarStyles from './index.module.scss'
 
 const SideBar = () => {
   const [trading, setTrading] = useState(true)
@@ -14,7 +13,7 @@ const SideBar = () => {
   const [settings, setSettings] = useState(false)
   const [current, setCurrent] = useState('')
 
-  return <Box className={styles.sideBarContainer}>
+  return <Box className={sideBarStyles.sideBarContainer}>
     <SideBarItem active={current === 'dashboard'} icon='category' label='Dashboard' onClick={() => setCurrent('dashboard')} />
     <SideBarAccordionItem icon='chart' label='Trading & Asset' labels={['Asset Overview', 'Transaction History']} open={trading} onExpand={expanded => setTrading(expanded)} />
     <SideBarAccordionItem icon='money-send' label='Withdrawal' labels={['Crypto', 'Bank Accounts']} open={withdrawal} onExpand={expanded => setWithdrawal(expanded)} />

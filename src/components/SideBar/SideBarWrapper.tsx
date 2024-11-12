@@ -2,9 +2,9 @@ import { ReactElement, ReactNode } from 'react';
 import { useLocation } from 'react-router-dom'
 import { Box } from '@mui/material'
 
-import SideBar from './SideBar'
+import SideBar from '.'
 
-import styles from '../styles/common.module.scss'
+import styles from './index.module.scss'
 
 interface SideBarWrapperProps {
   children?: ReactNode

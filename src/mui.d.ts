@@ -36,7 +36,6 @@ declare module "@mui/material/Typography" {
     weekCoinName: true;
     keySectionTitle: true;
     keySectionDescription: true;
-    keySectionAction: true;
   }
 }
 
@@ -50,6 +49,7 @@ declare module "@mui/material/Button" {
   interface ButtonPropsVariantOverrides {
     btnPrimary: true;
     btnLight: true;
+    keySectionAction: true;
   }
 }
 

@@ -10,6 +10,10 @@
   margin-bottom: 16px !important;
 }
 
+.mb5 {
+  margin-bottom: 20px !important;
+}
+
 .mb6 {
   margin-bottom: 24px !important;
 }
@@ -42,16 +46,40 @@
   margin-bottom: 60px !important;
 }
 
+.mb6px {
+  margin-bottom: 6px !important;
+}
+
+.mb10px {
+  margin-bottom: 10px !important;
+}
+
+.mb30px {
+  margin-bottom: 30px !important;
+}
+
 .mt12 {
   margin-top: 48px !important;
+}
+
+.mr0 {
+  margin-right: 0px !important;
 }
 
 .mr2 {
   margin-right: 8px !important;
 }
 
+.mr4 {
+  margin-right: 16px !important;
+}
+
 .mr5 {
   margin-right: 20px !important;
+}
+
+.mr6 {
+  margin-right: 24px !important;
 }
 
 .mr10 {
@@ -60,6 +88,10 @@
 
 .mr12 {
   margin-right: 48px !important;
+}
+
+.mr10px {
+  margin-right: 10px !important;
 }
 
 .mr30px {
@@ -82,6 +114,10 @@
   padding: 16px !important;
 }
 
+.p6 {
+  padding: 24px !important;
+}
+
 .g6 {
   gap: 24px !important;
 }
@@ -102,37 +138,12 @@
   color: #090914 !important;
 }
 
-.inputField {
-  height: 48px;
-  border-radius: 24px !important;
-  padding-left: 4px;
-  font-size: 16px;
-  font-weight: 500;
-}
-
 .textCenter {
   text-align: center;
 }
 
-.authLink {
-  text-decoration: none !important;
-  font-size: 16px !important;
-  font-weight: 500 !important;
-  color: #090914 !important;
-
-  &:hover {
-    color: #2c73ff !important;
-  }
-}
-
 .success {
   color: #34b86d;
-}
-
-.backContainer {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
 }
 
 .containerBetween {
@@ -141,18 +152,16 @@
   justify-content: space-between;
 }
 
-.tfaContainerBetween {
+.container {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  gap: 120px;
 }
 
 .textPrimary {
   color: #2c73ff !important;
 }
 
-.changeEmailContainer {
+.containerEnd {
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
@@ -160,12 +169,6 @@
 
 .noDecoration {
   text-decoration: none !important;
-}
-
-.tfaButtonContainer {
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
 }
 
 .w60 {
@@ -183,194 +186,12 @@
   cursor: pointer;
 }
 
-.biometricContainer {
-  width: 0px;
-  flex-grow: 1;
-  background-color: #EAF2FF;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: center;
-  height: 180px;
-  justify-content: center;
-  border-radius: 20px;
-}
-
-.biometricAuthResult {
-  display: flex;
-  flex-direction: row;
-  gap: 8px;
-  color: #FA5014;
-  font-size: 16px;
-  font-weight: 400;
-}
-
-.navBar {
-  // width: 100vw;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  padding: 18px 40px 18px 24px;
-  align-items: center;
-  background-color: #FFFFFF;
-}
-
-.logoPanel {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  align-items: center;
-  color: #63657E;
-  font-size: 21px;
-  font-weight: 600;
-}
-
-.rightNavPanel {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-.searchBox {
-  font-size: 16px;
-  width: 256px;
-  height: 44px;
-}
-
-.languageItem {
-  color: #090914;
-  font-size: 16px;
-  font-weight: 400;
-  vertical-align: middle;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-.languageIcon {
-  font-size: 20px !important;
-  margin-right: 8px;
-}
-
-.divider {
-  height: 44px;
-}
-
-.sideBarWrapper {
-  display: flex;
-  flex-direction: row;
-  height: fit-content;
-}
-
-.sideBarContainer {
-  background-color: #FFFFFF;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  min-height: calc(100vh - 84px);
-}
-
-.sideBarItem {
-  width: 260px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 8px;
-  border-radius: 10px;
-  color: #090914;
-  font-weight: 400;
-  font-size: 20px;
-  padding: 13px 16px;
-  cursor: pointer;
-}
-
-.sideBarItemActive {
-  background-color: #2C73FF;
-  color: white;
-}
-
-.sideBarAccordionItem {
-  width: 260px;
-  display: flex;
-  flex-direction: column;
-  gap: 0px;
-  border-radius: 10px;
-  color: #090914;
-  font-weight: 400;
-  font-size: 20px;
-  padding: 13px 16px;
-  cursor: pointer;
-  padding: 12px 16px;
-}
-
-.sideBarAccordionItemActive {
-  background-color: #2C73FF !important;
-  color: white !important;
-}
-
-.accordionBorderNone {
-  box-shadow: none !important;
-}
-
 .borderRadius10 {
   border-radius: 10px !important;
 }
 
-.accordionMarginNone {
-  margin: 0px !important;
-  padding: 0px !important;
-}
-
-.sideBarAccordionSummaryWrapper {
-  margin: 0px !important;
-  min-height: 0px !important;
-}
-
-.sideBarAccordionSummary {
-  display: flex;
-  flex-direction: row;
-  gap: 8px;
-  align-items: center;
-  margin: 0px !important;
-  padding: 0px !important;
-}
-
-.sideBarDetailsContainer {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.sideBarAccordionChild {
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 25px;
-  color: white;
-}
-
-.dashboardContainer {
-  box-sizing: border-box;
-  flex-grow: 1;
-  width: 0px;
-  padding: 24px 40px;
-}
-
-.assetInfo {
-  display: flex;
-  flex-direction: row;
-  gap: 28px;
-}
-
-.totalCryptoValue {
-  background-color: white;
-  border-radius: 16px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  height: 196px;
-  justify-content: space-between;
-  width: 0px;
+.borderRadius4 {
+  border-radius: 16px !important;
 }
 
 .flexGrow1 {
@@ -391,32 +212,23 @@
   align-items: center;
 }
 
-.coinList {
-  display: flex;
-  flex-direction: row;
-  gap: -12px !important;
-}
-
-.keySectionsContainer {
-  display: flex;
-  flex-direction: row;
-  gap: 28px;
-}
-
-.keySection {
-  width: 0px !important;
-  align-self: stretch;
-  background-color: white;
-  border-radius: 16px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 24px;
-  width: fit-content;
-  flex-grow: 1;
-}
-
 .innerSection {
   display: flex;
   flex-direction: column;
+}
+
+.floatRight {
+  float: right;
+}
+
+.textDecorationNone {
+  text-transform: none !important;
+}
+
+.fullWidth {
+  width: 100% !important;
+}
+
+.fontBold {
+  font-weight: bold !important;
 }

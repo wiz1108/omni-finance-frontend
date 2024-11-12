@@ -1,7 +1,7 @@
+import { ReactNode } from 'react'
 import { Box } from '@mui/material'
 
-import styles from '../../styles/common.module.scss'
-import { ReactNode } from 'react'
+import styles from './index.module.scss'
 
 interface SideBarItemProps {
   active?: boolean,

@@ -24,7 +24,7 @@ const ConfirmationModal = ({ open, onClose, onSubmit }: ConfirmationModalProps) 
       <Box className={cx(dashboardStyles.modalBody)}>
         <Box className={cx(styles.containerBetween, styles.mb6px)}>
           <Typography className={paymentStyles.confirmationLabel}>Confirmation</Typography>
-          <IconButton aria-label="delete" onClick={() => onClose()}>
+          <IconButton aria-label="close" onClick={() => onClose()}>
             <Close sx={{ fontSize: '24px', color: '#090914' }} />
           </IconButton>
         </Box>

@@ -1,0 +1,58 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 628px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 32px !important;
+  color: #090914 !important;
+}
+
+.sentVerification {
+  padding: 10px 16px !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  background-color: #34B86D1A !important;
+  color: #34B86D !important;
+  border-radius: 10px !important;
+}
+
+.verifyCodeLabel {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+}
+
+.resendContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.resend {
+  text-decoration: none !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  color: #2c73ff !important;
+}

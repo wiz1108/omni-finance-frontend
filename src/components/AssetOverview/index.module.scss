@@ -1,0 +1,211 @@
+.assetOverviewContainer {
+  padding: 28px 40px;
+  width: 100%;
+}
+
+.assetOverviewTitle {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914;
+}
+
+.panelsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  width: 100%;
+}
+
+.leftPanel {
+  min-width: 300px;
+  flex-grow: 0;
+}
+
+.rightPanel {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cryptoValuePanel {
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.totalCryptoValue {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #48484D;
+  margin-bottom: 16px !important;
+  margin-left: 20px !important;
+}
+
+.cryptoValueDivider {
+  border-bottom-color: #E1E2E3;
+  width: 100%;
+}
+
+.cryptoValuePricePanel {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.cryptoValuePrice {
+  font-weight: 600 !important;
+  font-size: 40px !important;
+  color: #090914 !important;
+  line-height: 50px !important;
+}
+
+.coinList {
+  display: flex;
+  flex-direction: row;
+  gap: -12px !important;
+  margin-left: 20px;
+}
+
+.assetList {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.assetListLabel {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #090914;
+  margin-left: 20px !important;
+  margin-top: 20px !important;
+}
+
+.coinItem {
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coinInfo {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+.coinName {
+  display: flex;
+  flex-direction: column;
+}
+
+.coinSymbol {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #090914 !important;
+}
+
+.coinPrice {
+  font-weight: 400 !important;
+  font-size: 12px !important;
+  color: #48484D !important;
+}
+
+.coinAmount {
+  font-weight: 400;
+  font-size: 16px;
+  color: #090914;
+}
+
+.coinBorderBottom {
+  border-bottom: 1px solid #E1E2E3;
+}
+
+.addMoreButton {
+  width: 100% !important;
+  height: 56px !important;
+  background-color: white !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #090914 !important;
+  border-radius: 16px !important;
+  text-transform: none !important;
+}
+
+.cryptoChartTitle {
+  font-weight: 600 !important;
+  font-size: 28px !important;
+  color: #090914;
+}
+
+.tradeActionPanelGroup {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+}
+
+.tradeActionPanel {
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.tradeActionTitle {
+  width: fit-content;
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+  margin-bottom: 20px !important;
+}
+
+.tradeFieldGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.tradeField {
+  flex-grow: 1;
+}
+
+.tradeFieldName {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  margin-bottom: 12px !important;
+  width: fit-content !important;
+}
+
+.tradeActionInput {
+  height: 48px;
+  font-weight: 400;
+  font-size: 16px;
+  color: #8E8F96;
+  border-radius: 24px;
+}
+
+.plusMinusIconGroup {
+  display: flex;
+  flex-direction: row;
+}
+
+.tradeActionButton {
+  height: 48px;
+  border-radius: 56px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  text-transform: none !important;
+}

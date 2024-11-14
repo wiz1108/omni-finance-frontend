@@ -1,0 +1,82 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 628px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.modalTitle {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  color: #090914 !important;
+}
+
+.modalCaption {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+}
+
+.fieldLabel {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+  margin-bottom: 8px !important;
+}
+
+.fieldName {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  color: #48484D !important;
+}
+
+.fieldValue {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.editTradeButton {
+  flex-grow: 1 !important;
+  text-transform: none !important;
+  border-radius: 56px !important;
+  border: 1px solid #E1E2E3 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  height: 48px !important;
+}
+
+.confirmButton {
+  flex-grow: 1 !important;
+  text-transform: none !important;
+  border-radius: 56px !important;
+  height: 48px !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+}

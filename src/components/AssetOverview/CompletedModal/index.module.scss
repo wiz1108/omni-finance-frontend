@@ -1,0 +1,36 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 628px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalBody {
+  padding: 60px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+  margin-bottom: 60px !important;
+}
+
+.viewInvoiceButton {
+  width: 100% !important;
+  height: 48px !important;
+  background-color: #2C73FF !important;
+  color: white !important;
+  border-radius: 56px !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  text-transform: none !important;
+}

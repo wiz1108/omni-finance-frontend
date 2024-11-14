@@ -25,7 +25,7 @@ const WithdrawModal = ({ open, onClose, onSubmit }: WithdrawModalProps) => {
     <Box className={dashboardStyles.modalContainer}>
       <Box className={dashboardStyles.modalHeader}>
         <Typography variant='tfaLabel'>Select Payment Gateway</Typography>
-        <IconButton aria-label="delete" onClick={() => onClose()}>
+        <IconButton aria-label="close" onClick={() => onClose()}>
           <Close sx={{ fontSize: '24px', color: '#090914' }} />
         </IconButton>
       </Box>

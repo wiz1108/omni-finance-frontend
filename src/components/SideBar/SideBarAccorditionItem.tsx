@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Accordion, AccordionDetails, AccordionSummary, Box } from '@mui/material'
 import { styled } from '@mui/material/styles';
 import { ExpandMore } from "@mui/icons-material"
@@ -11,6 +12,7 @@ interface SideBarAccorditionItemProps {
   icon: string,
   label: string,
   labels: Array<string>,
+  links?: Array<string>,
   open?: boolean,
   onExpand: (expanded: boolean) => void
 }
@@ -24,7 +26,7 @@ const CustomAccordionSummary = styled(AccordionSummary)({
   },
 });
 
-const SideBarAccordionItem = ({ active, icon, label, labels, open, onExpand }: SideBarAccorditionItemProps) => {
+const SideBarAccordionItem = ({ active, icon, label, labels, links, open, onExpand }: SideBarAccorditionItemProps) => {
   return <Accordion className={cx(sideBarStyles.sideBarAccordionItem, styles.borderRadius10, sideBarStyles.accordionBorderNone, sideBarStyles.accordionMarginNone, { [sideBarStyles.sideBarAccordionItemActive]: open })} sx={{
     '&:before': {
       display: 'none'
@@ -42,9 +44,9 @@ const SideBarAccordionItem = ({ active, icon, label, labels, open, onExpand }: S
     </CustomAccordionSummary>
     <AccordionDetails className={sideBarStyles.sideBarDetailsContainer}>
       {
-        labels.map(label => <Box className={sideBarStyles.sideBarAccordionChild} key={label}>
+        labels.map((label, index) => <Link to={!!links ? links[index] : '/'} className={sideBarStyles.sideBarLink}><Box className={sideBarStyles.sideBarAccordionChild} key={label}>
           {label}
-        </Box>)
+        </Box></Link>)
       }
     </AccordionDetails>
   </Accordion>

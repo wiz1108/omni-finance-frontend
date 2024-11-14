@@ -7,15 +7,15 @@ import SideBarAccordionItem from "./SideBarAccorditionItem"
 import sideBarStyles from './index.module.scss'
 
 const SideBar = () => {
-  const [trading, setTrading] = useState(true)
+  const [trading, setTrading] = useState(false)
   const [withdrawal, setWithdrawal] = useState(false)
   const [cards, setCards] = useState(false)
   const [settings, setSettings] = useState(false)
   const [current, setCurrent] = useState('')
 
   return <Box className={sideBarStyles.sideBarContainer}>
-    <SideBarItem active={current === 'dashboard'} icon='category' label='Dashboard' onClick={() => setCurrent('dashboard')} />
-    <SideBarAccordionItem icon='chart' label='Trading & Asset' labels={['Asset Overview', 'Transaction History']} open={trading} onExpand={expanded => setTrading(expanded)} />
+    <SideBarItem active={current === 'dashboard'} icon='category' label='Dashboard' link='/dashboard' onClick={() => setCurrent('dashboard')} />
+    <SideBarAccordionItem icon='chart' label='Trading & Asset' labels={['Asset Overview', 'Transaction History']} links={['/trading-asset/assets', '/trading-asset/transactions']} open={trading} onExpand={expanded => setTrading(expanded)} />
     <SideBarAccordionItem icon='money-send' label='Withdrawal' labels={['Crypto', 'Bank Accounts']} open={withdrawal} onExpand={expanded => setWithdrawal(expanded)} />
     <SideBarItem active={current === 'wallet'} icon='wallet' label='Payments' onClick={() => setCurrent('wallet')} />
     <SideBarItem active={current === 'calendar-tick'} icon='calendar-tick' label='Booking' onClick={() => setCurrent('calendar-tick')} />

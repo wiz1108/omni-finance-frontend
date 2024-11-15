@@ -126,6 +126,10 @@
   padding: 16px !important;
 }
 
+.pl5 {
+  padding-left: 20px !important;
+}
+
 .p6 {
   padding: 24px !important;
 }
@@ -247,4 +251,13 @@
 
 .borderRightNone {
   border-right: none !important;
+}
+
+.noBorder {
+  border: none !important
+}
+
+.containerVertical {
+  display: flex;
+  flex-direction: column;
 }

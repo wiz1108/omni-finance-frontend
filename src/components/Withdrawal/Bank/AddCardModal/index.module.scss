@@ -1,0 +1,68 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 822px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalHeader {
+  height: 68px;
+  padding: 20px 24px;
+  background-color: #F6F8FA;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.modalBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardDetailsCaption {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+  margin-bottom: 28px !important;
+}
+
+.inputLabel {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  width: fit-content;
+}
+
+.nextButton {
+  padding: 16px 36px !important;
+  height: 48px !important;
+  // background-color: #F2F2F2 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+  width: 180px;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-grow: 1 !important;
+  width: 0px !important;
+}

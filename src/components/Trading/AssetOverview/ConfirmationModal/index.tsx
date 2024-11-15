@@ -3,7 +3,7 @@ import { Close } from "@mui/icons-material"
 import cx from 'classnames'
 
 import confirmModalStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '../../../../styles/common.module.scss'
 
 interface ConfirmationModalProps {
   open: boolean;

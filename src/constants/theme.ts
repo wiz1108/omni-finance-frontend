@@ -341,6 +341,22 @@ const theme = createTheme({
             },
           }),
         },
+        {
+          props: { variant: "negApr" },
+          style: () => ({
+            borderRadius: "4px !important",
+            padding: "4px 4px 4px 4px",
+            backgroundColor: "#FA5014",
+            color: "#FFFFFF",
+            fontSize: "12px",
+            fontWeight: 500,
+            lineHeight: "16px",
+            height: "24px",
+            "& .MuiChip-label": {
+              padding: "0px",
+            },
+          }),
+        },
       ],
     },
   },

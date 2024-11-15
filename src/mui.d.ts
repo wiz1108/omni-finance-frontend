@@ -59,5 +59,6 @@ declare module "@mui/material/Chip" {
     warningMsg: true;
     biometricSuccess: true;
     apr: true;
+    negApr: true;
   }
 }

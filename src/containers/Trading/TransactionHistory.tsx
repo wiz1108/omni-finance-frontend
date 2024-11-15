@@ -1,4 +1,4 @@
-import TransactionHistoryComponent from '../components/TransactionHistory'
+import TransactionHistoryComponent from '../../components/Trading/TransactionHistory'
 
 const TransactionHistory = () => {
   return <TransactionHistoryComponent />

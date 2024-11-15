@@ -18,8 +18,9 @@ import Verification from './pages/Login/Verification'
 import Fingerprint from './pages/Login/Fingerprint'
 import FaceRecognition from './pages/Login/FaceRecognition'
 import Dashboard from './pages/Dashboard'
-import AssetOverview from './pages/AssetOverview'
-import TransactionHistory from './pages/TransactionHistory'
+import AssetOverview from './pages/Trading/AssetOverview'
+import TransactionHistory from './pages/Trading/TransactionHistory'
+import Crypto from './pages/Withdrawal/Crypto'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -49,6 +50,7 @@ function App() {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/trading-asset/assets" element={<AssetOverview />} />
           <Route path="/trading-asset/transactions" element={<TransactionHistory />} />
+          <Route path="/withdrawal/crypto" element={<Crypto />} />
           <Route path="*" element={<Navigate to='/signup' />} />
         </Routes>
       </SideBarWrapper>

@@ -44,7 +44,7 @@ const SideBarAccordionItem = ({ active, icon, label, labels, links, open, onExpa
     </CustomAccordionSummary>
     <AccordionDetails className={sideBarStyles.sideBarDetailsContainer}>
       {
-        labels.map((label, index) => <Link to={!!links ? links[index] : '/'} className={sideBarStyles.sideBarLink}><Box className={sideBarStyles.sideBarAccordionChild} key={label}>
+        labels.map((label, index) => <Link to={!!links ? links[index] : '/'} className={sideBarStyles.sideBarLink} key={label}><Box className={sideBarStyles.sideBarAccordionChild}>
           {label}
         </Box></Link>)
       }

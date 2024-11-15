@@ -18,7 +18,7 @@ import ConfirmationModal from './ConfirmationModal'
 import CompletedModal from './CompletedModal'
 
 import assetsStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '../../../styles/common.module.scss'
 
 ChartJS.register(LineElement, CategoryScale, LinearScale, PointElement, Legend, Tooltip);
 

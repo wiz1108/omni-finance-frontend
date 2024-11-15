@@ -5,7 +5,7 @@ import cx from 'classnames'
 
 import SearchSelect from "./SearchSelect"
 
-import styles from '../../styles/common.module.scss'
+import styles from '../../../styles/common.module.scss'
 import transactionsStyles from './index.module.scss'
 
 const TransactionHistory = () => {

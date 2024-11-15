@@ -2,7 +2,7 @@ import { Box, Button, Modal, Typography } from "@mui/material"
 import cx from 'classnames'
 
 import completedModalStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '../../../../styles/common.module.scss'
 
 interface CompletedModalProps {
   open: boolean;

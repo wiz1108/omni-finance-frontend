@@ -1,4 +1,4 @@
-import TransactionHistoryContainer from '../containers/TransactionHistory'
+import TransactionHistoryContainer from '../../containers/Trading/TransactionHistory'
 
 const TransactionHistory = () => {
   return <TransactionHistoryContainer />

@@ -1,0 +1,103 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 822px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalHeader {
+  height: 68px;
+  padding: 20px 24px;
+  background-color: #F6F8FA;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.modalBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.amountCaption {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+  margin-bottom: 16px !important;
+}
+
+.coinInfoContainer {
+  border: 1px solid #E1E2E3;
+  border-radius: 8px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.coinInnerContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.coinName {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #48484D !important;
+}
+
+.coinPrice {
+  font-weight: 600 !important;
+  font-size: 32px !important;
+  color: #090914 !important;
+}
+
+.addAmountDescCaption {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914 !important;
+  margin-bottom: 20px !important;
+}
+
+.addAmountCaption {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  margin-bottom: 12px !important;
+}
+
+.backButton {
+  padding: 16px 36px !important;
+  height: 48px !important;
+  background-color: transparent !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+  border: 1px solid #A9ABB1 !important;
+}
+
+.nextButton {
+  padding: 16px 36px !important;
+  height: 48px !important;
+  // background-color: #F2F2F2 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+}

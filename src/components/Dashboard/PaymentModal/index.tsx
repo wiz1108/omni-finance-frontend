@@ -8,13 +8,13 @@ import paymentStyles from './index.module.scss'
 import dashboardStyles from '../index.module.scss'
 import styles from '../../../styles/common.module.scss'
 
-interface WithdrawModalProps {
+interface PaymentModalProps {
   open: boolean;
   onClose: () => void;
   onSubmit: () => void;
 }
 
-const WithdrawModal = ({ open, onClose, onSubmit }: WithdrawModalProps) => {
+const PaymentModal = ({ open, onClose, onSubmit }: PaymentModalProps) => {
   return <Modal
     open={open}
     onClose={onClose}
@@ -48,4 +48,4 @@ const WithdrawModal = ({ open, onClose, onSubmit }: WithdrawModalProps) => {
   </Modal>
 }
 
-export default WithdrawModal
+export default PaymentModal

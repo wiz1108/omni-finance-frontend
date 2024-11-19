@@ -22,13 +22,13 @@ const Bank = () => {
         <Table size="small" aria-label="a dense table">
           <TableHead>
             <TableRow className={bankStyles.accountTableHeaderRow}>
-              <TableCell className={cx(bankStyles.tableHeader, styles.pl5)}>Card</TableCell>
-              <TableCell className={bankStyles.tableHeader}>Type</TableCell>
-              <TableCell className={bankStyles.tableHeader}>Status</TableCell>
-              <TableCell className={bankStyles.tableHeader}>Exp. date</TableCell>
-              <TableCell className={bankStyles.tableHeader}>Currency</TableCell>
-              <TableCell className={bankStyles.tableHeader}>Balance</TableCell>
-              <TableCell className={bankStyles.tableHeader}>State</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader, styles.pl5)}>Card</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>Type</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>Status</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>Exp. date</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>Currency</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>Balance</TableCell>
+              <TableCell className={cx(bankStyles.accountTableHeader)}>State</TableCell>
             </TableRow>
           </TableHead>
           <TableBody className={bankStyles.accountTableBody}>

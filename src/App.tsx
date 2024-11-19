@@ -22,6 +22,7 @@ import AssetOverview from './pages/Trading/AssetOverview'
 import TransactionHistory from './pages/Trading/TransactionHistory'
 import Crypto from './pages/Withdrawal/Crypto'
 import Bank from './pages/Withdrawal/Bank'
+import Payments from './pages/Payments'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -53,6 +54,7 @@ function App() {
           <Route path="/trading-asset/transactions" element={<TransactionHistory />} />
           <Route path="/withdrawal/crypto" element={<Crypto />} />
           <Route path="/withdrawal/bank" element={<Bank />} />
+          <Route path="/payments" element={<Payments />} />
           <Route path="*" element={<Navigate to='/signup' />} />
         </Routes>
       </SideBarWrapper>

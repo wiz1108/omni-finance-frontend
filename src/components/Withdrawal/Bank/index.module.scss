@@ -57,10 +57,16 @@
 
 .accountTableRow {
   background-color: #F9F9F9 !important;
-  padding: 20px !important;
   border-bottom: none !important;
   border-radius: 10px !important;
-  padding: 20px !important;
+  height: 78px !important;
+}
+
+.accountTableHeaderRow {
+  background-color: white !important;
+  border-bottom: none !important;
+  border-radius: 10px !important;
+  height: 78px !important;
 }
 
 .accountTableHeaderRow {
@@ -98,9 +104,9 @@
 }
 
 .transactionHistoryLabel {
-  font-weight: 500;
-  font-size: 28px;
-  color: #090914;
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
 }
 
 .historyLabelContainer {
@@ -116,18 +122,18 @@
 }
 
 .filterLabel {
-  font-weight: 400;
-  font-size: 16px;
-  color: #8E8F96;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #8E8F96 !important;
   margin-right: 20px !important;
 }
 
 .filterSelect {
   height: 40px !important;
   border-radius: 8px !important;
-  font-weight: 400;
-  font-size: 16px;
-  color: #090914;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #090914 !important;
 }
 
 .transactionTableContainer {
@@ -139,6 +145,16 @@
 .tableHeader {
   background-color: #F9F9F9 !important;
   height: 63px;
+}
+
+.accountTableHeader {
+  background-color: white !important;
+  height: 63px;
+  padding-left: 0px;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  border: none !important;
 }
 
 .tableHeaderCell {

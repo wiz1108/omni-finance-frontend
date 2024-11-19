@@ -33,7 +33,6 @@ const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
         <Select
           labelId="demo-simple-select-label"
           id="demo-simple-select"
-          label="Card Type"
           inputProps={{ 'aria-label': 'Without label' }}
         >
           <MenuItem value='mastercard'><Box className={bankStyles.cardContainer}>

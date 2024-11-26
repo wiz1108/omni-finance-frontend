@@ -5,6 +5,7 @@ import cx from 'classnames'
 import PaymentCheckBox from "../../Dashboard/PaymentModal/PaymentCheckBox"
 
 import modalStyles from './index.module.scss'
+import paymentStyles from '../index.module.scss'
 import styles from '../../../styles/common.module.scss'
 
 interface PaymentModalProps {
@@ -23,7 +24,7 @@ const PaymentModal = ({ open, onClose, onSubmit }: PaymentModalProps) => {
   >
     <Box className={modalStyles.modalContainer}>
       <Box className={modalStyles.modalHeader}>
-        <Typography variant='tfaLabel'>Select Payment Gateway</Typography>
+        <Typography className={paymentStyles.selectCaption}>Select Payment Gateway</Typography>
         <IconButton aria-label="close" onClick={() => onClose()}>
           <Close sx={{ fontSize: '24px', color: '#090914' }} />
         </IconButton>

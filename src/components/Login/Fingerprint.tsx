@@ -15,12 +15,12 @@ const Fingerprint = () => {
     setTab(e.target.innerText)
   };
 
-  return <Paper variant='basePaper'>
-    <Paper variant='inputPanel'>
-      <Typography variant='authPageHeader' className={styles.mb12}>Login</Typography>
+  return <Paper className={authStyles.basePaper}>
+    <Paper className={authStyles.inputPanel}>
+      <Typography className={cx(authStyles.authPageHeader, styles.mb12)}>Login</Typography>
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       <Box className={styles.containerBetween}>
-        <Typography variant='inputLabel' className={styles.mb6}>Fingerprint</Typography>
+        <Typography className={cx(authStyles.inputLabel, styles.mb6)}>Fingerprint</Typography>
         <Box className={authStyles.biometricAuthResult}>
           <img src='/assets/icons/error.png' alt='Not Found' width={24} height={24} />
           Fingerprint doesn't match
@@ -30,8 +30,8 @@ const Fingerprint = () => {
         <img src='/assets/images/barcode-scanner.png' alt='Not Found' width={68} height={68} />
         Fingerprint
       </Box>
-      <Link to='/login/verification'><Button variant='btnPrimary' className={styles.mb6}>Login</Button></Link>
-      <Typography className={styles.textCenter} variant='passiveText'>Don't have an account? <MuiLink href='/signup' className={authStyles.authLink}>Sign Up</MuiLink></Typography>
+      <Link to='/login/verification'><Button className={cx(styles.primaryButton, styles.mb6)}>Login</Button></Link>
+      <Typography className={cx(authStyles.passiveText, styles.textCenter)}>Don't have an account? <MuiLink href='/signup' className={authStyles.authLink}>Sign Up</MuiLink></Typography>
     </Paper>
   </Paper>
 }

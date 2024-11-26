@@ -3,6 +3,7 @@ import { Close } from "@mui/icons-material";
 import { Box, Button, FormControl, IconButton, InputLabel, MenuItem, Modal, Select, Typography } from "@mui/material";
 
 import modalStyles from './index.module.scss'
+import paymentStyles from '../index.module.scss'
 import styles from '../../../styles/common.module.scss'
 
 interface SelectProviderModalProps {
@@ -20,7 +21,7 @@ const SelectProviderModal = ({ open, onClose, onSubmit }: SelectProviderModalPro
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
-      <Typography variant='tfaLabel'>Electricity Bill</Typography>
+      <Typography className={paymentStyles.selectCaption}>Electricity Bill</Typography>
       <IconButton aria-label="close" onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
@@ -33,6 +34,7 @@ const SelectProviderModal = ({ open, onClose, onSubmit }: SelectProviderModalPro
           labelId="demo-simple-select-label"
           id="demo-simple-select"
           inputProps={{ 'aria-label': 'Without label' }}
+          className={styles.roundSelect}
         >
           <MenuItem value='mastercard'><Box className={modalStyles.cardContainer}>
             <img src='/assets/images/payments/mastercard.png' width={52} height={36} alt='Not Found' />

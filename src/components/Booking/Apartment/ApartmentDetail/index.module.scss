@@ -1,0 +1,105 @@
+.aptDetailContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 60px;
+}
+
+.aptInfoContainer {
+  display: flex;
+  flex-direction: column;
+  width: 0px;
+  flex-grow: 2;
+}
+
+.aptMapContainer {
+  width: 0px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.aptDetailInfoContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 120px;
+  justify-content: space-between;
+}
+
+.price {
+  font-weight: 600 !important;
+  font-size: 40px !important;
+  color: #2C73FF;
+}
+
+.aptName {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914;
+  margin-bottom: 16px;
+}
+
+.locationContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.locationLabel {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D;
+}
+
+.starContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10 px;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D;
+  margin-bottom: 40px !important;
+}
+
+.facilitiesLabel {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  color: #090914;
+  margin-bottom: 16px !important;
+}
+
+.mapBox {
+  flex-grow: 1;
+}
+
+.bookNowButton {
+  width: 100%;
+  height: 48px !important;
+  border-radius: 6px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  text-transform: none !important;
+}
+
+.relatedLabel {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914;
+  margin-bottom: 28px !important;
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}

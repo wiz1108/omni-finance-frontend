@@ -15,15 +15,15 @@ const Login = () => {
     setTab(e.target.innerText)
   };
 
-  return <Paper variant='basePaper'>
-    <Paper variant='inputPanel'>
-      <Typography variant='authPageHeader' className={styles.mb12}>Login</Typography>
+  return <Paper className={authStyles.basePaper}>
+    <Paper className={authStyles.inputPanel}>
+      <Typography className={cx(authStyles.authPageHeader, styles.mb12)}>Login</Typography>
       <Tabs labels={['Password', 'Biometric']} className={styles.mb10} value={tab} onChange={onTabChange} />
       {
         tab === 'Password' ? <>
-          <Typography variant='inputLabel' className={styles.mb3}>Email</Typography>
+          <Typography className={cx(authStyles.inputLabel, styles.mb3)}>Email</Typography>
           <TextField placeholder='Write email here' className={cx(authStyles.inputField, styles.mb6)} variant='outlined' />
-          <Typography variant='inputLabel' className={styles.mb3}>Password</Typography>
+          <Typography className={cx(authStyles.inputLabel, styles.mb3)}>Password</Typography>
           <TextField placeholder='Write password' type='password' className={cx(authStyles.inputField, styles.mb2)} variant='outlined' />
           <Box className={cx(styles.containerEnd, styles.mb12)}><MuiLink href='/login/forgot-password' className={`${authStyles.authLink} ${styles.textPrimary}`}>Forgot Password ?</MuiLink></Box>
         </> : <Box className={`${styles.containerBetween} ${styles.g6} ${styles.mb12}`}>
@@ -37,8 +37,8 @@ const Login = () => {
           </Box>
         </Box>
       }
-      <Link to='/login/verification'><Button variant='btnPrimary' className={styles.mb6}>Login</Button></Link>
-      <Typography className={styles.textCenter} variant='passiveText'>Don't have an account? <MuiLink href='/signup' className={authStyles.authLink}>Sign Up</MuiLink></Typography>
+      <Link to='/login/verification'><Button className={cx(styles.primaryButton, styles.mb6)}>Login</Button></Link>
+      <Typography className={cx(authStyles.passiveText, styles.textCenter)}>Don't have an account? <MuiLink href='/signup' className={authStyles.authLink}>Sign Up</MuiLink></Typography>
     </Paper>
   </Paper>
 }

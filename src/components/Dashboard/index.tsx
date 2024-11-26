@@ -117,16 +117,16 @@ const Dashboard = () => {
 
   return <Box className={cx(dashboardStyles.dashboardContainer, styles.mb7)}>
     <Box className={styles.mb7}>
-      <Typography variant='pageHeader' className={styles.mb7}>Portfolio Overview</Typography>
+      <Typography className={dashboardStyles.pageHeader}>Portfolio Overview</Typography>
     </Box>
     <Box className={cx(dashboardStyles.assetInfo, styles.mb10)}>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow2)}>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
-          <Typography variant='totalCryptoValue'>Total Crypto Value</Typography>
-          <Chip variant='apr' label="+7.45% APR" />
+          <Typography className={dashboardStyles.totalCryptoValueLabel}>Total Crypto Value</Typography>
+          <Chip className={styles.apr} label="+7.45% APR" />
         </Box>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
-          <Typography variant='totalValueNumber'>$10,500</Typography>
+          <Typography className={dashboardStyles.totalValueNumber}>$10,500</Typography>
           <Box className={dashboardStyles.coinList}>
             <img className={styles.mlm3} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1.png' width={56} height={56} alt='Not Found' />
             <img className={styles.mlm3} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png' width={56} height={56} alt='Not Found' />
@@ -137,61 +137,61 @@ const Dashboard = () => {
       </Box>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow1)}>
         <img className={styles.mb6} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1.png' width={56} height={56} alt='Not Found' />
-        <Typography variant='weekCoinName' className={styles.mb2}>Bitcoin (BTC)</Typography>
+        <Typography className={cx(dashboardStyles.weakCoinName, styles.mb2)}>Bitcoin (BTC)</Typography>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
-          <Typography variant='coinPrice'>$8,000</Typography>
-          <Chip variant='apr' label="+7.45% APR" />
+          <Typography className={dashboardStyles.coinPrice}>$8,000</Typography>
+          <Chip className={styles.apr} label="+7.45% APR" />
         </Box>
       </Box>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow1)}>
         <img className={styles.mb6} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png' width={56} height={56} alt='Not Found' />
-        <Typography variant='weekCoinName' className={styles.mb2}>Ethereum (ETH)</Typography>
+        <Typography className={cx(dashboardStyles.weakCoinName, styles.mb2)}>Ethereum (ETH)</Typography>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
-          <Typography variant='coinPrice'>$2,000</Typography>
-          <Chip variant='apr' label="+7.45% APR" />
+          <Typography className={dashboardStyles.coinPrice}>$2,000</Typography>
+          <Chip className={styles.apr} label="+7.45% APR" />
         </Box>
       </Box>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow1)}>
-        <Box className={dashboardStyles.coinList}>
+        <Box className={cx(dashboardStyles.coinList, styles.mb6)}>
           <img src='https://s2.coinmarketcap.com/static/img/coins/64x64/1.png' width={56} height={56} alt='Not Found' />
           <img className={styles.mlm3} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png' width={56} height={56} alt='Not Found' />
           <img className={styles.mlm3} src='https://s2.coinmarketcap.com/static/img/coins/64x64/825.png' width={56} height={56} alt='Not Found' />
           <img className={styles.mlm3} src='https://s2.coinmarketcap.com/static/img/coins/64x64/1839.png' width={56} height={56} alt='Not Found' />
         </Box>
-        <Typography variant='weekCoinName' className={styles.mb2}>Other Altcoins</Typography>
-        <Typography variant='coinPrice'>$500</Typography>
+        <Typography className={cx(dashboardStyles.weakCoinName, styles.mb2)}>Other Altcoins</Typography>
+        <Typography className={dashboardStyles.coinPrice}>$500</Typography>
       </Box>
     </Box>
     <CryptoChart />
     <Box className={styles.mb7}>
-      <Typography variant='pageHeader' className={styles.mb7}>Key Sections</Typography>
+      <Typography className={cx(dashboardStyles.pageHeader, styles.mb7)}>Key Sections</Typography>
     </Box>
     <Box className={dashboardStyles.keySectionsContainer}>
       <Box className={dashboardStyles.keySection}>
         <Box className={styles.innerSection}>
           <img className={styles.mb6} src='/assets/images/chart.png' alt='Not Found' width={80} height={80} />
-          <Typography variant='keySectionTitle' className={styles.mb3}>Trading</Typography>
-          <Typography variant='keySectionDescription' className={styles.mb7}>Buy, sell, or exchange assets with ease</Typography>
+          <Typography className={cx(dashboardStyles.keySectionTitle, styles.mb3)}>Trading</Typography>
+          <Typography className={cx(dashboardStyles.keySectionDescription, styles.mb7)}>Buy, sell, or exchange assets with ease</Typography>
         </Box>
-        <Button variant='keySectionAction' className={styles.textDecorationNone} onClick={() => setShowWithdrawModal(true)}>Start Trading</Button>
+        <Button className={dashboardStyles.keySectionAction} onClick={() => setShowWithdrawModal(true)}>Start Trading</Button>
       </Box>
       <Box className={dashboardStyles.keySection}>
         <img className={styles.mb6} src='/assets/images/dollar.png' alt='Not Found' width={80} height={80} />
-        <Typography variant='keySectionTitle' className={styles.mb3}>Withdraw Funds</Typography>
-        <Typography variant='keySectionDescription' className={styles.mb7}>Easily transfer your funds to your bank account or wallet</Typography>
-        <Button variant='keySectionAction' className={styles.textDecorationNone}>Withdraw Now</Button>
+        <Typography className={cx(dashboardStyles.keySectionTitle, styles.mb3)}>Withdraw Funds</Typography>
+        <Typography className={cx(dashboardStyles.keySectionDescription, styles.mb7)}>Easily transfer your funds to your bank account or wallet</Typography>
+        <Button className={dashboardStyles.keySectionAction}>Withdraw Now</Button>
       </Box>
       <Box className={dashboardStyles.keySection}>
         <img className={styles.mb6} src='/assets/images/wallet.png' alt='Not Found' width={80} height={80} />
-        <Typography variant='keySectionTitle' className={styles.mb3}>Payments</Typography>
-        <Typography variant='keySectionDescription' className={styles.mb7}>Pay bills, transfer money, or make purchases</Typography>
-        <Button variant='keySectionAction' className={styles.textDecorationNone} onClick={() => setShowPaymentModal(true)}>Make a Payment</Button>
+        <Typography className={cx(dashboardStyles.keySectionTitle, styles.mb3)}>Payments</Typography>
+        <Typography className={cx(dashboardStyles.keySectionDescription, styles.mb7)}>Pay bills, transfer money, or make purchases</Typography>
+        <Button className={dashboardStyles.keySectionAction} onClick={() => setShowPaymentModal(true)}>Make a Payment</Button>
       </Box>
       <Box className={dashboardStyles.keySection}>
         <img className={styles.mb6} src='/assets/images/calendar.png' alt='Not Found' width={80} height={80} />
-        <Typography variant='keySectionTitle' className={styles.mb3}>Book a Service</Typography>
-        <Typography variant='keySectionDescription' className={styles.mb7}>Schedule flights, hotels, and other services quickly</Typography>
-        <Button variant='keySectionAction' className={styles.textDecorationNone}>Book Now</Button>
+        <Typography className={cx(dashboardStyles.keySectionTitle, styles.mb3)}>Book a Service</Typography>
+        <Typography className={cx(dashboardStyles.keySectionDescription, styles.mb7)}>Schedule flights, hotels, and other services quickly</Typography>
+        <Button className={dashboardStyles.keySectionAction}>Book Now</Button>
       </Box>
     </Box>
     <WithdrawModal open={showWithdrawModal} onClose={() => setShowWithdrawModal(false)} />

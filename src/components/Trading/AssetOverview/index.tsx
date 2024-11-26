@@ -113,7 +113,7 @@ const AssetOverview = () => {
           <Divider orientation="horizontal" flexItem className={cx(assetsStyles.cryptoValueDivider, styles.mb7)} />
           <Box className={cx(assetsStyles.cryptoValuePricePanel, styles.mb12)}>
             <Typography className={assetsStyles.cryptoValuePrice}>$10,500</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Box className={assetsStyles.coinList}>
             <img src='https://s2.coinmarketcap.com/static/img/coins/64x64/1.png' width={44} height={44} alt='Not Found' />

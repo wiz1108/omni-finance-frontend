@@ -1,0 +1,195 @@
+.container {
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+}
+
+.filterRow {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.filterContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 0px;
+  flex-grow: 1;
+}
+
+.filterSelect {
+  background-color: white;
+  border-radius: 8px !important;
+  border: 1px solid #E1E2E3;
+  color: #090914;
+  box-shadow: none !important;
+  height: 40px;
+}
+
+.filterDate {
+  background-color: white;
+  border: 1px solid #E1E2E3;
+  color: #090914;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+  height: 40px !important;
+
+  div {
+    height: 40px !important;
+  }
+}
+
+.tableWrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.tableContainer {
+  border-radius: 16px !important;
+  border: 1px solid #E1E2E3;
+  box-shadow: none;
+  margin-bottom: 20px;
+}
+
+.tableHeader {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  padding: 20px 0px;
+  border: none !important;
+  background-color: #F9F9F9 !important;
+}
+
+.tableHeaderCell {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  border-right: 1px solid #E1E2E3;
+  padding-left: 24px;
+}
+
+.bottomContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.pages {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #48484D !important;
+}
+
+.paginationContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+.pageButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: #F2F2F2;
+  color: #48484D !important;
+  font-weight: 500 !important;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.pageLetter {
+  font-size: 14px !important;
+  padding: 0 !important;
+}
+
+.activePage {
+  background-color: #2C73FF;
+  color: white !important;
+}
+
+.flightDetailsCell {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+}
+
+.departureContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  align-items: center;
+  width: fit-content;
+}
+
+.departureLocation {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #48484D;
+}
+
+.departureTime {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #090914;
+}
+
+.flightDuration {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  width: fit-content;
+}
+
+.economyPrice {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #090914;
+}
+
+.economyDetails {
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  color: #2C73FF;
+}
+
+.tableCell {
+  padding: 12px 24px !important;
+}
+
+.backText {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #090914;
+  text-decoration: none;
+}
+
+.backContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-right: 24px;
+  text-decoration: none;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}

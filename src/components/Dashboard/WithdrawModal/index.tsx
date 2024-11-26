@@ -22,7 +22,7 @@ const WithdrawModal = ({ open, onClose }: WithdrawModalProps) => {
   >
     <Box className={dashboardStyles.modalContainer}>
       <Box className={dashboardStyles.modalHeader}>
-        <Typography variant='tfaLabel'>Select Asset</Typography>
+        <Typography className={dashboardStyles.selectCaption}>Select Asset</Typography>
         <IconButton aria-label="close" onClick={() => onClose()}>
           <Close sx={{ fontSize: '24px', color: '#090914' }} />
         </IconButton>

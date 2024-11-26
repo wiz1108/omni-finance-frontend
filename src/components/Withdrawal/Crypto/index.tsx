@@ -113,7 +113,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Bitcoin (BTC)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$8,000</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -122,7 +122,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Ethereum (ETH)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$2,000</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -131,7 +131,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Tether (USDT)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$1</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -140,7 +140,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>BNB (BNB)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$630</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -151,7 +151,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Ripple (XRP)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$0.69</Typography>
-            <Chip variant='apr' label="+7.45% APR" />
+            <Chip className={styles.apr} label="+7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -160,7 +160,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Tron (TRX)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$0.1801</Typography>
-            <Chip variant='negApr' label="-7.45% APR" />
+            <Chip className={styles.negApr} label="-7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -169,7 +169,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Chainlink (LINK)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$13.66</Typography>
-            <Chip variant='negApr' label="-7.45% APR" />
+            <Chip className={styles.negApr} label="-7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>
@@ -178,7 +178,7 @@ const Crypto = () => {
           <Typography className={cryptoStyles.coinName}>Cardano (ADA)</Typography>
           <Box className={cryptoStyles.priceContainer}>
             <Typography className={cryptoStyles.price}>$0.5822</Typography>
-            <Chip variant='negApr' label="-7.45% APR" />
+            <Chip className={styles.negApr} label="-7.45% APR" />
           </Box>
           <Button variant='contained' className={cryptoStyles.withdrawButton} onClick={() => setShowSelectModal(true)}>Withdraw Now</Button>
         </Box>

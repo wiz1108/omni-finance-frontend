@@ -1,0 +1,204 @@
+.container {
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.topContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.backContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-right: 24px;
+  text-decoration: none;
+}
+
+.backText {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #090914;
+  text-decoration: none;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+}
+
+.filterRow {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.filterContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 0px;
+  flex-grow: 1;
+}
+
+.filterSelect {
+  background-color: white;
+  border-radius: 8px !important;
+  border: 1px solid #E1E2E3;
+  color: #090914;
+  box-shadow: none !important;
+  height: 40px;
+}
+
+.filterDate {
+  background-color: white;
+  border: 1px solid #E1E2E3;
+  color: #090914;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+  height: 40px !important;
+
+  div {
+    height: 40px !important;
+  }
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-bottom: 30px;
+}
+
+.listRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.apartmentContainer {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.aptImage {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+.aptName {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  color: #090914;
+  margin-bottom: 6px;
+}
+
+.aptLocationContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.aptLocationLabel {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #48484D;
+}
+
+.starContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D;
+  margin-bottom: 20px;
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.infoLabel {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #090914;
+}
+
+.bookButton {
+  width: 134px;
+  height: 44px;
+  border-radius: 6px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  text-transform: none !important;
+}
+
+.bottomContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.pages {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #48484D !important;
+}
+
+.paginationContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+.pageButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background-color: #F2F2F2;
+  color: #48484D !important;
+  font-weight: 500 !important;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.pageLetter {
+  font-size: 14px !important;
+  padding: 0 !important;
+}
+
+.activePage {
+  background-color: #2C73FF;
+  color: white !important;
+}

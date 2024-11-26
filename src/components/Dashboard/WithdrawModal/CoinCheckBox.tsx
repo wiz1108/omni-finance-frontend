@@ -9,7 +9,7 @@ interface CheckBoxProps extends React.HTMLAttributes<HTMLInputElement> {
   [key: string]: any;
 }
 
-const CoinCheckBox = ({ checked, label, image, price, className, ...otherProps }: CheckBoxProps) => {
+const CoinCheckBox = ({ checked, label, image, price }: CheckBoxProps) => {
   return <div className={checkBoxStyles.coinCheckBoxContainer}>
     <div className={checkBoxStyles.coinCheckBoxName}>
       <img src={checked ? '/assets/icons/checked.png' : '/assets/icons/unchecked.png'} alt="Not Found" className={styles.mr6} />

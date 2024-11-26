@@ -12,7 +12,7 @@ interface SearchSelectProps {
   [key: string]: any;
 }
 
-const SearchSelect = ({ value, onChange, ...otherProps }: SearchSelectProps) => <Select
+const SearchSelect = ({ value, onChange, options, ...otherProps }: SearchSelectProps) => <Select
   labelId="demo-simple-select-label"
   id="demo-simple-select"
   inputProps={{ 'aria-label': 'Without label' }}
@@ -32,9 +32,9 @@ const SearchSelect = ({ value, onChange, ...otherProps }: SearchSelectProps) => 
   }}
   {...otherProps}
 >
-  <MenuItem value='all'>All</MenuItem>
-  <MenuItem value='type1'>Type 1</MenuItem>
-  <MenuItem value='type2'>Type 2</MenuItem>
+  {
+    options.map(option => <MenuItem value={option.value} key={option.value}>{option.label}</MenuItem>)
+  }
 </Select>
 
 export default SearchSelect

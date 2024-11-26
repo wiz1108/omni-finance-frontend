@@ -20,21 +20,27 @@ const AccountDetailModal = ({ open, onClose, onSubmit }: AccountDetailModalProps
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
-      <Typography variant='tfaLabel'>Electricity Bill</Typography>
+      <Typography className={modalStyles.selectCaption}>Electricity Bill</Typography>
       <IconButton aria-label="close" onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>
     <Box className={modalStyles.modalBody}>
-      <Typography className={modalStyles.cardDetailsCaption}>Select Payment Amount</Typography>
-      <Box className={cx(modalStyles.formRow, styles.mb7)}>
+      <Typography className={modalStyles.cardDetailsCaption}>Enter Account Details</Typography>
+      <Box className={cx(modalStyles.formRow, styles.mb5)}>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Have to pay</InputLabel>
-          <TextField defaultValue='$100' disabled className={styles.inputField} variant='outlined' />
+          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Account Number</InputLabel>
+          <TextField placeholder='Enter Account Number' variant='outlined' className={styles.roundInput} />
         </Box>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Add amount</InputLabel>
-          <TextField placeholder='Enter add amount' className={styles.inputField} variant='outlined' />
+          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Name on Account</InputLabel>
+          <TextField placeholder='Enter name on account' variant='outlined' className={styles.roundInput} />
+        </Box>
+      </Box>
+      <Box className={cx(modalStyles.formRow, styles.mb7)}>
+        <Box className={modalStyles.inputContainer}>
+          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Address Lookup</InputLabel>
+          <TextField placeholder='Enter address lookup' variant='outlined' className={styles.roundInput} />
         </Box>
       </Box>
       <Box className={styles.containerEnd}>

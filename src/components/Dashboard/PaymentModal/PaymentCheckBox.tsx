@@ -8,11 +8,10 @@ interface CheckBoxProps extends React.HTMLAttributes<HTMLInputElement> {
   checked?: boolean;
   name: string;
   image: string;
-  price: string;
   [key: string]: any;
 }
 
-const PaymentCheckBox = ({ checked, name, image, price, className, ...otherProps }: CheckBoxProps) => {
+const PaymentCheckBox = ({ checked, name, image }: CheckBoxProps) => {
   return <div className={paymentStyles.paymentCheckBoxContainer}>
     <div className={cx(styles.container, styles.alignItemsCenter)}>
       <img src={checked ? '/assets/icons/checked.png' : '/assets/icons/unchecked.png'} alt="Not Found" className={styles.mr6} width={24} height={24} />

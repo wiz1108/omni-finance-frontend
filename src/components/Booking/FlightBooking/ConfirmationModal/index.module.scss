@@ -1,0 +1,93 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  width: 628px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.modalBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.headerContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.confirmationLabel {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  color: #090914;
+}
+
+.caption {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D;
+  margin-bottom: 24px !important;
+}
+
+.fieldName {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914;
+  margin-bottom: 8px;
+}
+
+.fieldContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.fieldLabel {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  color: #48484D;
+}
+
+.fieldValue {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.confirmButton {
+  background-color: #2C73FF !important;
+  color: white;
+  height: 48px !important;
+  padding: 16px !important;
+  font-size: 16px !important;
+  flex-grow: 1 !important;
+  border-radius: 56px !important;
+  text-transform: none !important;
+}
+
+.cancelButton {
+  color: #48484D;
+  height: 48px !important;
+  padding: 16px !important;
+  font-size: 16px !important;
+  flex-grow: 1 !important;
+  border-radius: 56px !important;
+  text-transform: none !important;
+  border: 1px solid #E1E2E3;
+}

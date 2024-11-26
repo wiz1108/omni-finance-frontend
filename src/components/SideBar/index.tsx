@@ -22,7 +22,7 @@ const SideBar = () => {
     <SideBarAccordionItem icon='chart' label='Trading & Asset' labels={['Asset Overview', 'Transaction History']} links={['/trading-asset/assets', '/trading-asset/transactions']} open={trading} onExpand={expanded => setTrading(expanded)} />
     <SideBarAccordionItem icon='money-send' label='Withdrawal' labels={['Crypto', 'Bank Accounts']} links={['/withdrawal/crypto', '/withdrawal/bank']} open={withdrawal} onExpand={expanded => setWithdrawal(expanded)} />
     <SideBarItem active={location.pathname.startsWith('/payments')} icon='wallet' label='Payments' link='/payments' onClick={() => setCurrent('payments')} />
-    <SideBarItem active={current === 'calendar-tick'} icon='calendar-tick' label='Booking' onClick={() => setCurrent('calendar-tick')} />
+    <SideBarItem active={location.pathname.startsWith('/booking')} icon='calendar-tick' label='Booking' link='/booking' onClick={() => setCurrent('calendar-tick')} />
     <SideBarAccordionItem icon='ticket' label='Cards & Tickets' labels={['Virtual Cards', 'Gift Cards', 'Event Tickets']} open={cards} onExpand={expanded => setCards(expanded)} />
     <SideBarItem active={current === 'receipt'} icon='receipt' label='Subscriptions' onClick={() => setCurrent('receipt')} />
     <SideBarAccordionItem icon='setting' label='Settings' labels={['Security', 'Display']} open={settings} onExpand={expanded => setSettings(expanded)} />

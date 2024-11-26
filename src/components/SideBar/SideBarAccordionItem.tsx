@@ -8,7 +8,6 @@ import styles from '../../styles/common.module.scss'
 import sideBarStyles from './index.module.scss'
 
 interface SideBarAccorditionItemProps {
-  active?: boolean,
   icon: string,
   label: string,
   labels: Array<string>,
@@ -26,7 +25,7 @@ const CustomAccordionSummary = styled(AccordionSummary)({
   },
 });
 
-const SideBarAccordionItem = ({ active, icon, label, labels, links, open, onExpand }: SideBarAccorditionItemProps) => {
+const SideBarAccordionItem = ({ icon, label, labels, links, open, onExpand }: SideBarAccorditionItemProps) => {
   return <Accordion className={cx(sideBarStyles.sideBarAccordionItem, styles.borderRadius10, sideBarStyles.accordionBorderNone, sideBarStyles.accordionMarginNone, { [sideBarStyles.sideBarAccordionItemActive]: open })} sx={{
     '&:before': {
       display: 'none'

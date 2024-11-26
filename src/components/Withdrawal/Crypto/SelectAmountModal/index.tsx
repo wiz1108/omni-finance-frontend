@@ -20,7 +20,7 @@ const SelectAmountModal = ({ open, onClose, onSubmit }: SelectAmountModalProps) 
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
-      <Typography variant='tfaLabel'>Select Amount</Typography>
+      <Typography className={modalStyles.selectAmountCaption}>Select Amount</Typography>
       <IconButton aria-label="close" onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
@@ -36,7 +36,7 @@ const SelectAmountModal = ({ open, onClose, onSubmit }: SelectAmountModalProps) 
       </Box>
       <Typography className={modalStyles.addAmountDescCaption}>Add amount you want to withdraw</Typography>
       <Typography className={modalStyles.addAmountCaption}>Add Amount</Typography>
-      <TextField placeholder='Add Amount' className={styles.mb10} variant='outlined' />
+      <TextField placeholder='Add Amount' className={cx(styles.roundInput, styles.mb10)} variant='outlined' />
       <Box className={styles.containerEnd}>
         <Button variant='outlined' className={cx(modalStyles.backButton, styles.mr5)}><KeyboardArrowLeft className={styles.mr10px} sx={{ fontSize: '20px' }} />Back</Button>
         <Button variant='contained' className={modalStyles.nextButton} onClick={() => onSubmit()}>Request Payment</Button>

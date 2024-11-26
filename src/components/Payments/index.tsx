@@ -5,6 +5,7 @@ import cx from 'classnames'
 
 import SearchSelect from "../Trading/TransactionHistory/SearchSelect"
 import SelectProviderModal from './SelectProviderModal'
+import PaymentAmountModal from './PaymentAmountModal'
 import AccountDetailModal from './AccountDetailModal'
 import PaymentModal from "./PaymentModal"
 import ConfirmationModal from './ConfirmationModal'
@@ -18,6 +19,7 @@ const Payments = () => {
   const [status, setStatus] = useState('all')
   const [showProviderModal, setShowProviderModal] = useState(false)
   const [showAccountDetailModal, setShowAccountDetailModal] = useState(false)
+  const [showPaymentAmountModal, setShowPaymentAmountModal] = useState(false)
   const [showPaymentModal, setShowPaymentModal] = useState(false)
   const [showConfirmationModal, setShowConfirmationModal] = useState(false)
   const [showCompleteModal, setShowCompleteModal] = useState(false)
@@ -316,6 +318,10 @@ const Payments = () => {
     }} />
     <AccountDetailModal open={showAccountDetailModal} onClose={() => setShowAccountDetailModal(false)} onSubmit={() => {
       setShowAccountDetailModal(false)
+      setShowPaymentAmountModal(true)
+    }} />
+    <PaymentAmountModal open={showPaymentAmountModal} onClose={() => setShowPaymentAmountModal(false)} onSubmit={() => {
+      setShowPaymentAmountModal(false)
       setShowPaymentModal(true)
     }} />
     <PaymentModal open={showPaymentModal} onClose={() => setShowPaymentModal(false)} onSubmit={() => {

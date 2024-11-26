@@ -21,7 +21,7 @@ const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
-      <Typography variant='tfaLabel'>Add Card</Typography>
+      <Typography className={modalStyles.addCardCaption}>Add Card</Typography>
       <IconButton aria-label="close" onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
@@ -34,6 +34,7 @@ const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
           labelId="demo-simple-select-label"
           id="demo-simple-select"
           inputProps={{ 'aria-label': 'Without label' }}
+          className={styles.roundSelect}
         >
           <MenuItem value='mastercard'><Box className={bankStyles.cardContainer}>
             <img src='/assets/images/payments/mastercard.png' width={52} height={36} alt='Not Found' />
@@ -60,21 +61,21 @@ const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
       <Box className={cx(modalStyles.formRow, styles.mb5)}>
         <Box className={modalStyles.inputContainer}>
           <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Card Number</InputLabel>
-          <TextField placeholder='Add Number' className={styles.inputField} variant='outlined' />
+          <TextField placeholder='Add Number' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
         <Box className={modalStyles.inputContainer}>
           <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Card Holder Name</InputLabel>
-          <TextField placeholder='Add card holder name' className={styles.inputField} variant='outlined' />
+          <TextField placeholder='Add card holder name' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
       </Box>
       <Box className={cx(modalStyles.formRow, styles.mb10)}>
         <Box className={modalStyles.inputContainer}>
           <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>CVV</InputLabel>
-          <TextField placeholder='Add CVV' className={styles.inputField} variant='outlined' />
+          <TextField placeholder='Add CVV' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
         <Box className={modalStyles.inputContainer}>
           <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Expiration Date</InputLabel>
-          <TextField placeholder='Add Expiration date' className={styles.inputField} variant='outlined' />
+          <TextField placeholder='Add Expiration date' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
       </Box>
       <Box className={styles.containerEnd}>

@@ -13,6 +13,10 @@
 
 .searchBox {
   width: 400px;
+
+  div {
+    height: 44px;
+  }
 }
 
 .utilityContainer {
@@ -99,6 +103,7 @@
   color: #48484D !important;
   padding: 20px 0px;
   border: none !important;
+  background-color: #F9F9F9 !important;
 }
 
 .tableHeaderCell {
@@ -203,4 +208,10 @@
 .activePage {
   background-color: #2C73FF;
   color: white !important;
+}
+
+.selectCaption {
+  font-weight: 500 !important;
+  font-size: 18px !important;
+  color: #090914;
 }

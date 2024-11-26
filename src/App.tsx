@@ -5,7 +5,8 @@ import {
 } from 'react-router-dom'
 import { ThemeProvider } from '@mui/material/styles'
 import { CssBaseline } from '@mui/material'
-
+import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider'
+import { AdapterDayjs } from '@mui/x-date-pickers/AdapterDayjs'
 import SignUp from './pages/SignUp/SignUp'
 import SignUpVerification from './pages/SignUp/Verification'
 import TwoFA from './pages/SignUp/TwoFA'
@@ -23,6 +24,10 @@ import TransactionHistory from './pages/Trading/TransactionHistory'
 import Crypto from './pages/Withdrawal/Crypto'
 import Bank from './pages/Withdrawal/Bank'
 import Payments from './pages/Payments'
+import Booking from './pages/Booking'
+import FlightBooking from './pages/Booking/FlightBooking'
+import ApartmentBooking from './pages/Booking/Apartment'
+import ApartmentDetail from './pages/Booking/Apartment/Detail'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -34,30 +39,36 @@ import './App.css'
 function App() {
   return (
     <ThemeProvider theme={theme}>
-      <CssBaseline />
-      <NavBar />
-      <SideBarWrapper>
-        <Routes>
-          <Route path="/signup/verification" element={<SignUpVerification />} />
-          <Route path="/signup/2fa" element={<TwoFA />} />
-          <Route path="/signup/bio-setup" element={<BioSetup />} />
-          <Route path="/signup/account-complete" element={<AccountComplete />} />
-          <Route path="/signup" element={<SignUp />} />
-          <Route path="/login/forgot-password" element={<ForgotPassword />} />
-          <Route path="/login/submit-otp" element={<SubmitOTP />} />
-          <Route path="/login/verification" element={<Verification />} />
-          <Route path="/login/fingerprint" element={<Fingerprint />} />
-          <Route path="/login/face-recognition" element={<FaceRecognition />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/trading-asset/assets" element={<AssetOverview />} />
-          <Route path="/trading-asset/transactions" element={<TransactionHistory />} />
-          <Route path="/withdrawal/crypto" element={<Crypto />} />
-          <Route path="/withdrawal/bank" element={<Bank />} />
-          <Route path="/payments" element={<Payments />} />
-          <Route path="*" element={<Navigate to='/signup' />} />
-        </Routes>
-      </SideBarWrapper>
+      <LocalizationProvider dateAdapter={AdapterDayjs}>
+        <CssBaseline />
+        <NavBar />
+        <SideBarWrapper>
+          <Routes>
+            <Route path="/signup/verification" element={<SignUpVerification />} />
+            <Route path="/signup/2fa" element={<TwoFA />} />
+            <Route path="/signup/bio-setup" element={<BioSetup />} />
+            <Route path="/signup/account-complete" element={<AccountComplete />} />
+            <Route path="/signup" element={<SignUp />} />
+            <Route path="/login/forgot-password" element={<ForgotPassword />} />
+            <Route path="/login/submit-otp" element={<SubmitOTP />} />
+            <Route path="/login/verification" element={<Verification />} />
+            <Route path="/login/fingerprint" element={<Fingerprint />} />
+            <Route path="/login/face-recognition" element={<FaceRecognition />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/trading-asset/assets" element={<AssetOverview />} />
+            <Route path="/trading-asset/transactions" element={<TransactionHistory />} />
+            <Route path="/withdrawal/crypto" element={<Crypto />} />
+            <Route path="/withdrawal/bank" element={<Bank />} />
+            <Route path="/payments" element={<Payments />} />
+            <Route path="/booking/flights" element={<FlightBooking />} />
+            <Route path="/booking/apartment/:id" element={<ApartmentDetail />} />
+            <Route path="/booking/apartment" element={<ApartmentBooking />} />
+            <Route path="/booking" element={<Booking />} />
+            <Route path="*" element={<Navigate to='/signup' />} />
+          </Routes>
+        </SideBarWrapper>
+      </LocalizationProvider>
     </ThemeProvider>
   );
 }

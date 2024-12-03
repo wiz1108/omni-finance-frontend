@@ -28,6 +28,7 @@ import Booking from './pages/Booking'
 import FlightBooking from './pages/Booking/FlightBooking'
 import ApartmentBooking from './pages/Booking/Apartment'
 import ApartmentDetail from './pages/Booking/Apartment/Detail'
+import Cards from './pages/Cards'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -65,6 +66,7 @@ function App() {
             <Route path="/booking/apartment/:id" element={<ApartmentDetail />} />
             <Route path="/booking/apartment" element={<ApartmentBooking />} />
             <Route path="/booking" element={<Booking />} />
+            <Route path="/cards" element={<Cards />} />
             <Route path="*" element={<Navigate to='/signup' />} />
           </Routes>
         </SideBarWrapper>

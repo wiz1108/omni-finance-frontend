@@ -62,7 +62,7 @@ const Booking = () => {
           </Box>
           <Link to='/booking/apartment'><Button variant='contained' className={bookingStyles.bookNowButton}>Book Now</Button></Link>
         </Box>
-        <img src='/assets/images/bookings/apartment.jpg' width={82} height={64} alt='Not Found' />
+        <img src='/assets/images/bookings/apartment.png' width={56} height={56} alt='Not Found' />
       </Box>
     </Box>
     <Box className={bookingStyles.bookingHistoryContainer}>

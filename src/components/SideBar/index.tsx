@@ -11,11 +11,8 @@ const SideBar = () => {
   const location = useLocation()
   const [trading, setTrading] = useState(location.pathname.startsWith('/trading-asset'))
   const [withdrawal, setWithdrawal] = useState(location.pathname.startsWith('/withdrawal'))
-  const [cards, setCards] = useState(false)
   const [settings, setSettings] = useState(false)
   const [current, setCurrent] = useState('')
-
-
 
   return <Box className={sideBarStyles.sideBarContainer}>
     <SideBarItem active={location.pathname.startsWith('/dashboard')} icon='category' label='Dashboard' link='/dashboard' onClick={() => setCurrent('dashboard')} />
@@ -23,7 +20,7 @@ const SideBar = () => {
     <SideBarAccordionItem icon='money-send' label='Withdrawal' labels={['Crypto', 'Bank Accounts']} links={['/withdrawal/crypto', '/withdrawal/bank']} open={withdrawal} onExpand={expanded => setWithdrawal(expanded)} />
     <SideBarItem active={location.pathname.startsWith('/payments')} icon='wallet' label='Payments' link='/payments' onClick={() => setCurrent('payments')} />
     <SideBarItem active={location.pathname.startsWith('/booking')} icon='calendar-tick' label='Booking' link='/booking' onClick={() => setCurrent('calendar-tick')} />
-    <SideBarAccordionItem icon='ticket' label='Cards & Tickets' labels={['Virtual Cards', 'Gift Cards', 'Event Tickets']} open={cards} onExpand={expanded => setCards(expanded)} />
+    <SideBarItem active={location.pathname.startsWith('/cards')} icon='ticket' label='Cards & Tickets' link='/cards' onClick={() => setCurrent('cards-tick')} />
     <SideBarItem active={current === 'receipt'} icon='receipt' label='Subscriptions' onClick={() => setCurrent('receipt')} />
     <SideBarAccordionItem icon='setting' label='Settings' labels={['Security', 'Display']} open={settings} onExpand={expanded => setSettings(expanded)} />
     <SideBarItem active={current === 'medal-ribbon'} icon='medal-ribbon' label='Interest & Rewards' onClick={() => setCurrent('medal-ribbon')} />

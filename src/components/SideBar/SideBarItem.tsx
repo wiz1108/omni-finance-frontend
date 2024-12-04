@@ -9,11 +9,10 @@ interface SideBarItemProps {
   icon?: ReactNode,
   label: string,
   link?: string,
-  onClick: () => void
 }
 
-const SideBarItem = ({ icon, active, label, link, onClick }: SideBarItemProps) => {
-  return <Link to={link || ''} className={styles.sideBarLink}><Box className={`${styles.sideBarItem} ${active ? styles.sideBarItemActive : ''}`} onClick={onClick}>
+const SideBarItem = ({ icon, active, label, link }: SideBarItemProps) => {
+  return <Link to={link || ''} className={styles.sideBarLink}><Box className={`${styles.sideBarItem} ${active ? styles.sideBarItemActive : ''}`}>
     {
       <img src={active ? `/assets/icons/${icon}-light.png` : `/assets/icons/${icon}-dark.png`} width={24} height={24} alt='Not Found' />
     }

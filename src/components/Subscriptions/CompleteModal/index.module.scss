@@ -1,0 +1,23 @@
+.modalWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.completeModalContainer {
+  padding: 60px 165px 40px 165px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.completeModalBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.completeLabel {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+}

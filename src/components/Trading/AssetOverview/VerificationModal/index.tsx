@@ -28,8 +28,8 @@ const VerificationModal = ({ open, onClose, onSubmit }: VerificationModalProps) 
         </Box>
         <Typography className={cx(verifyModalStyles.title, styles.mb6)}>Verification</Typography>
         <div className={`${verifyModalStyles.sentVerification} ${styles.mb6}`}>We have sent a verification code to your email-hermes8527@gmail.com</div>
-        <Typography className={cx(styles.roundInput, styles.mb3)}>Verification Code</Typography>
-        <TextField placeholder='Enter verification code' className={cx(verifyModalStyles.verificationCode, styles.inputField, styles.mb3)} variant='outlined' />
+        <Typography className={cx(verifyModalStyles.verificationCode, styles.mb3)}>Verification Code</Typography>
+        <TextField placeholder='Enter verification code' className={cx(styles.roundInput, styles.inputField, styles.mb3)} variant='outlined' />
         <Box className={`${styles.containerEnd} ${styles.mb10}`}><MuiLink href='/login' className={`${verifyModalStyles.resend} ${styles.textPrimary}`}>Resend</MuiLink></Box>
         <Button className={styles.primaryButton} onClick={() => onSubmit()}>Submit</Button>
       </Box>

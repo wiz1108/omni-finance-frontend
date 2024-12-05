@@ -11,7 +11,6 @@ const SideBar = () => {
   const location = useLocation()
   const [trading, setTrading] = useState(location.pathname.startsWith('/trading-asset'))
   const [withdrawal, setWithdrawal] = useState(location.pathname.startsWith('/withdrawal'))
-  const [settings, setSettings] = useState(false)
 
   return <Box className={sideBarStyles.sideBarContainer}>
     <SideBarItem active={location.pathname.startsWith('/dashboard')} icon='category' label='Dashboard' link='/dashboard' />
@@ -21,7 +20,7 @@ const SideBar = () => {
     <SideBarItem active={location.pathname.startsWith('/booking')} icon='calendar-tick' label='Booking' link='/booking' />
     <SideBarItem active={location.pathname.startsWith('/cards')} icon='ticket' label='Cards & Tickets' link='/cards' />
     <SideBarItem active={location.pathname.startsWith('/subscriptions')} icon='receipt' label='Subscriptions' link='/subscriptions' />
-    <SideBarAccordionItem icon='setting' label='Settings' labels={['Security', 'Display']} open={settings} onExpand={expanded => setSettings(expanded)} />
+    <SideBarItem active={location.pathname.startsWith('/settings')} icon='setting' label='Settings' link='/settings' />
     <SideBarItem icon='medal-ribbon' label='Interest & Rewards' />
     <SideBarItem icon='question' label='Help & FAQ' />
     <SideBarItem icon='document' label='Terms & Conditions' />

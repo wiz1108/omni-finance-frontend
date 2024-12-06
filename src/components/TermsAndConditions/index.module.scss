@@ -1,0 +1,90 @@
+.container {
+  padding: 26px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1024px;
+  width: 100%;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  color: #090914 !important;
+  margin-bottom: 8px !important;
+}
+
+.panel {
+  padding: 24px;
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.termTitle {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  line-height: 28px !important;
+  color: #090914 !important;
+}
+
+.termDescription {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #48484D !important;
+}
+
+.subTermContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.subTermTitle {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #090914 !important;
+}
+
+.subTermDescription {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #48484D !important;
+}
+
+.lists {
+  margin: 0 !important;
+  margin-left: -16px !important;
+}
+
+.listItem {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #090914 !important;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 !important;
+  margin-left: -16px !important;
+}
+
+.contactLabel {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+}
+
+.contactValue {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+}

@@ -32,6 +32,9 @@ import Cards from './pages/Cards'
 import Subscriptions from './pages/Subscriptions'
 import Settings from './pages/Settings'
 import Rewards from './pages/Rewards'
+import NotFoundPage from './components/Errors/404'
+import ErrorPage from './components/Errors/500'
+import TermsAndConditions from './components/TermsAndConditions'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -73,6 +76,9 @@ function App() {
             <Route path="/subscriptions" element={<Subscriptions />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/rewards" element={<Rewards />} />
+            <Route path="/404" element={<NotFoundPage />} />
+            <Route path="/500" element={<ErrorPage />} />
+            <Route path="/terms" element={<TermsAndConditions />} />
             <Route path="*" element={<Navigate to='/signup' />} />
           </Routes>
         </SideBarWrapper>

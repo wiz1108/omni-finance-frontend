@@ -31,6 +31,7 @@ import ApartmentDetail from './pages/Booking/Apartment/Detail'
 import Cards from './pages/Cards'
 import Subscriptions from './pages/Subscriptions'
 import Settings from './pages/Settings'
+import Rewards from './pages/Rewards'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -71,6 +72,7 @@ function App() {
             <Route path="/cards" element={<Cards />} />
             <Route path="/subscriptions" element={<Subscriptions />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/rewards" element={<Rewards />} />
             <Route path="*" element={<Navigate to='/signup' />} />
           </Routes>
         </SideBarWrapper>

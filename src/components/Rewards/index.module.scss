@@ -1,0 +1,179 @@
+.container {
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  line-height: 40px !important;
+  color: #090914;
+  margin-bottom: 30px !important;
+}
+
+.valuePanels {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.leftPanel {
+  border-radius: 16px;
+  background-color: white;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.numberValue {
+  font-weight: 600 !important;
+  font-size: 40px !important;
+  line-height: 50px !important;
+  color: #090914 !important;
+  margin-bottom: 10px;
+}
+
+.valueName {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  line-height: 34px !important;
+  color: #48484D !important;
+}
+
+.point {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #090914 !important;
+  margin-bottom: 12px;
+}
+
+.claimButton {
+  width: 292px;
+  height: 44px;
+  border-radius: 6px;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  text-transform: none !important;
+}
+
+.rightPanel {
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 32px 36px;
+}
+
+.topRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 48px;
+  ;
+}
+
+.sliderContainer {
+  width: calc(100% - 30px);
+  position: relative;
+}
+
+.startThumb {
+  position: absolute;
+  top: -2px;
+  left: -15px;
+  width: 30px;
+  height: 30px;
+  background-color: white;
+  border: 8px solid #2C73FF;
+  border-radius: 15px;
+  z-index: 1;
+}
+
+.endThumb {
+  position: absolute;
+  top: -2px;
+  right: -15px;
+  width: 30px;
+  height: 30px;
+  background-color: #2C73FF;
+  border: 8px solid #F2F2F2;
+  border-radius: 15px;
+  z-index: 1;
+}
+
+.levelContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.tierPointLevel {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #48484D !important;
+  text-transform: uppercase;
+}
+
+.pointContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.redemptionHistoryLabel {
+  color: #090914 !important;
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  line-height: 40px !important;
+  margin-bottom: 24px !important;
+}
+
+.tableWrapper {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.tableContainer {
+  border-radius: 16px !important;
+  border: 1px solid #E1E2E3;
+  box-shadow: none;
+  margin-bottom: 20px;
+}
+
+.tableHeader {
+  background-color: #F9F9F9 !important;
+  height: 63px;
+}
+
+.tableHeaderCell {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #48484D !important;
+  border-right: 1px solid #E1E2E3;
+  padding-left: 24px;
+}
+
+.tableCell {
+  padding-left: 24px;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: #090914 !important;
+}

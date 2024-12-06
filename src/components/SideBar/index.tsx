@@ -21,7 +21,7 @@ const SideBar = () => {
     <SideBarItem active={location.pathname.startsWith('/cards')} icon='ticket' label='Cards & Tickets' link='/cards' />
     <SideBarItem active={location.pathname.startsWith('/subscriptions')} icon='receipt' label='Subscriptions' link='/subscriptions' />
     <SideBarItem active={location.pathname.startsWith('/settings')} icon='setting' label='Settings' link='/settings' />
-    <SideBarItem icon='medal-ribbon' label='Interest & Rewards' />
+    <SideBarItem active={location.pathname.startsWith('/rewards')} icon='medal-ribbon' label='Interest & Rewards' link='/rewards' />
     <SideBarItem icon='question' label='Help & FAQ' />
     <SideBarItem icon='document' label='Terms & Conditions' />
   </Box>

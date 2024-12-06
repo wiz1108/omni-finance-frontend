@@ -1,0 +1,57 @@
+.container {
+  border-radius: 16px;
+  background-color: white;
+  margin: 40px 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.errorTitle {
+  font-weight: 700 !important;
+  font-size: 32px !important;
+  line-height: 40px !important;
+  color: #090914 !important;
+  margin-bottom: 16px !important;
+}
+
+.errorDescription {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  line-height: 26px !important;
+  color: #48484D !important;
+  margin-bottom: 48px !important;
+}
+
+.button {
+  height: 48px !important;
+  border-radius: 56px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  color: white !important;
+  padding: 16px 48px !important;
+  text-transform: none !important;
+}
+
+.subTermContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.subTermTitle {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #090914 !important;
+}
+
+.subTermDescription {
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #48484D !important;
+}

@@ -35,6 +35,7 @@ import Rewards from './pages/Rewards'
 import NotFoundPage from './components/Errors/404'
 import ErrorPage from './components/Errors/500'
 import TermsAndConditions from './components/TermsAndConditions'
+import HelpFAQ from './pages/HelpFAQ'
 
 import NavBar from './components/NavBar'
 import SideBarWrapper from './components/SideBar/SideBarWrapper'
@@ -79,6 +80,7 @@ function App() {
             <Route path="/404" element={<NotFoundPage />} />
             <Route path="/500" element={<ErrorPage />} />
             <Route path="/terms" element={<TermsAndConditions />} />
+            <Route path="/help-faq" element={<HelpFAQ />} />
             <Route path="*" element={<Navigate to='/signup' />} />
           </Routes>
         </SideBarWrapper>

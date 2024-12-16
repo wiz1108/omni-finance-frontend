@@ -1,0 +1,197 @@
+.container {
+  padding: 24px 40px;
+  width: 100%;
+  max-width: 872px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-weight: 500 !important;
+  font-size: 28px !important;
+  line-height: 40px !important;
+}
+
+.panel {
+  background-color: white;
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.namePanel {
+  flex-direction: row !important;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.namePhotoWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+}
+
+.profileImage {
+  border-radius: 14px;
+}
+
+.nameWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.name {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  line-height: 32px !important;
+  color: #090914 !important;
+}
+
+.id {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #48484D !important;
+}
+
+.editButton {
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: #2C73FF !important;
+  border: none !important;
+  text-transform: none !important;
+  height: 22px !important;
+}
+
+.panelHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panelTitle {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  line-height: 28px !important;
+  color: #090914 !important;
+}
+
+.panelBody {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.panelItem {
+  width: 0px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.panelEditItem {
+  width: 0px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.iconContainer {
+  width: 60px;
+  height: 60px;
+  background-color: #F6F6F6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.panelValues {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.panelLabel {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  line-height: 21px !important;
+  color: #8E8F96 !important;
+}
+
+.editPanelLabel {
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 20px !important;
+  color: #48484D !important;
+}
+
+.panelValue {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  line-height: 26px !important;
+  color: #090914 !important;
+}
+
+.loginLog {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logTitle {
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  line-height: 26px !important;
+  color: #090914 !important;
+}
+
+.logContent {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  line-height: 22px !important;
+  color: #8E8F96 !important;
+}
+
+.logWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logTime {
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  line-height: 21px !important;
+  color: #48484D !important;
+}
+
+.saveButton {
+  width: 96px !important;
+  height: 40px !important;
+  border-radius: 8px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 22px !important;
+  color: white !important;
+  text-transform: none !important;
+  float: right;
+}
+
+.nameLabel {
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 20px !important;
+  color: #48484D !important;
+}

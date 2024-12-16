@@ -72,7 +72,7 @@ const NavBar = () => {
         </Badge>
       </IconButton>
       <Divider orientation="vertical" flexItem className={`${styles.mr5} ${navBarStyles.divider}`} />
-      <img src='/assets/images/profile.png' alt='Not Found' width={44} height={44} />
+      <img src='/assets/images/profile.png' alt='Not Found' width={44} height={44} className={navBarStyles.profileImage} />
     </Box>
   </Box >
 }

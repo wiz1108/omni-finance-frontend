@@ -1,4 +1,4 @@
-import VerificationContainer from '../../containers/SignUp/Verification'
+import VerificationContainer from '@/containers/SignUp/Verification'
 
 const Verification = () => {
   return <VerificationContainer />

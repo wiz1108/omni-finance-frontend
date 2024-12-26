@@ -1,4 +1,4 @@
-import CryptoComponent from '../../components/Withdrawal/Crypto'
+import CryptoComponent from '@/components/Withdrawal/Crypto'
 
 const Crypto = () => {
   return <CryptoComponent />

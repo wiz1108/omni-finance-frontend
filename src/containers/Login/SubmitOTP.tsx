@@ -1,4 +1,4 @@
-import SubmitOTPComponent from '../../components/Login/SubmitOTP'
+import SubmitOTPComponent from '@/components/Login/SubmitOTP'
 
 const SubmitOTP = () => {
   return <SubmitOTPComponent />

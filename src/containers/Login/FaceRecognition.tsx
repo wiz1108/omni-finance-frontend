@@ -1,4 +1,4 @@
-import FaceRecognitionComponent from '../../components/Login/FaceRecognition'
+import FaceRecognitionComponent from '@/components/Login/FaceRecognition'
 
 const FaceRecognition = () => {
   return <FaceRecognitionComponent />

@@ -1,11 +1,11 @@
-import { useState } from "react"
-import { Box, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material"
-import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material"
+import { useState } from 'react'
+import { Box, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from '@mui/material'
+import { KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
 import cx from 'classnames'
 
-import SearchSelect from "./SearchSelect"
+import SearchSelect from './SearchSelect'
 
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 import transactionsStyles from './index.module.scss'
 
 const TransactionHistory = () => {
@@ -27,7 +27,7 @@ const TransactionHistory = () => {
     </Box>
     <Box className={transactionsStyles.tableWrapper}>
       <TableContainer component={Paper} className={transactionsStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table" className={transactionsStyles.table}>
+        <Table sx={{ minWidth: 650 }} aria-label='simple table' className={transactionsStyles.table}>
           <TableHead className={transactionsStyles.tableHeader}>
             <TableRow>
               <TableCell className={transactionsStyles.tableHeaderCell}>Type</TableCell>

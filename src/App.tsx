@@ -53,42 +53,42 @@ function App() {
         <NavBar />
         <SideBarWrapper>
           <Routes>
-            <Route path="/signup/verification" element={<SignUpVerification />} />
-            <Route path="/signup/2fa" element={<TwoFA />} />
-            <Route path="/signup/bio-setup" element={<BioSetup />} />
-            <Route path="/signup/account-complete" element={<AccountComplete />} />
-            <Route path="/signup" element={<SignUp />} />
-            <Route path="/login/forgot-password" element={<ForgotPassword />} />
-            <Route path="/login/submit-otp" element={<SubmitOTP />} />
-            <Route path="/login/verification" element={<Verification />} />
-            <Route path="/login/fingerprint" element={<Fingerprint />} />
-            <Route path="/login/face-recognition" element={<FaceRecognition />} />
-            <Route path="/login" element={<Login />} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/trading-asset/assets" element={<AssetOverview />} />
-            <Route path="/trading-asset/transactions" element={<TransactionHistory />} />
-            <Route path="/withdrawal/crypto" element={<Crypto />} />
-            <Route path="/withdrawal/bank" element={<Bank />} />
-            <Route path="/payments" element={<Payments />} />
-            <Route path="/booking/flights" element={<FlightBooking />} />
-            <Route path="/booking/apartment/:id" element={<ApartmentDetail />} />
-            <Route path="/booking/apartment" element={<ApartmentBooking />} />
-            <Route path="/booking" element={<Booking />} />
-            <Route path="/cards" element={<Cards />} />
-            <Route path="/subscriptions" element={<Subscriptions />} />
-            <Route path="/settings" element={<Settings />} />
-            <Route path="/rewards" element={<Rewards />} />
-            <Route path="/404" element={<NotFoundPage />} />
-            <Route path="/500" element={<ErrorPage />} />
-            <Route path="/terms" element={<TermsAndConditions />} />
-            <Route path="/help-faq" element={<HelpFAQ />} />
-            <Route path="/profile" element={<Profile />} />
-            <Route path="*" element={<Navigate to='/signup' />} />
+            <Route path='/signup/verification' element={<SignUpVerification />} />
+            <Route path='/signup/2fa' element={<TwoFA />} />
+            <Route path='/signup/bio-setup' element={<BioSetup />} />
+            <Route path='/signup/account-complete' element={<AccountComplete />} />
+            <Route path='/signup' element={<SignUp />} />
+            <Route path='/login/forgot-password' element={<ForgotPassword />} />
+            <Route path='/login/submit-otp' element={<SubmitOTP />} />
+            <Route path='/login/verification' element={<Verification />} />
+            <Route path='/login/fingerprint' element={<Fingerprint />} />
+            <Route path='/login/face-recognition' element={<FaceRecognition />} />
+            <Route path='/login' element={<Login />} />
+            <Route path='/dashboard' element={<Dashboard />} />
+            <Route path='/trading-asset/assets' element={<AssetOverview />} />
+            <Route path='/trading-asset/transactions' element={<TransactionHistory />} />
+            <Route path='/withdrawal/crypto' element={<Crypto />} />
+            <Route path='/withdrawal/bank' element={<Bank />} />
+            <Route path='/payments' element={<Payments />} />
+            <Route path='/booking/flights' element={<FlightBooking />} />
+            <Route path='/booking/apartment/:id' element={<ApartmentDetail />} />
+            <Route path='/booking/apartment' element={<ApartmentBooking />} />
+            <Route path='/booking' element={<Booking />} />
+            <Route path='/cards' element={<Cards />} />
+            <Route path='/subscriptions' element={<Subscriptions />} />
+            <Route path='/settings' element={<Settings />} />
+            <Route path='/rewards' element={<Rewards />} />
+            <Route path='/404' element={<NotFoundPage />} />
+            <Route path='/500' element={<ErrorPage />} />
+            <Route path='/terms' element={<TermsAndConditions />} />
+            <Route path='/help-faq' element={<HelpFAQ />} />
+            <Route path='/profile' element={<Profile />} />
+            <Route path='*' element={<Navigate to='/signup' />} />
           </Routes>
         </SideBarWrapper>
       </LocalizationProvider>
     </ThemeProvider>
-  );
+  )
 }
 
 export default App

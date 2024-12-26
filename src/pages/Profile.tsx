@@ -1,4 +1,4 @@
-import ProfileContainer from '../containers/Profile'
+import ProfileContainer from '@/containers/Profile'
 
 const Profile = () => {
   return <ProfileContainer />

@@ -1,4 +1,4 @@
-import CryptoContainer from '../../containers/Withdrawal/Crypto'
+import CryptoContainer from '@/containers/Withdrawal/Crypto'
 
 const Crypto = () => {
   return <CryptoContainer />

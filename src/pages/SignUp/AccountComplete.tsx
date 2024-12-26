@@ -1,4 +1,4 @@
-import AccountCompleteContainer from '../../containers/SignUp/AccountComplete'
+import AccountCompleteContainer from '@/containers/SignUp/AccountComplete'
 
 const AccountComplete = () => {
   return <AccountCompleteContainer />

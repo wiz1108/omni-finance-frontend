@@ -1,18 +1,18 @@
-import { useState } from "react"
-import { Box, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from "@mui/material"
-import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material"
+import { useState } from 'react'
+import { Box, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from '@mui/material'
+import { KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
 import cx from 'classnames'
 
-import SearchSelect from "../Trading/TransactionHistory/SearchSelect"
 import SelectProviderModal from './SelectProviderModal'
 import PaymentAmountModal from './PaymentAmountModal'
 import AccountDetailModal from './AccountDetailModal'
-import PaymentModal from "./PaymentModal"
+import PaymentModal from './PaymentModal'
 import ConfirmationModal from './ConfirmationModal'
 import CompleteModal from './CompleteModal'
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
 
 import paymentStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Payments = () => {
   const [bill, setBill] = useState('all')
@@ -30,7 +30,7 @@ const Payments = () => {
       <TextField placeholder='Search here' className={paymentStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -104,7 +104,7 @@ const Payments = () => {
     </Box>
     <Box className={paymentStyles.tableWrapper}>
       <TableContainer component={Paper} className={paymentStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={paymentStyles.tableHeader}>
             <TableRow>
               <TableCell className={paymentStyles.tableHeaderCell}>Date</TableCell>

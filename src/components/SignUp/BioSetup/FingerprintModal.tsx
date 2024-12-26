@@ -2,21 +2,20 @@ import cx from 'classnames'
 import { Modal, Typography, Box, Chip, Button } from '@mui/material'
 
 import biometricStyles from './index.module.scss'
-
-import styles from '../../../styles/common.module.scss'
-import authStyles from '../../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 interface FingerprintModalProps {
   open: boolean,
-  handleClose: (event: {}, reason: "backdropClick" | "escapeKeyDown") => void
+  handleClose: (event: {}, reason: 'backdropClick' | 'escapeKeyDown') => void
 }
 
 const FingerprintModal = ({ open, handleClose }: FingerprintModalProps) => {
   return <Modal
     open={open}
     onClose={handleClose}
-    aria-labelledby="face-recognition-modal"
-    aria-describedby="face-recognition-description"
+    aria-labelledby='face-recognition-modal'
+    aria-describedby='face-recognition-description'
   >
     <Box className={biometricStyles.modalContainer}>
       <Typography className={cx(authStyles.authPageHeader, styles.mb10)}>Fingerprint Setup</Typography>

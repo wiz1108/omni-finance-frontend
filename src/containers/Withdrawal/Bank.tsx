@@ -1,4 +1,4 @@
-import BankComponent from '../../components/Withdrawal/Bank'
+import BankComponent from '@/components/Withdrawal/Bank'
 
 const Bank = () => {
   return <BankComponent />

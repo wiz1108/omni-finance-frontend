@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom'
 import cx from 'classnames'
 import { Paper, Typography, Button, Link as MuiLink, InputAdornment, TextField } from '@mui/material'
 
-import CheckBox from '../common/CheckBox'
+import CheckBox from '@/components/common/CheckBox'
 
-import styles from '../../styles/common.module.scss'
-import authStyles from '../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 const SignUp = () => {
   return <Paper className={authStyles.basePaper}>
@@ -24,7 +24,7 @@ const SignUp = () => {
         input: {
           endAdornment: (
             <InputAdornment position='end'>
-              <img src='/assets/icons/okay.png' alt="Not Found" />
+              <img src='/assets/icons/okay.png' alt='Not Found' />
             </InputAdornment>
           ),
         },

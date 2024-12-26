@@ -1,4 +1,4 @@
-import { Box, Button, Typography } from "@mui/material"
+import { Box, Button, Typography } from '@mui/material'
 
 import apartmentStyles from './index.module.scss'
 

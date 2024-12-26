@@ -3,17 +3,17 @@ import { Link } from 'react-router-dom'
 import cx from 'classnames'
 import { Paper, Typography, Button, Link as MuiLink, Box } from '@mui/material'
 
-import Tabs from '../common/Tabs'
+import Tabs from '@/components/common/Tabs'
 
-import styles from '../../styles/common.module.scss'
-import authStyles from '../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 const Fingerprint = () => {
   const [tab, setTab] = useState('Biometric')
 
   const onTabChange = (e: any) => {
     setTab(e.target.innerText)
-  };
+  }
 
   return <Paper className={authStyles.basePaper}>
     <Paper className={authStyles.inputPanel}>

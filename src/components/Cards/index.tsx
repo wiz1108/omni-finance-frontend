@@ -1,5 +1,5 @@
-import { useState } from "react"
-import { Box, Button, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material"
+import { useState } from 'react'
+import { Box, Button, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from '@mui/material'
 import cx from 'classnames'
 
 import DetailsModal from './DetailsModal'
@@ -7,7 +7,7 @@ import SummaryModal from './SummaryModal'
 import CompleteModal from './CompletedModal'
 
 import cardsStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface VirtualCardPropTypes {
   title: string;
@@ -117,7 +117,7 @@ const Cards = () => {
     <Typography className={cardsStyles.tableTitle}>Recent Virtual Card Purchases</Typography>
     <Box className={cardsStyles.tableWrapper}>
       <TableContainer component={Paper} className={cardsStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={cardsStyles.tableHeader}>
             <TableRow>
               <TableCell className={cardsStyles.tableHeaderCell}>Purchase Date</TableCell>

@@ -1,4 +1,4 @@
-import FingerprintComponent from '../../components/Login/Fingerprint'
+import FingerprintComponent from '@/components/Login/Fingerprint'
 
 const Fingerprint = () => {
   return <FingerprintComponent />

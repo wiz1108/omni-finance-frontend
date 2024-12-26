@@ -1,8 +1,8 @@
-import { useState } from "react"
-import { Box, Button, Chip, Divider, IconButton, InputAdornment, TextField, Typography } from "@mui/material"
-import { AddCircleOutline, RemoveCircleOutline } from "@mui/icons-material"
+import { useState } from 'react'
+import { Box, Button, Chip, Divider, IconButton, InputAdornment, TextField, Typography } from '@mui/material'
+import { AddCircleOutline, RemoveCircleOutline } from '@mui/icons-material'
 import cx from 'classnames'
-import { Line } from "react-chartjs-2"
+import { Line } from 'react-chartjs-2'
 import {
   Chart as ChartJS,
   LineElement,
@@ -11,50 +11,50 @@ import {
   PointElement,
   Legend,
   Tooltip,
-} from "chart.js"
+} from 'chart.js'
 
 import VerificationModal from './VerificationModal'
 import ConfirmationModal from './ConfirmationModal'
 import CompletedModal from './CompletedModal'
 
 import assetsStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
-ChartJS.register(LineElement, CategoryScale, LinearScale, PointElement, Legend, Tooltip);
+ChartJS.register(LineElement, CategoryScale, LinearScale, PointElement, Legend, Tooltip)
 
 const CryptoChart = () => {
   const data = {
-    labels: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT"],
+    labels: ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT'],
     datasets: [
       {
-        label: "Bitcoin (BTC)",
+        label: 'Bitcoin (BTC)',
         data: [1000, 2000, 3000, 4000, 5000, 7000, 6000, 8000, 9000, 8000],
-        borderColor: "#FFA500",
-        backgroundColor: "rgba(255, 165, 0, 0.2)",
+        borderColor: '#FFA500',
+        backgroundColor: 'rgba(255, 165, 0, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
       {
-        label: "Ethereum (ETH)",
+        label: 'Ethereum (ETH)',
         data: [800, 1200, 2000, 3000, 4000, 6000, 7000, 5000, 3000, 2000],
-        borderColor: "#0000FF",
-        backgroundColor: "rgba(0, 0, 255, 0.2)",
+        borderColor: '#0000FF',
+        backgroundColor: 'rgba(0, 0, 255, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
       {
-        label: "Others",
+        label: 'Others',
         data: [500, 600, 700, 800, 900, 1100, 1000, 900, 700, 500],
-        borderColor: "#008000",
-        backgroundColor: "rgba(0, 128, 0, 0.2)",
+        borderColor: '#008000',
+        backgroundColor: 'rgba(0, 128, 0, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
     ],
-  };
+  }
 
   const options = {
     responsive: true,
@@ -73,7 +73,7 @@ const CryptoChart = () => {
       y: {
         grid: {
           drawBorder: false,
-          color: "#f0f0f0",
+          color: '#f0f0f0',
         },
         ticks: {
           stepSize: 1000,
@@ -87,7 +87,7 @@ const CryptoChart = () => {
         },
       },
     },
-  };
+  }
 
   return (
     <Box className={cx(styles.mb10, styles.bgWhite, styles.p6, styles.borderRadius4)}>
@@ -96,8 +96,8 @@ const CryptoChart = () => {
       </Typography>
       <Line data={data} options={options} />
     </Box>
-  );
-};
+  )
+}
 
 const AssetOverview = () => {
   const [showVerifyModal, setShowVerifyModal] = useState(false)
@@ -110,10 +110,10 @@ const AssetOverview = () => {
       <Box className={assetsStyles.leftPanel}>
         <Box className={cx(assetsStyles.cryptoValuePanel, styles.mb7)}>
           <Typography className={assetsStyles.totalCryptoValue}>Total Crypto Value</Typography>
-          <Divider orientation="horizontal" flexItem className={cx(assetsStyles.cryptoValueDivider, styles.mb7)} />
+          <Divider orientation='horizontal' flexItem className={cx(assetsStyles.cryptoValueDivider, styles.mb7)} />
           <Box className={cx(assetsStyles.cryptoValuePricePanel, styles.mb12)}>
             <Typography className={assetsStyles.cryptoValuePrice}>$10,500</Typography>
-            <Chip className={styles.apr} label="+7.45% APR" />
+            <Chip className={styles.apr} label='+7.45% APR' />
           </Box>
           <Box className={assetsStyles.coinList}>
             <img src='https://s2.coinmarketcap.com/static/img/coins/64x64/1.png' width={44} height={44} alt='Not Found' />
@@ -192,10 +192,10 @@ const AssetOverview = () => {
                     endAdornment: (
                       <InputAdornment position='end'>
                         <Box className={assetsStyles.plusMinusIconGroup}>
-                          <IconButton aria-label="minus">
+                          <IconButton aria-label='minus'>
                             <RemoveCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
-                          <IconButton aria-label="plus">
+                          <IconButton aria-label='plus'>
                             <AddCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
                         </Box>
@@ -211,10 +211,10 @@ const AssetOverview = () => {
                     endAdornment: (
                       <InputAdornment position='end'>
                         <Box className={assetsStyles.plusMinusIconGroup}>
-                          <IconButton aria-label="minus">
+                          <IconButton aria-label='minus'>
                             <RemoveCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
-                          <IconButton aria-label="plus">
+                          <IconButton aria-label='plus'>
                             <AddCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
                         </Box>
@@ -236,10 +236,10 @@ const AssetOverview = () => {
                     endAdornment: (
                       <InputAdornment position='end'>
                         <Box className={assetsStyles.plusMinusIconGroup}>
-                          <IconButton aria-label="minus">
+                          <IconButton aria-label='minus'>
                             <RemoveCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
-                          <IconButton aria-label="plus">
+                          <IconButton aria-label='plus'>
                             <AddCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
                         </Box>
@@ -255,10 +255,10 @@ const AssetOverview = () => {
                     endAdornment: (
                       <InputAdornment position='end'>
                         <Box className={assetsStyles.plusMinusIconGroup}>
-                          <IconButton aria-label="minus">
+                          <IconButton aria-label='minus'>
                             <RemoveCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
-                          <IconButton aria-label="plus">
+                          <IconButton aria-label='plus'>
                             <AddCircleOutline sx={{ fontSize: '20px', color: '#53535B' }} />
                           </IconButton>
                         </Box>

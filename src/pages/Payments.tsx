@@ -1,4 +1,4 @@
-import PaymentsContainer from '../containers/Payments'
+import PaymentsContainer from '@/containers/Payments'
 
 const Payments = () => {
   return <PaymentsContainer />

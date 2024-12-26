@@ -1,8 +1,8 @@
-import { ChipPropsVariantOverrides } from "@mui/material/Paper";
-import "@mui/material/styles";
+import { ChipPropsVariantOverrides } from '@mui/material/Paper'
+import '@mui/material/styles'
 
-// declare module "@mui/material/Chip" {
+// declare module '@mui/material/Chip' {
 //   interface ChipPropsVariantOverrides {
-//     warningMsg: true;
+//     warningMsg: true
 //   }
 // }

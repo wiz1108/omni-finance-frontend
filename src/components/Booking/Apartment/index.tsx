@@ -1,16 +1,16 @@
-import { useState } from "react"
-import { Link } from "react-router-dom"
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import cx from 'classnames'
-import { Box, InputAdornment, TextField, Typography } from "@mui/material"
-import { ArrowBack, KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material"
-import { DatePicker } from "@mui/x-date-pickers-pro"
+import { Box, InputAdornment, TextField, Typography } from '@mui/material'
+import { ArrowBack, KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
+import { DatePicker } from '@mui/x-date-pickers-pro'
 
-import SearchSelect from "../../Trading/TransactionHistory/SearchSelect"
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
 import ApartmentItem from './ApartmentItem'
 
 import apartmentStyles from './index.module.scss'
 import bookingStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Apartments = () => {
   const [location, setLocation] = useState('Cape Town')
@@ -30,7 +30,7 @@ const Apartments = () => {
       <TextField placeholder='Search here' className={bookingStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -54,14 +54,14 @@ const Apartments = () => {
       <Box className={apartmentStyles.filterContainer}>
         <Typography>Check In</Typography>
         <DatePicker
-          format="ll"
+          format='ll'
           className={apartmentStyles.filterDate}
         />
       </Box>
       <Box className={apartmentStyles.filterContainer}>
         <Typography>Check Out</Typography>
         <DatePicker
-          format="ll"
+          format='ll'
           className={apartmentStyles.filterDate}
         />
       </Box>

@@ -1,4 +1,4 @@
-import FlightBookingContainer from '../../containers/Booking/FlightBooking'
+import FlightBookingContainer from '@/containers/Booking/FlightBooking'
 
 const FlightBooking = () => {
   return <FlightBookingContainer />

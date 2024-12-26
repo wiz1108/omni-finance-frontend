@@ -1,10 +1,10 @@
 import cx from 'classnames'
-import { Close } from "@mui/icons-material";
-import { Box, Button, FormControl, IconButton, InputLabel, MenuItem, Modal, Select, TextField, Typography } from "@mui/material";
+import { Close } from '@mui/icons-material'
+import { Box, Button, FormControl, IconButton, InputLabel, MenuItem, Modal, Select, TextField, Typography } from '@mui/material'
 
 import modalStyles from './index.module.scss'
 import bankStyles from '../index.module.scss'
-import styles from '../../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface AddCardModalProps {
   open: boolean;
@@ -15,24 +15,24 @@ interface AddCardModalProps {
 const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
   open={open}
   onClose={onClose}
-  aria-labelledby="modal-modal-title"
-  aria-describedby="modal-modal-description"
+  aria-labelledby='modal-modal-title'
+  aria-describedby='modal-modal-description'
   className={modalStyles.modalWrapper}
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
       <Typography className={modalStyles.addCardCaption}>Add Card</Typography>
-      <IconButton aria-label="close" onClick={() => onClose()}>
+      <IconButton aria-label='close' onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>
     <Box className={modalStyles.modalBody}>
       <Typography className={modalStyles.cardDetailsCaption}>Card Details</Typography>
-      <InputLabel id="demo-simple-select-label" className={cx(modalStyles.inputLabel, styles.mb3)}>Card Type</InputLabel>
+      <InputLabel id='demo-simple-select-label' className={cx(modalStyles.inputLabel, styles.mb3)}>Card Type</InputLabel>
       <FormControl fullWidth className={styles.mb5}>
         <Select
-          labelId="demo-simple-select-label"
-          id="demo-simple-select"
+          labelId='demo-simple-select-label'
+          id='demo-simple-select'
           inputProps={{ 'aria-label': 'Without label' }}
           className={styles.roundSelect}
         >
@@ -60,21 +60,21 @@ const AddCardModal = ({ open, onClose, onSubmit }: AddCardModalProps) => <Modal
       </FormControl>
       <Box className={cx(modalStyles.formRow, styles.mb5)}>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Card Number</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Card Number</InputLabel>
           <TextField placeholder='Add Number' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Card Holder Name</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Card Holder Name</InputLabel>
           <TextField placeholder='Add card holder name' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
       </Box>
       <Box className={cx(modalStyles.formRow, styles.mb10)}>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>CVV</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>CVV</InputLabel>
           <TextField placeholder='Add CVV' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Expiration Date</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Expiration Date</InputLabel>
           <TextField placeholder='Add Expiration date' className={cx(styles.roundInput, styles.inputField)} variant='outlined' />
         </Box>
       </Box>

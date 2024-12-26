@@ -1,19 +1,20 @@
-import { useState } from "react"
-import { Link } from "react-router-dom";
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import cx from 'classnames'
-import { Box, Button, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from "@mui/material"
-import { DatePicker } from '@mui/x-date-pickers/DatePicker';
-import SearchSelect from "../../Trading/TransactionHistory/SearchSelect"
+import { Box, Button, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from '@mui/material'
+import { ArrowBack, KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
+import { DatePicker } from '@mui/x-date-pickers/DatePicker'
+
 import PassengerDetailModal from './PassengerDetailModal'
 import PaymentAmountModal from './PaymentAmountModal'
-import PaymentModal from '../../Dashboard/PaymentModal'
 import ConfirmationModal from './ConfirmationModal'
-import CompleteModal from '../../Payments/CompleteModal'
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
+import PaymentModal from '@/components/Dashboard/PaymentModal'
+import CompleteModal from '@/components/Payments/CompleteModal'
 
 import flightStyles from './index.module.scss'
-import bookingStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
-import { ArrowBack, KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material";
+import bookingStyles from '@/components/Booking/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const FlightBooking = () => {
   const [departure, setDeparture] = useState('Cape Town')
@@ -37,7 +38,7 @@ const FlightBooking = () => {
       <TextField placeholder='Search here' className={bookingStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -62,14 +63,14 @@ const FlightBooking = () => {
       <Box className={flightStyles.filterContainer}>
         <Typography>Departing</Typography>
         <DatePicker
-          format="ll"
+          format='ll'
           className={flightStyles.filterDate}
         />
       </Box>
       <Box className={flightStyles.filterContainer}>
         <Typography>Returning</Typography>
         <DatePicker
-          format="ll"
+          format='ll'
           className={flightStyles.filterDate}
         />
       </Box>
@@ -84,7 +85,7 @@ const FlightBooking = () => {
     </Box>
     <Box className={flightStyles.tableWrapper}>
       <TableContainer component={Paper} className={flightStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={flightStyles.tableHeader}>
             <TableRow>
               <TableCell className={flightStyles.tableHeaderCell}>Flight Details</TableCell>

@@ -1,4 +1,4 @@
-import CardsContainer from '../containers/Cards'
+import CardsContainer from '@/containers/Cards'
 
 const Cards = () => {
   return <CardsContainer />

@@ -1,4 +1,4 @@
-import HelpFAQContainer from '../containers/HelpFAQ'
+import HelpFAQContainer from '@/containers/HelpFAQ'
 
 const HelpFAQ = () => {
   return <HelpFAQContainer />

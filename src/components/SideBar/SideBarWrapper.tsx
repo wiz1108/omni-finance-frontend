@@ -1,4 +1,4 @@
-import { ReactElement, ReactNode } from 'react';
+import { ReactElement, ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
 import { Box } from '@mui/material'
 

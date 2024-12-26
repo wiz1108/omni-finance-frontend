@@ -1,4 +1,4 @@
-import SignUpContainer from '../../containers/SignUp/SignUp'
+import SignUpContainer from '@/containers/SignUp/SignUp'
 
 const SignUp = () => {
   return <SignUpContainer />

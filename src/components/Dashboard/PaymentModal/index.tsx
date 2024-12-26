@@ -1,12 +1,12 @@
-import { Box, Button, IconButton, Modal, Typography } from "@mui/material"
-import { Close, Add, KeyboardArrowLeft } from "@mui/icons-material"
+import { Box, Button, IconButton, Modal, Typography } from '@mui/material'
+import { Close, Add, KeyboardArrowLeft } from '@mui/icons-material'
 import cx from 'classnames'
 
-import PaymentCheckBox from "./PaymentCheckBox"
+import PaymentCheckBox from '@/components/Dashboard/PaymentModal/PaymentCheckBox'
 
-import paymentStyles from './index.module.scss'
-import dashboardStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import paymentStyles from '@/components/Dashboard/PaymentModal/index.module.scss'
+import dashboardStyles from '@/components/Dashboard/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface PaymentModalProps {
   open: boolean;
@@ -18,14 +18,14 @@ const PaymentModal = ({ open, onClose, onSubmit }: PaymentModalProps) => {
   return <Modal
     open={open}
     onClose={onClose}
-    aria-labelledby="modal-modal-title"
-    aria-describedby="modal-modal-description"
+    aria-labelledby='modal-modal-title'
+    aria-describedby='modal-modal-description'
     className={dashboardStyles.modalWrapper}
   >
     <Box className={dashboardStyles.modalContainer}>
       <Box className={dashboardStyles.modalHeader}>
         <Typography className={dashboardStyles.selectCaption}>Select Payment Gateway</Typography>
-        <IconButton aria-label="close" onClick={() => onClose()}>
+        <IconButton aria-label='close' onClick={() => onClose()}>
           <Close sx={{ fontSize: '24px', color: '#090914' }} />
         </IconButton>
       </Box>

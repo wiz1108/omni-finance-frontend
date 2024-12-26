@@ -1,9 +1,9 @@
-import { Box, Button, Modal, Typography } from "@mui/material"
+import { Box, Button, Modal, Typography } from '@mui/material'
 import cx from 'classnames'
 
-import paymentStyles from './index.module.scss'
-import dashboardStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import paymentStyles from '@/components/Dashboard/PaymentModal/index.module.scss'
+import dashboardStyles from '@/components/Dashboard/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface PaymentCompleteModalProps {
   open: boolean;
@@ -14,8 +14,8 @@ const PaymentCompleteModal = ({ open, onClose }: PaymentCompleteModalProps) => {
   return <Modal
     open={open}
     onClose={onClose}
-    aria-labelledby="modal-modal-title"
-    aria-describedby="modal-modal-description"
+    aria-labelledby='modal-modal-title'
+    aria-describedby='modal-modal-description'
     className={dashboardStyles.modalWrapper}
   >
     <Box className={paymentStyles.paymentCompleteModalContainer}>

@@ -1,11 +1,11 @@
-import { Box, Button, IconButton, Modal, Typography } from "@mui/material"
-import { Close } from "@mui/icons-material"
+import { Box, Button, IconButton, Modal, Typography } from '@mui/material'
+import { Close } from '@mui/icons-material'
 import cx from 'classnames'
 
-import CoinCheckBox from "./CoinCheckBox"
+import CoinCheckBox from './CoinCheckBox'
 
 import dashboardStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface WithdrawModalProps {
   open: boolean;
@@ -16,14 +16,14 @@ const WithdrawModal = ({ open, onClose }: WithdrawModalProps) => {
   return <Modal
     open={open}
     onClose={onClose}
-    aria-labelledby="modal-modal-title"
-    aria-describedby="modal-modal-description"
+    aria-labelledby='modal-modal-title'
+    aria-describedby='modal-modal-description'
     className={dashboardStyles.modalWrapper}
   >
     <Box className={dashboardStyles.modalContainer}>
       <Box className={dashboardStyles.modalHeader}>
         <Typography className={dashboardStyles.selectCaption}>Select Asset</Typography>
-        <IconButton aria-label="close" onClick={() => onClose()}>
+        <IconButton aria-label='close' onClick={() => onClose()}>
           <Close sx={{ fontSize: '24px', color: '#090914' }} />
         </IconButton>
       </Box>

@@ -1,4 +1,4 @@
-import LoginComponent from '../../components/Login/Login'
+import LoginComponent from '@/components/Login/Login'
 
 const Login = () => {
   return <LoginComponent />

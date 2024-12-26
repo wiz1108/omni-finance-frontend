@@ -1,9 +1,9 @@
 import cx from 'classnames'
-import { Close } from "@mui/icons-material";
-import { Box, Button, IconButton, Modal, Typography } from "@mui/material";
+import { Close } from '@mui/icons-material'
+import { Box, Button, IconButton, Modal, Typography } from '@mui/material'
 
 import modalStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface DetailsModalProps {
   open: boolean;
@@ -14,14 +14,14 @@ interface DetailsModalProps {
 const DetailsModal = ({ open, onClose, onSubmit }: DetailsModalProps) => <Modal
   open={open}
   onClose={onClose}
-  aria-labelledby="modal-modal-title"
-  aria-describedby="modal-modal-description"
+  aria-labelledby='modal-modal-title'
+  aria-describedby='modal-modal-description'
   className={modalStyles.modalWrapper}
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
       <Typography className={modalStyles.confirmationCaption}>Purchase Confirmation Page</Typography>
-      <IconButton aria-label="close" onClick={() => onClose()}>
+      <IconButton aria-label='close' onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>

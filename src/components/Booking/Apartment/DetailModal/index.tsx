@@ -1,9 +1,9 @@
 import cx from 'classnames'
-import { Close, KeyboardArrowLeft } from "@mui/icons-material";
-import { Box, Button, IconButton, InputLabel, Modal, TextField, Typography } from "@mui/material";
+import { Close, KeyboardArrowLeft } from '@mui/icons-material'
+import { Box, Button, IconButton, InputLabel, Modal, TextField, Typography } from '@mui/material'
 
 import modalStyles from './index.module.scss'
-import styles from '../../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface PassengerDetailModalProps {
   open: boolean;
@@ -14,14 +14,14 @@ interface PassengerDetailModalProps {
 const PassengerDetailModal = ({ open, onClose, onSubmit }: PassengerDetailModalProps) => <Modal
   open={open}
   onClose={onClose}
-  aria-labelledby="modal-modal-title"
-  aria-describedby="modal-modal-description"
+  aria-labelledby='modal-modal-title'
+  aria-describedby='modal-modal-description'
   className={modalStyles.modalWrapper}
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
       <Typography className={modalStyles.selectCaption}>Book a Apartment</Typography>
-      <IconButton aria-label="close" onClick={() => onClose()}>
+      <IconButton aria-label='close' onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>
@@ -29,21 +29,21 @@ const PassengerDetailModal = ({ open, onClose, onSubmit }: PassengerDetailModalP
       <Typography className={modalStyles.cardDetailsCaption}>Enter Your Details</Typography>
       <Box className={cx(modalStyles.formRow, styles.mb5)}>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>First Name</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>First Name</InputLabel>
           <TextField placeholder='Enter First Name' variant='outlined' className={styles.roundInput} />
         </Box>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Last Name</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Last Name</InputLabel>
           <TextField placeholder='Enter Last Name' variant='outlined' className={styles.roundInput} />
         </Box>
       </Box>
       <Box className={cx(modalStyles.formRow, styles.mb7)}>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Email</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Email</InputLabel>
           <TextField placeholder='Enter Email' variant='outlined' className={styles.roundInput} />
         </Box>
         <Box className={modalStyles.inputContainer}>
-          <InputLabel id="demo-simple-select-label" className={modalStyles.inputLabel}>Phone No</InputLabel>
+          <InputLabel id='demo-simple-select-label' className={modalStyles.inputLabel}>Phone No</InputLabel>
           <TextField placeholder='Enter Phone No' variant='outlined' className={styles.roundInput} />
         </Box>
       </Box>

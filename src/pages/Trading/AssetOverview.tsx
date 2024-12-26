@@ -1,4 +1,4 @@
-import AssetOverviewContainer from '../../containers/Trading/AssetOverview'
+import AssetOverviewContainer from '@/containers/Trading/AssetOverview'
 
 const AssetOverview = () => {
   return <AssetOverviewContainer />

@@ -1,4 +1,4 @@
-import { MenuItem, Select } from "@mui/material"
+import { MenuItem, Select } from '@mui/material'
 
 interface SearchOption {
   label: string;
@@ -13,8 +13,8 @@ interface SearchSelectProps {
 }
 
 const SearchSelect = ({ value, onChange, options, ...otherProps }: SearchSelectProps) => <Select
-  labelId="demo-simple-select-label"
-  id="demo-simple-select"
+  labelId='demo-simple-select-label'
+  id='demo-simple-select'
   inputProps={{ 'aria-label': 'Without label' }}
   variant='outlined'
   value={value}

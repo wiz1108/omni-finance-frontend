@@ -1,4 +1,4 @@
-import FingerprintContainer from '../../containers/Login/Fingerprint'
+import FingerprintContainer from '@/containers/Login/Fingerprint'
 
 const Fingerprint = () => {
   return <FingerprintContainer />

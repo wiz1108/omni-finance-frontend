@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Tabs, Tab, Box } from '@mui/material';
+import { useState } from 'react'
+import { Tabs, Tab, Box } from '@mui/material'
 
 interface TabsProps extends React.HTMLAttributes<HTMLInputElement> {
   labels?: Array<string>;
@@ -7,15 +7,15 @@ interface TabsProps extends React.HTMLAttributes<HTMLInputElement> {
 }
 
 function ContrastTabs({ labels, className, value, onChange, ...otherProps }: TabsProps) {
-  const [currentTab, setCurrentTab] = useState(value);
+  const [currentTab, setCurrentTab] = useState(value)
 
   const handleChange = (event: any, newValue: string) => {
-    setCurrentTab(newValue);
+    setCurrentTab(newValue)
     if (!onChange) {
       return
     }
     onChange(event)
-  };
+  }
 
   return (
     <Box
@@ -74,7 +74,7 @@ function ContrastTabs({ labels, className, value, onChange, ...otherProps }: Tab
         }
       </Tabs>
     </Box>
-  );
+  )
 }
 
-export default ContrastTabs;
+export default ContrastTabs

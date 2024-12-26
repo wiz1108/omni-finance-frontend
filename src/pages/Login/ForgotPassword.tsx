@@ -1,4 +1,4 @@
-import ForgotPasswordContainer from '../../containers/Login/ForgotPassword'
+import ForgotPasswordContainer from '@/containers/Login/ForgotPassword'
 
 const ForgotPassword = () => {
   return <ForgotPasswordContainer />

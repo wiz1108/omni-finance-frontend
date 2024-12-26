@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import cx from 'classnames'
 import { Box, Accordion, AccordionSummary, AccordionDetails, Typography } from '@mui/material'
-import { ExpandMore } from '@mui/icons-material';
+import { ExpandMore } from '@mui/icons-material'
+
 import helpStyles from './index.module.scss'
 
 const HelpFAQ = () => {
@@ -19,8 +20,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How do I retrieve my username?</Typography>
@@ -42,8 +43,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>Can I update my account information on Access More?</Typography>
@@ -61,8 +62,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I view all my accounts on my app?</Typography>
@@ -75,8 +76,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What do I need to open a domiciliary account?</Typography>
@@ -96,8 +97,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I block my account?</Typography>
@@ -110,8 +111,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I find my BVN, SSN using the kevesta?</Typography>
@@ -128,8 +129,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>Can I generate a signed Account statement on kevesta?</Typography>
@@ -147,8 +148,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I hide my account balance?</Typography>
@@ -168,8 +169,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How do reset my password?</Typography>
@@ -191,8 +192,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How do I reset my transaction PIN?</Typography>
@@ -203,7 +204,7 @@ const HelpFAQ = () => {
               <li>Login to your app</li>
               <li>Click on profile</li>
               <li>Click on Change/Reset PIN</li>
-              <li>Tap "Reset here"</li>
+              <li>Tap 'Reset here'</li>
               <li>Select either the Face recognition or Debit</li>
               <li>Card details option to authenticate your request</li>
               <li>Enter the temporary PIN sent your phone.</li>
@@ -215,8 +216,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I unlock my device?</Typography>
@@ -229,8 +230,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What is a Token?</Typography>
@@ -245,8 +246,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How do request for a Token?</Typography>
@@ -265,8 +266,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What types of transactions can I do on my kevesta app?</Typography>
@@ -298,8 +299,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What kind of bills or payments can I pay for using kevesta?</Typography>
@@ -324,8 +325,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What is the fee for interbank transfers?</Typography>
@@ -342,8 +343,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What is the fee for Bills payments?</Typography>
@@ -356,8 +357,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>Can I request for a Card on kevesta?</Typography>
@@ -375,8 +376,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What is Quick Services?</Typography>
@@ -393,8 +394,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I adjust or increase my transaction Limit on Kevesta?</Typography>
@@ -414,8 +415,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What is the daily transfer limit on kevesta?</Typography>
@@ -430,8 +431,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>Can l use kevesta when I travel?</Typography>
@@ -444,8 +445,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>Can I use my Kevesta app for international transfers?</Typography>
@@ -464,8 +465,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>What types of self-service options are available on kevesta?</Typography>
@@ -492,8 +493,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I personalize my kevesta App? (Change theme colour, enable biometric log in &
@@ -516,8 +517,8 @@ const HelpFAQ = () => {
         <Accordion className={helpStyles.accordion}>
           <AccordionSummary
             expandIcon={<ExpandMore />}
-            aria-controls="panel1-content"
-            id="panel1-header"
+            aria-controls='panel1-content'
+            id='panel1-header'
             className={helpStyles.accordionSummary}
           >
             <Typography className={helpStyles.question}>How can I delete a saved beneficiary?</Typography>

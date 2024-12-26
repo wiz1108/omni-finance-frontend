@@ -3,8 +3,8 @@ import cx from 'classnames'
 import { Paper, Typography, Box, Chip, Button, Link as MuiLink, TextField } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import styles from '../../styles/common.module.scss'
-import authStyles from '../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 const Verification = () => {
   return <Paper className={authStyles.basePaper}>

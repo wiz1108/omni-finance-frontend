@@ -1,8 +1,8 @@
-import { Box, Modal, Typography } from "@mui/material"
+import { Box, Modal, Typography } from '@mui/material'
 import cx from 'classnames'
 
 import modalStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface CompleteModalProps {
   open: boolean;
@@ -13,8 +13,8 @@ const CompleteModal = ({ open, onClose }: CompleteModalProps) => {
   return <Modal
     open={open}
     onClose={onClose}
-    aria-labelledby="modal-modal-title"
-    aria-describedby="modal-modal-description"
+    aria-labelledby='modal-modal-title'
+    aria-describedby='modal-modal-description'
     className={modalStyles.modalWrapper}
   >
     <Box className={modalStyles.completeModalContainer}>

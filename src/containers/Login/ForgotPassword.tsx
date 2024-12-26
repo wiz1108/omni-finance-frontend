@@ -1,4 +1,4 @@
-import ForgotPasswordComponent from '../../components/Login/ForgotPassword'
+import ForgotPasswordComponent from '@/components/Login/ForgotPassword'
 
 const ForgotPassword = () => {
   return <ForgotPasswordComponent />

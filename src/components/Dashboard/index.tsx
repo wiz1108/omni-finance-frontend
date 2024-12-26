@@ -1,7 +1,7 @@
-import { useState } from 'react';
+import { useState } from 'react'
 import { Box, Button, Typography, Chip } from '@mui/material'
 import cx from 'classnames'
-import { Line } from "react-chartjs-2"
+import { Line } from 'react-chartjs-2'
 import {
   Chart as ChartJS,
   LineElement,
@@ -10,51 +10,51 @@ import {
   PointElement,
   Legend,
   Tooltip,
-} from "chart.js"
+} from 'chart.js'
 
 import WithdrawModal from './WithdrawModal'
 import PaymentModal from './PaymentModal'
 import ConfirmationModal from './PaymentModal/ConfirmationModal'
 import PaymentCompleteModal from './PaymentModal/PaymentCompleteModal'
 
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 import dashboardStyles from './index.module.scss'
 
-ChartJS.register(LineElement, CategoryScale, LinearScale, PointElement, Legend, Tooltip);
+ChartJS.register(LineElement, CategoryScale, LinearScale, PointElement, Legend, Tooltip)
 
 const CryptoChart = () => {
   const data = {
-    labels: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT"],
+    labels: ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT'],
     datasets: [
       {
-        label: "Bitcoin (BTC)",
+        label: 'Bitcoin (BTC)',
         data: [1000, 2000, 3000, 4000, 5000, 7000, 6000, 8000, 9000, 8000],
-        borderColor: "#FFA500",
-        backgroundColor: "rgba(255, 165, 0, 0.2)",
+        borderColor: '#FFA500',
+        backgroundColor: 'rgba(255, 165, 0, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
       {
-        label: "Ethereum (ETH)",
+        label: 'Ethereum (ETH)',
         data: [800, 1200, 2000, 3000, 4000, 6000, 7000, 5000, 3000, 2000],
-        borderColor: "#0000FF",
-        backgroundColor: "rgba(0, 0, 255, 0.2)",
+        borderColor: '#0000FF',
+        backgroundColor: 'rgba(0, 0, 255, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
       {
-        label: "Others",
+        label: 'Others',
         data: [500, 600, 700, 800, 900, 1100, 1000, 900, 700, 500],
-        borderColor: "#008000",
-        backgroundColor: "rgba(0, 128, 0, 0.2)",
+        borderColor: '#008000',
+        backgroundColor: 'rgba(0, 128, 0, 0.2)',
         tension: 0.4,
         borderWidth: 2,
         pointRadius: 3,
       },
     ],
-  };
+  }
 
   const options = {
     responsive: true,
@@ -73,7 +73,7 @@ const CryptoChart = () => {
       y: {
         grid: {
           drawBorder: false,
-          color: "#f0f0f0",
+          color: '#f0f0f0',
         },
         ticks: {
           stepSize: 1000,
@@ -87,7 +87,7 @@ const CryptoChart = () => {
         },
       },
     },
-  };
+  }
 
   return (
     <Box className={cx(styles.mb10, styles.bgWhite, styles.p6, styles.borderRadius4)}>
@@ -96,8 +96,8 @@ const CryptoChart = () => {
       </Typography>
       <Line data={data} options={options} />
     </Box>
-  );
-};
+  )
+}
 
 const Dashboard = () => {
   const [showWithdrawModal, setShowWithdrawModal] = useState(false)
@@ -123,7 +123,7 @@ const Dashboard = () => {
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow2)}>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
           <Typography className={dashboardStyles.totalCryptoValueLabel}>Total Crypto Value</Typography>
-          <Chip className={styles.apr} label="+7.45% APR" />
+          <Chip className={styles.apr} label='+7.45% APR' />
         </Box>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
           <Typography className={dashboardStyles.totalValueNumber}>$10,500</Typography>
@@ -140,7 +140,7 @@ const Dashboard = () => {
         <Typography className={cx(dashboardStyles.weakCoinName, styles.mb2)}>Bitcoin (BTC)</Typography>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
           <Typography className={dashboardStyles.coinPrice}>$8,000</Typography>
-          <Chip className={styles.apr} label="+7.45% APR" />
+          <Chip className={styles.apr} label='+7.45% APR' />
         </Box>
       </Box>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow1)}>
@@ -148,7 +148,7 @@ const Dashboard = () => {
         <Typography className={cx(dashboardStyles.weakCoinName, styles.mb2)}>Ethereum (ETH)</Typography>
         <Box className={cx(styles.justifyContentBetween, styles.alignItemsCenter)}>
           <Typography className={dashboardStyles.coinPrice}>$2,000</Typography>
-          <Chip className={styles.apr} label="+7.45% APR" />
+          <Chip className={styles.apr} label='+7.45% APR' />
         </Box>
       </Box>
       <Box className={cx(dashboardStyles.totalCryptoValue, styles.flexGrow1)}>

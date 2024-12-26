@@ -1,9 +1,9 @@
-import { Box, Button, IconButton, Link as MuiLink, Modal, TextField, Typography } from "@mui/material"
-import { Close } from "@mui/icons-material"
+import { Box, Button, IconButton, Link as MuiLink, Modal, TextField, Typography } from '@mui/material'
+import { Close } from '@mui/icons-material'
 import cx from 'classnames'
 
 import verifyModalStyles from './index.module.scss'
-import styles from '../../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface VerificationModalProps {
   open: boolean;
@@ -15,14 +15,14 @@ const VerificationModal = ({ open, onClose, onSubmit }: VerificationModalProps) 
   return <Modal
     open={open}
     onClose={onClose}
-    aria-labelledby="modal-modal-title"
-    aria-describedby="modal-modal-description"
+    aria-labelledby='modal-modal-title'
+    aria-describedby='modal-modal-description'
     className={verifyModalStyles.modalWrapper}
   >
     <Box className={verifyModalStyles.modalContainer}>
       <Box className={cx(verifyModalStyles.modalBody)}>
         <Box className={cx(verifyModalStyles.topContainer, styles.mb9)}>
-          <IconButton aria-label="close" onClick={() => onClose()}>
+          <IconButton aria-label='close' onClick={() => onClose()}>
             <Close sx={{ fontSize: '24px', color: '#090914' }} />
           </IconButton>
         </Box>

@@ -1,4 +1,4 @@
-import AccountCompleteComponent from '../../components/SignUp/AccountComplete'
+import AccountCompleteComponent from '@/components/SignUp/AccountComplete'
 
 const AccountComplete = () => {
   return <AccountCompleteComponent />

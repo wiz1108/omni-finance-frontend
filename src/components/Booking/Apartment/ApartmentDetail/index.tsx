@@ -1,8 +1,8 @@
-import { useState } from "react"
-import { Link } from "react-router-dom"
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import cx from 'classnames'
-import { Box, Button, InputAdornment, TextField, Typography } from "@mui/material"
-import { ArrowBack } from "@mui/icons-material"
+import { Box, Button, InputAdornment, TextField, Typography } from '@mui/material'
+import { ArrowBack } from '@mui/icons-material'
 
 import ApartmentItem from '../ApartmentItem'
 import DetailModal from '../DetailModal'
@@ -11,10 +11,10 @@ import PaymentModal from '../PaymentModal'
 import ConfirmationModal from '../ConfirmationModal'
 import CompleteModal from '../CompleteModal'
 
-import detailStyles from './index.module.scss'
+import detailStyles from '../ApartmentDetail/index.module.scss'
 import apartmentStyles from '../index.module.scss'
-import bookingStyles from '../../index.module.scss'
-import styles from '../../../../styles/common.module.scss'
+import bookingStyles from '@/components/Booking/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const ApartmentDetail = () => {
   const [showDetailModal, setShowDetailModal] = useState(false)
@@ -35,7 +35,7 @@ const ApartmentDetail = () => {
       <TextField placeholder='Search here' className={bookingStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),

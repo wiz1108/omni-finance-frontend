@@ -3,10 +3,10 @@ import cx from 'classnames'
 import { Paper, Typography, Box, Button } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import PrimarySwitch from '../common/Switch'
+import PrimarySwitch from '@/components/common/Switch'
 
-import styles from '../../styles/common.module.scss'
-import authStyles from '../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 const TwoFA = () => {
   return <Paper className={authStyles.basePaper}>

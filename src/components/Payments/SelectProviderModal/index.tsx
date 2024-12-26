@@ -1,10 +1,10 @@
 import cx from 'classnames'
-import { Close } from "@mui/icons-material";
-import { Box, Button, FormControl, IconButton, InputLabel, MenuItem, Modal, Select, Typography } from "@mui/material";
+import { Close } from '@mui/icons-material'
+import { Box, Button, FormControl, IconButton, InputLabel, MenuItem, Modal, Select, Typography } from '@mui/material'
 
 import modalStyles from './index.module.scss'
-import paymentStyles from '../index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import paymentStyles from '@/components/Payments/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface SelectProviderModalProps {
   open: boolean;
@@ -15,24 +15,24 @@ interface SelectProviderModalProps {
 const SelectProviderModal = ({ open, onClose, onSubmit }: SelectProviderModalProps) => <Modal
   open={open}
   onClose={onClose}
-  aria-labelledby="modal-modal-title"
-  aria-describedby="modal-modal-description"
+  aria-labelledby='modal-modal-title'
+  aria-describedby='modal-modal-description'
   className={modalStyles.modalWrapper}
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
       <Typography className={paymentStyles.selectCaption}>Electricity Bill</Typography>
-      <IconButton aria-label="close" onClick={() => onClose()}>
+      <IconButton aria-label='close' onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>
     <Box className={modalStyles.modalBody}>
       <Typography className={modalStyles.providerLabel}>Select Provider</Typography>
-      <InputLabel id="demo-simple-select-label" className={cx(modalStyles.inputLabel, styles.mb3)}>Select Provider</InputLabel>
+      <InputLabel id='demo-simple-select-label' className={cx(modalStyles.inputLabel, styles.mb3)}>Select Provider</InputLabel>
       <FormControl fullWidth className={styles.mb7}>
         <Select
-          labelId="demo-simple-select-label"
-          id="demo-simple-select"
+          labelId='demo-simple-select-label'
+          id='demo-simple-select'
           inputProps={{ 'aria-label': 'Without label' }}
           className={styles.roundSelect}
         >

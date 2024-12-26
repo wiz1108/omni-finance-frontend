@@ -1,10 +1,10 @@
-import { useState } from "react"
-import { Box, Button, TextField, Typography } from "@mui/material"
+import { useState } from 'react'
+import { Box, Button, TextField, Typography } from '@mui/material'
 import cx from 'classnames'
 
 import profileStyles from './index.module.scss'
-import authStyles from '../SignUp/index.module.scss'
-import styles from '../../styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Profile = () => {
   const [editName, setEditName] = useState(false)

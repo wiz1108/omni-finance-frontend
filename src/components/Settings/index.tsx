@@ -1,22 +1,22 @@
-import { useState } from "react"
-import cx from "classnames"
-import { Box, Button, FormControl, MenuItem, Select, Tab, Tabs, TextField, Typography } from "@mui/material"
+import { useState } from 'react'
+import cx from 'classnames'
+import { Box, Button, FormControl, MenuItem, Select, Tab, Tabs, TextField, Typography } from '@mui/material'
+import { KeyboardArrowDown } from '@mui/icons-material'
 
 import Switch from './Switch'
 import ContrastTabs from './ContrastTabs'
 
 import settingsStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
-import { KeyboardArrowDown } from "@mui/icons-material"
+import styles from '@/styles/common.module.scss'
 
 const Settings = () => {
   const [tab, setTab] = useState(0)
   return <Box className={settingsStyles.container}>
     <Box className={settingsStyles.innerContainer}>
       <Typography className={settingsStyles.title}>Settings</Typography>
-      <Tabs value={tab} onChange={(_e, val) => setTab(val)} aria-label="basic tabs example" className={settingsStyles.tabContainer}>
-        <Tab label="Dashboard Settings" className={settingsStyles.tab} />
-        <Tab label="Security Settings" className={settingsStyles.tab} />
+      <Tabs value={tab} onChange={(_e, val) => setTab(val)} aria-label='basic tabs example' className={settingsStyles.tabContainer}>
+        <Tab label='Dashboard Settings' className={settingsStyles.tab} />
+        <Tab label='Security Settings' className={settingsStyles.tab} />
       </Tabs>
       {
         tab === 0 ? <><Box className={settingsStyles.inputContainer}>
@@ -92,11 +92,11 @@ const Settings = () => {
               </Box>
               <Box className={cx(settingsStyles.settingOptionContainer, styles.mb3)}>
                 <Typography className={settingsStyles.settingOptionLabel}>Email Verification</Typography>
-                <FormControl variant="standard" sx={{ minWidth: 120 }}>
-                  {/* <InputLabel id="demo-simple-select-standard-label">Age</InputLabel> */}
+                <FormControl variant='standard' sx={{ minWidth: 120 }}>
+                  {/* <InputLabel id='demo-simple-select-standard-label'>Age</InputLabel> */}
                   <Select
-                    labelId="demo-simple-select-standard-label"
-                    id="demo-simple-select-standard"
+                    labelId='demo-simple-select-standard-label'
+                    id='demo-simple-select-standard'
                     defaultValue='en'
                     inputProps={{ 'aria-label': 'Without label' }}
                     IconComponent={KeyboardArrowDown}
@@ -114,7 +114,7 @@ const Settings = () => {
                         <Box className={settingsStyles.languageItem}>
                           {selected === 'en' ? 'Enabled' : 'Disabled'}
                         </Box>
-                      );
+                      )
                     }}
                   >
                     <MenuItem value='en' className={settingsStyles.languageItem}>Enabled</MenuItem>
@@ -124,11 +124,11 @@ const Settings = () => {
               </Box>
               <Box className={settingsStyles.settingOptionContainer}>
                 <Typography className={settingsStyles.settingOptionLabel}>SMS Verification</Typography>
-                <FormControl variant="standard" sx={{ minWidth: 120 }}>
-                  {/* <InputLabel id="demo-simple-select-standard-label">Age</InputLabel> */}
+                <FormControl variant='standard' sx={{ minWidth: 120 }}>
+                  {/* <InputLabel id='demo-simple-select-standard-label'>Age</InputLabel> */}
                   <Select
-                    labelId="demo-simple-select-standard-label"
-                    id="demo-simple-select-standard"
+                    labelId='demo-simple-select-standard-label'
+                    id='demo-simple-select-standard'
                     defaultValue='en'
                     inputProps={{ 'aria-label': 'Without label' }}
                     IconComponent={KeyboardArrowDown}
@@ -146,7 +146,7 @@ const Settings = () => {
                         <Box className={settingsStyles.languageItem}>
                           {selected === 'en' ? 'Enabled' : 'Disabled'}
                         </Box>
-                      );
+                      )
                     }}
                   >
                     <MenuItem value='en' className={settingsStyles.languageItem}>Enabled</MenuItem>
@@ -171,11 +171,11 @@ const Settings = () => {
               </Box>
               <Box className={cx(settingsStyles.settingOptionContainer, styles.mb3)}>
                 <Typography className={settingsStyles.settingOptionLabel}>Biometric Login</Typography>
-                <FormControl variant="standard" sx={{ minWidth: 120 }}>
-                  {/* <InputLabel id="demo-simple-select-standard-label">Age</InputLabel> */}
+                <FormControl variant='standard' sx={{ minWidth: 120 }}>
+                  {/* <InputLabel id='demo-simple-select-standard-label'>Age</InputLabel> */}
                   <Select
-                    labelId="demo-simple-select-standard-label"
-                    id="demo-simple-select-standard"
+                    labelId='demo-simple-select-standard-label'
+                    id='demo-simple-select-standard'
                     defaultValue='en'
                     inputProps={{ 'aria-label': 'Without label' }}
                     IconComponent={KeyboardArrowDown}
@@ -193,7 +193,7 @@ const Settings = () => {
                         <Box className={settingsStyles.languageItem}>
                           {selected === 'en' ? 'Enabled' : 'Disabled'}
                         </Box>
-                      );
+                      )
                     }}
                   >
                     <MenuItem value='en' className={settingsStyles.languageItem}>Enabled</MenuItem>
@@ -203,11 +203,11 @@ const Settings = () => {
               </Box>
               <Box className={settingsStyles.settingOptionContainer}>
                 <Typography className={settingsStyles.settingOptionLabel}>Face Recognition</Typography>
-                <FormControl variant="standard" sx={{ minWidth: 120 }}>
-                  {/* <InputLabel id="demo-simple-select-standard-label">Age</InputLabel> */}
+                <FormControl variant='standard' sx={{ minWidth: 120 }}>
+                  {/* <InputLabel id='demo-simple-select-standard-label'>Age</InputLabel> */}
                   <Select
-                    labelId="demo-simple-select-standard-label"
-                    id="demo-simple-select-standard"
+                    labelId='demo-simple-select-standard-label'
+                    id='demo-simple-select-standard'
                     defaultValue='en'
                     inputProps={{ 'aria-label': 'Without label' }}
                     IconComponent={KeyboardArrowDown}
@@ -225,7 +225,7 @@ const Settings = () => {
                         <Box className={settingsStyles.languageItem}>
                           {selected === 'en' ? 'Enabled' : 'Disabled'}
                         </Box>
-                      );
+                      )
                     }}
                   >
                     <MenuItem value='en' className={settingsStyles.languageItem}>Enabled</MenuItem>

@@ -1,16 +1,16 @@
-import { useState } from "react"
-import { Box, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from "@mui/material"
-import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material"
+import { useState } from 'react'
+import { Box, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from '@mui/material'
+import { KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
 import cx from 'classnames'
 
-import SearchSelect from '../Trading/TransactionHistory/SearchSelect'
 import PlanModal from './PlanModal'
-import PaymentModal from '../Dashboard/PaymentModal'
 import ConfirmationModal from './ConfirmationModal'
 import CompleteModal from './CompleteModal'
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
+import PaymentModal from '@/components/Dashboard/PaymentModal'
 
 import subscriptionStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Payments = () => {
   const [bill, setBill] = useState('all')
@@ -26,7 +26,7 @@ const Payments = () => {
       <TextField placeholder='Search here' className={subscriptionStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -63,7 +63,7 @@ const Payments = () => {
       <TextField placeholder='Search here' className={subscriptionStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -109,7 +109,7 @@ const Payments = () => {
     </Box>
     <Box className={subscriptionStyles.tableWrapper}>
       <TableContainer component={Paper} className={subscriptionStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={subscriptionStyles.tableHeader}>
             <TableRow>
               <TableCell className={subscriptionStyles.tableHeaderCell}>Date</TableCell>

@@ -1,4 +1,4 @@
-import ApartmentDetailContainer from '../../../containers/Booking/Apartment/Detail'
+import ApartmentDetailContainer from '@/containers/Booking/Apartment/Detail'
 
 const ApartmentDetail = () => {
   return <ApartmentDetailContainer />

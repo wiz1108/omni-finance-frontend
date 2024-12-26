@@ -1,4 +1,4 @@
-import BioSetupComponent from '../../components/SignUp/BioSetup'
+import BioSetupComponent from '@/components/SignUp/BioSetup'
 
 const BioSetup = () => {
   return <BioSetupComponent />

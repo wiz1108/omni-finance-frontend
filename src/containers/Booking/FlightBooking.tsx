@@ -1,4 +1,4 @@
-import FlightBookingComponent from '../../components/Booking/FlightBooking'
+import FlightBookingComponent from '@/components/Booking/FlightBooking'
 
 const FlightBooking = () => {
   return <FlightBookingComponent />

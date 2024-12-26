@@ -1,16 +1,16 @@
-import { useState } from "react"
-import { Link } from "react-router-dom";
-import { Box, Button, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from "@mui/material"
-import { DateRangePicker } from '@mui/x-date-pickers-pro/DateRangePicker';
-import { SingleInputDateRangeField } from '@mui/x-date-pickers-pro/SingleInputDateRangeField';
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import { Box, Button, InputAdornment, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, TextField, Typography } from '@mui/material'
+import { KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
+import { DateRangePicker } from '@mui/x-date-pickers-pro/DateRangePicker'
+import { SingleInputDateRangeField } from '@mui/x-date-pickers-pro/SingleInputDateRangeField'
 import cx from 'classnames'
 
-import Tabs from '../common/Tabs'
-import SearchSelect from "../Trading/TransactionHistory/SearchSelect"
+import Tabs from '@/components/common/Tabs'
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
 
 import bookingStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
-import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material";
+import styles from '@/styles/common.module.scss'
 
 const Booking = () => {
   const [tab, setTab] = useState('Flight')
@@ -23,7 +23,7 @@ const Booking = () => {
       <TextField placeholder='Search here' className={bookingStyles.searchBox} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -79,9 +79,9 @@ const Booking = () => {
           <Typography className={bookingStyles.selectLabel}>Time Period</Typography>
           <DateRangePicker
             slots={{ field: SingleInputDateRangeField }}
-            name="allowedRange"
+            name='allowedRange'
             className={bookingStyles.datePicker}
-            format="ll"
+            format='ll'
           />
         </Box>
         <Box className={bookingStyles.selectGroup}>
@@ -90,7 +90,7 @@ const Booking = () => {
         </Box>
       </Box>
       <TableContainer component={Paper} className={bookingStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={bookingStyles.tableHeader}>
             <TableRow>
               <TableCell className={bookingStyles.tableHeaderCell}>Apartment Name</TableCell>

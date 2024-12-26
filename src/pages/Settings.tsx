@@ -1,4 +1,4 @@
-import SettingsContainer from '../containers/Settings'
+import SettingsContainer from '@/containers/Settings'
 
 const Settings = () => {
   return <SettingsContainer />

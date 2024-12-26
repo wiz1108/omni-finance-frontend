@@ -1,4 +1,4 @@
-import FaceRecognitionContainer from '../../containers/Login/FaceRecognition'
+import FaceRecognitionContainer from '@/containers/Login/FaceRecognition'
 
 const FaceRecognition = () => {
   return <FaceRecognitionContainer />

@@ -4,12 +4,12 @@ import cx from 'classnames'
 import { Paper, Typography, Box, Button } from '@mui/material'
 import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 
-import PrimarySwitch from '../../common/Switch'
 import FaceRecognitionModal from './FaceRecognitionModal'
 import FingerprintModal from './FingerprintModal'
+import PrimarySwitch from '@/components/common/Switch'
 
-import styles from '../../../styles/common.module.scss'
-import authStyles from '../../SignUp/index.module.scss'
+import styles from '@/styles/common.module.scss'
+import authStyles from '@/components/SignUp/index.module.scss'
 
 const BioSetup = () => {
   const [openFaceModal, setOpenFaceModal] = useState(false)

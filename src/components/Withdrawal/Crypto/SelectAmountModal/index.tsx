@@ -1,9 +1,9 @@
 import cx from 'classnames'
-import { Close, KeyboardArrowLeft } from "@mui/icons-material";
-import { Box, Button, IconButton, Modal, TextField, Typography } from "@mui/material";
+import { Close, KeyboardArrowLeft } from '@mui/icons-material'
+import { Box, Button, IconButton, Modal, TextField, Typography } from '@mui/material'
 
 import modalStyles from './index.module.scss'
-import styles from '../../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 interface SelectAmountModalProps {
   open: boolean;
@@ -14,14 +14,14 @@ interface SelectAmountModalProps {
 const SelectAmountModal = ({ open, onClose, onSubmit }: SelectAmountModalProps) => <Modal
   open={open}
   onClose={onClose}
-  aria-labelledby="modal-modal-title"
-  aria-describedby="modal-modal-description"
+  aria-labelledby='modal-modal-title'
+  aria-describedby='modal-modal-description'
   className={modalStyles.modalWrapper}
 >
   <Box className={modalStyles.modalContainer}>
     <Box className={modalStyles.modalHeader}>
       <Typography className={modalStyles.selectAmountCaption}>Select Amount</Typography>
-      <IconButton aria-label="close" onClick={() => onClose()}>
+      <IconButton aria-label='close' onClick={() => onClose()}>
         <Close sx={{ fontSize: '24px', color: '#090914' }} />
       </IconButton>
     </Box>

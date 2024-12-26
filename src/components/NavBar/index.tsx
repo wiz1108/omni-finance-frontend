@@ -1,8 +1,8 @@
-import { useLocation } from "react-router-dom"
-import { Badge, Box, Divider, FormControl, IconButton, InputAdornment, MenuItem, Select, TextField } from "@mui/material"
-import { Language, KeyboardArrowDown, NotificationsOutlined } from "@mui/icons-material"
+import { useLocation } from 'react-router-dom'
+import { Badge, Box, Divider, FormControl, IconButton, InputAdornment, MenuItem, Select, TextField } from '@mui/material'
+import { Language, KeyboardArrowDown, NotificationsOutlined } from '@mui/icons-material'
 
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 import navBarStyles from './index.module.scss'
 
 const NavBar = () => {
@@ -16,7 +16,7 @@ const NavBar = () => {
       <TextField placeholder='Search here' className={`${navBarStyles.searchBox} ${styles.mr12}`} variant='outlined' slotProps={{
         input: {
           startAdornment: (
-            <InputAdornment position="start">
+            <InputAdornment position='start'>
               <img src='/assets/icons/search.png' alt='Not Found' />
             </InputAdornment>
           ),
@@ -26,11 +26,11 @@ const NavBar = () => {
           borderRadius: '8px',
         },
       }} />
-      <FormControl variant="standard" className={styles.mr10} sx={{ m: 1, minWidth: 120 }}>
-        {/* <InputLabel id="demo-simple-select-standard-label">Age</InputLabel> */}
+      <FormControl variant='standard' className={styles.mr10} sx={{ m: 1, minWidth: 120 }}>
+        {/* <InputLabel id='demo-simple-select-standard-label'>Age</InputLabel> */}
         <Select
-          labelId="demo-simple-select-standard-label"
-          id="demo-simple-select-standard"
+          labelId='demo-simple-select-standard-label'
+          id='demo-simple-select-standard'
           defaultValue='en'
           inputProps={{ 'aria-label': 'Without label' }}
           IconComponent={KeyboardArrowDown}
@@ -46,7 +46,7 @@ const NavBar = () => {
                 <Language className={navBarStyles.languageIcon} />
                 {selected === 'en' ? 'English' : selected === 'es' ? 'Spanish' : selected === 'pr' ? 'Portugal' : ''}
               </Box>
-            );
+            )
           }}
         >
           <MenuItem value='en' className={navBarStyles.languageItem}><Language className={navBarStyles.languageIcon} />English</MenuItem>
@@ -55,12 +55,12 @@ const NavBar = () => {
         </Select>
       </FormControl>
       <IconButton
-        size="large"
-        aria-label="show 17 new notifications"
-        color="inherit"
+        size='large'
+        aria-label='show 17 new notifications'
+        color='inherit'
         className={styles.mr30px}
       >
-        <Badge badgeContent='' color="primary" sx={{
+        <Badge badgeContent='' color='primary' sx={{
           '& .MuiBadge-badge': {
             minWidth: '12px',   // Set the minimum width to 12px
             height: '12px',     // Set the height to 12px
@@ -71,7 +71,7 @@ const NavBar = () => {
           <NotificationsOutlined />
         </Badge>
       </IconButton>
-      <Divider orientation="vertical" flexItem className={`${styles.mr5} ${navBarStyles.divider}`} />
+      <Divider orientation='vertical' flexItem className={`${styles.mr5} ${navBarStyles.divider}`} />
       <img src='/assets/images/profile.png' alt='Not Found' width={44} height={44} className={navBarStyles.profileImage} />
     </Box>
   </Box >

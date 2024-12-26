@@ -1,4 +1,4 @@
-import DashboardContainer from '../containers/Dashboard'
+import DashboardContainer from '@/containers/Dashboard'
 
 const Dashboard = () => {
   return <DashboardContainer />

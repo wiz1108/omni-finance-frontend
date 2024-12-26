@@ -1,13 +1,13 @@
-import { useState } from "react"
-import { Badge, Box, Button, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material"
-import { Add, KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material"
+import { useState } from 'react'
+import { Badge, Box, Button, Paper, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from '@mui/material'
+import { Add, KeyboardArrowLeft, KeyboardArrowRight } from '@mui/icons-material'
 import cx from 'classnames'
 
-import SearchSelect from "../../Trading/TransactionHistory/SearchSelect"
 import AddCardModal from './AddCardModal'
+import SearchSelect from '@/components/Trading/TransactionHistory/SearchSelect'
 
 import bankStyles from './index.module.scss'
-import styles from '../../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Bank = () => {
   const [type, setType] = useState('type1')
@@ -19,7 +19,7 @@ const Bank = () => {
     <Typography className={bankStyles.title}>Accounts</Typography>
     <Box className={bankStyles.paymentContainer}>
       <TableContainer>
-        <Table size="small" aria-label="a dense table">
+        <Table size='small' aria-label='a dense table'>
           <TableHead>
             <TableRow className={bankStyles.accountTableHeaderRow}>
               <TableCell className={cx(bankStyles.accountTableHeader, styles.pl5)}>Card</TableCell>
@@ -140,7 +140,7 @@ const Bank = () => {
     </Box>
     <Box className={bankStyles.tableWrapper}>
       <TableContainer component={Paper} className={bankStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table">
+        <Table sx={{ minWidth: 650 }} aria-label='simple table'>
           <TableHead className={bankStyles.tableHeader}>
             <TableRow>
               <TableCell className={bankStyles.tableHeaderCell}>Date</TableCell>

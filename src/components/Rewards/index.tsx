@@ -1,16 +1,16 @@
 import { useState } from 'react'
 import cx from 'classnames'
-import { Box, Button, Paper, Slider, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from "@mui/material"
+import { Box, Button, Paper, Slider, Table, TableBody, TableCell, TableContainer, TableHead, TableRow, Typography } from '@mui/material'
 
 import PaymentModal from './PaymentModal'
 import ConfirmationModal from './PaymentModal/ConfirmationModal'
 import CompletedModal from './CompletedModal'
 
 import rewardsStyles from './index.module.scss'
-import styles from '../../styles/common.module.scss'
+import styles from '@/styles/common.module.scss'
 
 const Rewards = () => {
-  const [value, setValue] = useState(50);
+  const [value, setValue] = useState(50)
   const [openPaymentModal, setOpenPaymentModal] = useState(false)
   const [openConfirmationModal, setOpenConfirmationModal] = useState(false)
   const [openCompletedModal, setOpenCompletedModal] = useState(false)
@@ -33,7 +33,7 @@ const Rewards = () => {
           </Box>
           <img src='/assets/images/objective.png' width={80} height={80} />
         </Box>
-        <Box display="flex" flexDirection="column" alignItems="center">
+        <Box display='flex' flexDirection='column' alignItems='center'>
           {/* Label */}
 
           {/* Slider */}
@@ -49,7 +49,7 @@ const Rewards = () => {
                 console.log('new value:', val)
                 setValue(Array.isArray(val) ? val[0] : val)
               }}
-              valueLabelDisplay="auto"  // Displays value on top of the slider thumb
+              valueLabelDisplay='auto'  // Displays value on top of the slider thumb
               valueLabelFormat={(value) => `${value}`}  // Custom value format
               step={1}  // Adjust step if needed
               min={0}
@@ -88,7 +88,7 @@ const Rewards = () => {
     <Typography className={rewardsStyles.redemptionHistoryLabel}>Redemption History</Typography>
     <Box className={rewardsStyles.tableWrapper}>
       <TableContainer component={Paper} className={rewardsStyles.tableContainer}>
-        <Table sx={{ minWidth: 650 }} aria-label="simple table" className={rewardsStyles.table}>
+        <Table sx={{ minWidth: 650 }} aria-label='simple table' className={rewardsStyles.table}>
           <TableHead className={rewardsStyles.tableHeader}>
             <TableRow>
               <TableCell className={rewardsStyles.tableHeaderCell}>Date</TableCell>

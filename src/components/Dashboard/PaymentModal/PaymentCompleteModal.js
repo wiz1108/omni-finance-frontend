@@ -1,0 +1,10 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Box, Button, Modal, Typography } from '@mui/material';
+import cx from 'classnames';
+import paymentStyles from '@/components/Dashboard/PaymentModal/index.module.scss';
+import dashboardStyles from '@/components/Dashboard/index.module.scss';
+import styles from '@/styles/common.module.scss';
+const PaymentCompleteModal = ({ open, onClose }) => {
+    return _jsx(Modal, { open: open, onClose: onClose, "aria-labelledby": 'modal-modal-title', "aria-describedby": 'modal-modal-description', className: dashboardStyles.modalWrapper, children: _jsx(Box, { className: paymentStyles.paymentCompleteModalContainer, children: _jsxs(Box, { className: cx(paymentStyles.paymentCompleteModalBody), children: [_jsx("img", { src: '/assets/images/Check.png', alt: 'Not Found', className: styles.mb4 }), _jsx(Typography, { className: cx(paymentStyles.paymentCompletedLabel, styles.mb15), children: "Payment Completed" }), _jsx(Typography, { className: cx(paymentStyles.transactionDetailLabel, styles.mb5), children: "Transaction Details" }), _jsxs(Box, { className: cx(styles.containerBetween, styles.fullWidth, styles.mb3), children: [_jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "Date" }), _jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "28/10/2024" })] }), _jsxs(Box, { className: cx(styles.containerBetween, styles.fullWidth, styles.mb3), children: [_jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "Payment Method" }), _jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "Mastercard" })] }), _jsxs(Box, { className: cx(styles.containerBetween, styles.fullWidth, styles.mb10), children: [_jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "Total" }), _jsx(Typography, { className: paymentStyles.paymentCompleteFieldLabel, children: "$8,000" })] }), _jsx(Button, { variant: 'contained', className: paymentStyles.viewInvoiceButton, children: "View Invoice" })] }) }) });
+};
+export default PaymentCompleteModal;

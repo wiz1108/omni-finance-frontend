@@ -1,0 +1,11 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Box, Button, IconButton, Modal, Typography } from '@mui/material';
+import { Close, Add, KeyboardArrowLeft } from '@mui/icons-material';
+import cx from 'classnames';
+import PaymentCheckBox from './PaymentCheckBox';
+import paymentStyles from './index.module.scss';
+import styles from '@/styles/common.module.scss';
+const PaymentModal = ({ open, onClose, onSubmit }) => {
+    return _jsx(Modal, { open: open, onClose: onClose, "aria-labelledby": 'modal-modal-title', "aria-describedby": 'modal-modal-description', className: paymentStyles.modalWrapper, children: _jsxs(Box, { className: paymentStyles.modalContainer, children: [_jsxs(Box, { className: paymentStyles.modalHeader, children: [_jsx(Typography, { className: paymentStyles.selectCaption, children: "Interest & Rewards" }), _jsx(IconButton, { "aria-label": 'close', onClick: () => onClose(), children: _jsx(Close, { sx: { fontSize: '24px', color: '#090914' } }) })] }), _jsxs(Box, { className: cx(paymentStyles.modalBody), children: [_jsxs(Box, { className: cx(styles.containerBetween, styles.alignItemsCenter, styles.mb6), children: [_jsx(Typography, { className: paymentStyles.modalCaption, children: "Select Method" }), _jsxs(Button, { variant: 'contained', className: paymentStyles.addNewCardButton, children: [_jsx(Add, { className: styles.mr10px, sx: { fontSize: '20px' } }), " Add New Card"] })] }), _jsx(PaymentCheckBox, { image: '/assets/images/payments/mastercard.png', name: 'Mastercard' }), _jsx(PaymentCheckBox, { image: '/assets/images/payments/visa.png', name: 'Visa' }), _jsx(PaymentCheckBox, { image: '/assets/images/payments/paypal.png', name: 'Paypal' }), _jsx(PaymentCheckBox, { image: '/assets/images/payments/apple-pay.png', name: 'Apple Pay' }), _jsx(PaymentCheckBox, { image: '/assets/images/payments/google-pay.png', name: 'Google Pay' }), _jsxs(Box, { className: styles.containerEnd, children: [_jsxs(Button, { variant: 'outlined', className: cx(paymentStyles.backButton, styles.mr5), children: [_jsx(KeyboardArrowLeft, { className: styles.mr10px, sx: { fontSize: '20px' } }), "Back"] }), _jsx(Button, { variant: 'contained', className: paymentStyles.requestPaymentButton, onClick: () => onSubmit(), children: "Request Payment" })] })] })] }) });
+};
+export default PaymentModal;

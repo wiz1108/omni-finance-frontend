@@ -116,6 +116,37 @@ const Dashboard = () => {
   }
 
   return <Box className={cx(dashboardStyles.dashboardContainer, styles.mb7)}>
+    <Box className={dashboardStyles.favoritesTitleContainer}>
+      <Typography className={dashboardStyles.pageHeader}>My Favorites</Typography>
+      <Button variant='contained' className={dashboardStyles.addFavoritesButton}>Add Favorites</Button>
+    </Box>
+    <Box className={dashboardStyles.favoritesContainer}>
+      <Box className={dashboardStyles.favorite}>
+        <img src='/assets/images/utilities/electricity.png' className={dashboardStyles.favoriteImg} />
+        <Typography className={dashboardStyles.favoritesLabel}>Electricity</Typography>
+        <img src='/assets/images/heart.png' width={24} height={24} className={dashboardStyles.heartImg} />
+      </Box>
+      <Box className={dashboardStyles.favorite}>
+        <img src='/assets/images/utilities/gas.png' className={dashboardStyles.favoriteImg} />
+        <Typography className={dashboardStyles.favoritesLabel}>Gas</Typography>
+        <img src='/assets/images/heart.png' width={24} height={24} className={dashboardStyles.heartImg} />
+      </Box>
+      <Box className={dashboardStyles.favorite}>
+        <img src='/assets/images/utilities/water.png' className={dashboardStyles.favoriteImg} />
+        <Typography className={dashboardStyles.favoritesLabel}>Water</Typography>
+        <img src='/assets/images/heart.png' width={24} height={24} className={dashboardStyles.heartImg} />
+      </Box>
+      <Box className={dashboardStyles.favorite}>
+        <img src='/assets/images/utilities/internet.png' className={dashboardStyles.favoriteImg} />
+        <Typography className={dashboardStyles.favoritesLabel}>Internet</Typography>
+        <img src='/assets/images/heart.png' width={24} height={24} className={dashboardStyles.heartImg} />
+      </Box>
+      <Box className={dashboardStyles.favorite}>
+        <img src='/assets/images/utilities/telephone.png' className={dashboardStyles.favoriteImg} />
+        <Typography className={dashboardStyles.favoritesLabel}>Telephone</Typography>
+        <img src='/assets/images/heart.png' width={24} height={24} className={dashboardStyles.heartImg} />
+      </Box>
+    </Box>
     <Box className={styles.mb7}>
       <Typography className={dashboardStyles.pageHeader}>Portfolio Overview</Typography>
     </Box>

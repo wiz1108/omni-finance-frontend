@@ -534,6 +534,24 @@ const HelpFAQ = () => {
         </Accordion>
       </Box>
     }
+    <Typography className={helpStyles.needHelpLabel}>Need more help?</Typography>
+    <Box className={helpStyles.contactContainer}>
+      <Box className={helpStyles.helpItem}>
+        <img src='/assets/images/help/calling.png' width={36} height={36} className={helpStyles.contactImg}/>
+        <Typography className={helpStyles.contactLabel}>Contact Support</Typography>
+        <Typography className={helpStyles.contactValue}>+1-800-123-4567</Typography>
+      </Box>
+      <Box className={helpStyles.helpItem}>
+        <img src='/assets/images/help/message.png' width={36} height={36} className={helpStyles.contactImg} />
+        <Typography className={helpStyles.contactLabel}>Chat with Us</Typography>
+        <Typography className={helpStyles.contactValue}>Click here to chat</Typography>
+      </Box>
+      <Box className={helpStyles.helpItem}>
+        <img src='/assets/images/help/chat.png' width={36} height={36} className={helpStyles.contactImg} />
+        <Typography className={helpStyles.contactLabel}>Email Support</Typography>
+        <Typography className={helpStyles.contactValue}>support@example.com</Typography>
+      </Box>
+    </Box>
   </Box>
 }
 

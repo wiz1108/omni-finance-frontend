@@ -180,3 +180,58 @@
   width: fit-content !important;
   text-transform: none !important;
 }
+
+.favoritesTitleContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.addFavoritesButton {
+  border-radius: 8px !important;
+  background-color: #2C73FF !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 100% !important;
+  color: white !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+
+.favoritesContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.favoriteImg {
+  width: 68px;
+  height: 68px;
+}
+
+.favoritesLabel {
+  font-weight: 500 !important;
+  font-size: 20px !important;
+  color: #090914;
+}
+
+.favorite {
+  position: relative;
+  width: 232px;
+  height: 196px;
+  border-radius: 16px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.heartImg {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}

@@ -1,0 +1,11 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Box, Button, IconButton, Modal, Typography } from '@mui/material';
+import { Close } from '@mui/icons-material';
+import cx from 'classnames';
+import paymentStyles from '@/components/Dashboard/PaymentModal/index.module.scss';
+import dashboardStyles from '@/components/Dashboard/index.module.scss';
+import styles from '@/styles/common.module.scss';
+const ConfirmationModal = ({ open, onClose, onSubmit }) => {
+    return _jsx(Modal, { open: open, onClose: onClose, "aria-labelledby": 'modal-modal-title', "aria-describedby": 'modal-modal-description', className: dashboardStyles.modalWrapper, children: _jsx(Box, { className: dashboardStyles.modalContainer, children: _jsxs(Box, { className: cx(dashboardStyles.modalBody), children: [_jsxs(Box, { className: cx(styles.containerBetween, styles.mb6px), children: [_jsx(Typography, { className: paymentStyles.confirmationLabel, children: "Confirmation" }), _jsx(IconButton, { "aria-label": 'close', onClick: () => onClose(), children: _jsx(Close, { sx: { fontSize: '24px', color: '#090914' } }) })] }), _jsx(Typography, { className: cx(paymentStyles.checkPaymentLabel, styles.mb30px), children: "Please check to proceed the payment" }), _jsx(Typography, { className: cx(paymentStyles.paymentFieldLabel, styles.mb10px), children: "Asset" }), _jsxs(Box, { className: cx(styles.containerBetween, styles.mb7), children: [_jsx(Typography, { className: paymentStyles.paymentFieldName, children: "Bitcoin (BTC)" }), _jsx(Typography, { className: paymentStyles.paymentFieldValue, children: "$8,000" })] }), _jsx(Typography, { className: cx(paymentStyles.paymentFieldLabel, styles.mb3), children: "Payment Method" }), _jsx(Typography, { className: cx(paymentStyles.paymentFieldName, styles.mb1), children: "Mastercard" }), _jsx(Typography, { className: cx(paymentStyles.paymentFieldValueWeak, styles.mb7), children: "116 **** ****" }), _jsxs(Box, { className: paymentStyles.paymentConfirmationButtonContainer, children: [_jsx(Button, { variant: 'contained', className: paymentStyles.cancelButton, children: "Cancel" }), _jsx(Button, { variant: 'contained', className: paymentStyles.confirmButton, onClick: () => onSubmit(), children: "Confirm" })] })] }) }) });
+};
+export default ConfirmationModal;

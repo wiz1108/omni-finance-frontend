@@ -7,6 +7,7 @@ import { ThemeProvider } from '@mui/material/styles'
 import { CssBaseline } from '@mui/material'
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider'
 import { AdapterDayjs } from '@mui/x-date-pickers/AdapterDayjs'
+
 import SignUp from './pages/SignUp/SignUp'
 import SignUpVerification from './pages/SignUp/Verification'
 import TwoFA from './pages/SignUp/TwoFA'
